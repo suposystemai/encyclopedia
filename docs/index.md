@@ -1,10 +1,54 @@
 # SupoSystem Encyclopedia
 
-Official institutional reference work, maintained by SupoSystem under the direction of Michael S. Moniz. Founded December 1, 2026. This is not an independent encyclopedia or evidence of outside recognition.
+<div class="supo-hero">
+  <p class="supo-hero__eyebrow">SUPOSYSTEM / INSTITUTIONAL REFERENCE / FOUNDED 2026.12.01</p>
+  <h2 class="supo-hero__title">One body of work.<br>A traceable record.</h2>
+  <p class="supo-hero__deck">The official reference work of SupoSystem: a structured account of its frameworks, research, laws, literature, agents, software, visual work and institutional history.</p>
+  <div class="supo-hero__meta">
+    <span>PRIMARY SOURCES</span>
+    <span>PERMANENT IDENTIFIERS</span>
+    <span>REVISION HISTORY</span>
+  </div>
+</div>
 
-This publication records documented works, methods, research, fictional settings and institutional history. Inclusion does not establish the truth of a research claim. The original publications remain the primary sources.
+## Enter the archive
 
-- [Editorial standards](editorial-standards.md)
-- [Entry index](entries/index.md)
-- [Original publications and archive](https://suposystem.ai/)
-- [Separate external recognition ledger](https://suposystem.ai/ember-ledger/)
+<div class="supo-card-grid">
+  <a class="supo-card" href="entries/">
+    <span class="supo-card__index">01 / CATALOGUE</span>
+    <strong>Browse the entries</strong>
+    <span>Accepted records, stable identifiers and connected subjects.</span>
+  </a>
+  <a class="supo-card" href="editorial-standards/">
+    <span class="supo-card__index">02 / GOVERNANCE</span>
+    <strong>Editorial standards</strong>
+    <span>Evidence classes, source rules, review and correction policy.</span>
+  </a>
+  <a class="supo-card" href="https://suposystem.ai/">
+    <span class="supo-card__index">03 / PRIMARY SOURCES</span>
+    <strong>SupoSystem archive</strong>
+    <span>Original publications, research papers, books and project records.</span>
+  </a>
+  <a class="supo-card" href="https://suposystem.ai/ember-ledger/">
+    <span class="supo-card__index">04 / OUTSIDE THE PROJECT</span>
+    <strong>Ember Ledger</strong>
+    <span>A separate record of external discovery, discussion and propagation.</span>
+  </a>
+</div>
+
+## What this encyclopedia distinguishes
+
+<div class="supo-principle-grid">
+  <div><span class="supo-principle__number">A</span><strong>Documented record</strong><p>What was published, built, adopted or formally decided, with sources and dates.</p></div>
+  <div><span class="supo-principle__number">B</span><strong>Research status</strong><p>Findings, hypotheses, assumptions, open tests and limitations are not conflated.</p></div>
+  <div><span class="supo-principle__number">C</span><strong>Fictional continuity</strong><p>Worlds and characters are documented as canon, not represented as historical events.</p></div>
+  <div><span class="supo-principle__number">D</span><strong>Institutional law</strong><p>Proposed rules remain distinct from rules with documented ratification.</p></div>
+</div>
+
+> **Editorial boundary:** inclusion records that SupoSystem has documented a subject. It does not independently validate every claim within that subject, and it is not evidence of outside recognition.
+
+## Founding status
+
+Founded December 1, 2026. The initial pilot is being held for source-level and independent editorial review. Only accepted, disclosure-cleared entries will appear in the public index.
+
+<div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>VERSION 0.1 / FOUNDING EDITION</span></div>

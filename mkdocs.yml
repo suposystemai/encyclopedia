@@ -3,10 +3,35 @@ site_description: Official institutional reference work of SupoSystem
 site_url: https://wiki.suposystem.ai/
 repo_url: https://github.com/suposystemai/encyclopedia
 edit_uri: ''
+nav:
+  - Home: index.md
+  - Editorial standards: editorial-standards.md
+  - Entries: entries/index.md
 theme:
-  name: mkdocs
-  color_mode: auto
-  user_color_mode_toggle: true
+  variant: modern
+  logo: assets/encyclopedia-mark.svg
+  favicon: assets/encyclopedia-mark.svg
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: amber
+      toggle:
+        icon: lucide/sun
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: amber
+      toggle:
+        icon: lucide/moon
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
 plugins:
   - search
 markdown_extensions:
@@ -14,4 +39,6 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+extra_css:
+  - stylesheets/extra.css
 strict: true

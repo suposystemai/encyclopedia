@@ -1,1 +1,4 @@
-mkdocs==1.6.1
+# Zensical is the maintained successor from the creators of Material for MkDocs.
+# Pinned for reproducible builds; the YAML parser is explicit for our validator.
+zensical==0.1.4
+PyYAML==6.0.4

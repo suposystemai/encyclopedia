@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">SupoSystem Encyclopedia mark</title>
+  <desc id="desc">A brass circular instrument enclosing an open reference book and a central axis.</desc>
+  <circle cx="64" cy="64" r="57" fill="#081321" stroke="#c9aa68" stroke-width="2.4"/>
+  <circle cx="64" cy="64" r="47" fill="none" stroke="#5f7890" stroke-width="1" opacity=".8"/>
+  <path d="M64 12v13M64 103v13M12 64h13M103 64h13M27.2 27.2l9.2 9.2M91.6 91.6l9.2 9.2M100.8 27.2l-9.2 9.2M36.4 91.6l-9.2 9.2" stroke="#c9aa68" stroke-width="1.5"/>
+  <path d="M39 43.5c9.3-3.6 18.2-2.1 25 3.3 6.8-5.4 15.7-6.9 25-3.3v39.2c-9.2-3.2-17.9-1.8-25 3.8-7.1-5.6-15.8-7-25-3.8z" fill="#10243a" stroke="#e0c783" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M64 47v39.5M46.5 52.5c5.1-.8 9.3.1 13.2 2.5M46.5 62.5c5.1-.8 9.3.1 13.2 2.5M81.5 52.5c-5.1-.8-9.3.1-13.2 2.5M81.5 62.5c-5.1-.8-9.3.1-13.2 2.5" fill="none" stroke="#8fa5b8" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="64" cy="31" r="3.2" fill="#e0c783"/>
+  <path d="M64 91v8" stroke="#e0c783" stroke-width="2" stroke-linecap="round"/>
+</svg>
