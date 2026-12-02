@@ -49,6 +49,6 @@
 
 ## Founding status
 
-Founded December 1, 2026. The initial pilot is being held for source-level and independent editorial review. Only accepted, disclosure-cleared entries will appear in the public index.
+Founded December 1, 2026. Founding Edition 1.0 contains ten accepted, disclosure-cleared entries, following cross-model editorial review. [Browse the entry index](entries/index.md) or read the [founding release history](release-history.md).
 
-<div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>VERSION 0.1 / FOUNDING EDITION</span></div>
+<div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>VERSION 1.0 / FOUNDING EDITION</span></div>

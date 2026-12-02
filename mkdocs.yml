@@ -6,7 +6,19 @@ edit_uri: ''
 nav:
   - Home: index.md
   - Editorial standards: editorial-standards.md
-  - Entries: entries/index.md
+  - Entries:
+      - Entry index: entries/index.md
+      - "SupoSystem": entries/sse-000001.md
+      - "The Trinket Soul Framework — Public Second Edition": entries/sse-000002.md
+      - "Tube Universe — Structural Model": entries/sse-000003.md
+      - "MP-01 — The Epistemological Ladder": entries/sse-000004.md
+      - "The Primum": entries/sse-000005.md
+      - "Z-Doom": entries/sse-000006.md
+      - "Under the Porch": entries/sse-000007.md
+      - "CaveScript32": entries/sse-000008.md
+      - "The Ember Ledger": entries/sse-000009.md
+      - "Harm Without Pain": entries/sse-000010.md
+  - Release history: release-history.md
 theme:
   variant: modern
   logo: assets/encyclopedia-mark.svg
