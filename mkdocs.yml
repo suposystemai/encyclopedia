@@ -18,6 +18,12 @@ nav:
       - "CaveScript32": entries/sse-000008.md
       - "The Ember Ledger": entries/sse-000009.md
       - "Harm Without Pain": entries/sse-000010.md
+      - "S.A.I.L. — Solo Artificial Intelligence Laboratory": entries/sse-000012.md
+      - "The SUPO System": entries/sse-000013.md
+      - "Capitol — The Governance Department": entries/sse-000015.md
+      - "MP-05 — The Bible Method": entries/sse-000021.md
+      - "The Assay": entries/sse-000028.md
+      - "SupoSystem Founding Inventory of 2026": entries/sse-000031.md
   - Release history: release-history.md
 theme:
   variant: modern
