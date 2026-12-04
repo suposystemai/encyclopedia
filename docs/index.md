@@ -47,8 +47,8 @@
 
 > **Editorial boundary:** inclusion records that SupoSystem has documented a subject. It does not independently validate every claim within that subject, and it is not evidence of outside recognition.
 
-## Founding status
+## Catalogue status
 
-Founded December 1, 2026. Founding Edition 1.0 contains ten accepted, disclosure-cleared entries, following cross-model editorial review. [Browse the entry index](entries/index.md) or read the [founding release history](release-history.md).
+Founded December 1, 2026. The catalogue contains sixteen accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
-<div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>VERSION 1.0 / FOUNDING EDITION</span></div>
+<div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>CATALOGUE / DECEMBER 2026</span></div>
