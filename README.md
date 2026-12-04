@@ -9,4 +9,4 @@ Python 3.11 or later: `python -m pip install -r requirements.txt`; `python scrip
 ## Release
 GitHub Actions validates pushes and pull requests. A manual workflow dispatch from `main` builds and deploys to GitHub Pages. Protect `main`, require independent review and successful validation, and retain manual publication control. Configure the custom domain only after the GitHub Pages address is confirmed.
 
-The encyclopedia's content license remains subject to founding-editor approval. Source-specific licenses and attributions remain applicable. Public availability does not grant blanket republication rights.
+The six entry revisions listed in the [4 December 2026 release record](docs/release-history.md#december-4-2026-batch-ii-a-and-founding-inventory) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their text. This notice covers those revisions only. Source-specific licenses and attributions apply.
