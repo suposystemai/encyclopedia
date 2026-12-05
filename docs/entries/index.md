@@ -1,6 +1,6 @@
 # Entry index
 
-Sixteen accepted records. The ten Founding Edition entries are joined by Batch II-A and the Founding Inventory. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Twenty-one accepted records. The catalogue includes the Founding Edition, Batch II-A, the Founding Inventory and Batch II-B. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -17,6 +17,11 @@ Sixteen accepted records. The ten Founding Edition entries are joined by Batch I
 | SSE-000012 | [S.A.I.L. — Solo Artificial Intelligence Laboratory](sse-000012.md) | institutional record | 2 |
 | SSE-000013 | [The SUPO System](sse-000013.md) | methodology | 3 |
 | SSE-000015 | [Capitol — The Governance Department](sse-000015.md) | institutional record | 4 |
+| SSE-000016 | [The Record Law](sse-000016.md) | ratified law | 2 |
+| SSE-000017 | [The Law of Record (Capitol)](sse-000017.md) | institutional record | 3 |
+| SSE-000018 | [The Witness Law](sse-000018.md) | ratified law | 3 |
+| SSE-000019 | [The Correction Law](sse-000019.md) | ratified law | 2 |
+| SSE-000020 | [Law of the Silent Pass (The Second Record)](sse-000020.md) | proposed law | 2 |
 | SSE-000021 | [MP-05 — The Bible Method](sse-000021.md) | methodology | 2 |
 | SSE-000028 | [The Assay](sse-000028.md) | institutional record | 2 |
 | SSE-000031 | [SupoSystem Founding Inventory of 2026](sse-000031.md) | institutional record | 2 |

@@ -60,3 +60,21 @@ Only the entry text of the six revisions listed below is released under [CC BY-N
 | [SSE-000021](entries/sse-000021.md) | 2 | `3c8014a0151a52021e8b58d1177e6ba41bdc117e154866d63d8de7338cc37b65` |
 | [SSE-000028](entries/sse-000028.md) | 2 | `f22125cc433302807e540f5705416bc67c961ac60bb605b49969e595bd172926` |
 | [SSE-000031](entries/sse-000031.md) | 2 | `2f8549064aed8288d2fe8be38ea55698a4ddaa1773e9570f2f78bdb286d71876` |
+
+## December 5, 2026 — Batch II-B
+
+Michael S. Moniz accepted and cleared the following five revisions for publication on 5 December 2026. The catalogue now contains twenty-one accepted entries. These entries distinguish constitutional ratification, Capitol’s departmental instruction and Second Record’s operational rules.
+
+Main WIKI recorded editorial PASS for SSE-000019 r2 and SSE-000020 r2 on 4 December. A targeted recheck in a separate ChatGPT GPT-6.2 editorial session recorded PASS for the other three exact revisions on 5 December. The targeted review used the prior source findings and the revised packet. The entries preserve the distinction between attribution recorded in an edition and verification of an original comment.
+
+The production validator and strict build passed in the release preview. The archived validator suite passed 33 checks, the reconstructed suite passed 35, and a Batch II-B probe rejected a ratified-law fixture without its ratification source. The founding editor accepted the reconstruction for Batch II-B in place of the original 35 probes, whose exact cases remain unrecovered.
+
+The five entry texts below are released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license them. Applicable source credits and source-specific terms remain in force.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000016](entries/sse-000016.md) | 2 | `c73c3fb696bced9c6af68dd82d16dcfaf0f406a54e65818f108066665d84eb10` |
+| [SSE-000017](entries/sse-000017.md) | 3 | `8c25f7ebc36b28423475a009bc12b288c916568b6ab9cde9e935c78519e9899e` |
+| [SSE-000018](entries/sse-000018.md) | 3 | `cc8662f0dab82e676c379035e2667b27832aee32fdba880582369044d8f11ae1` |
+| [SSE-000019](entries/sse-000019.md) | 2 | `a1c5ec9e8036b4bc050480337019df32f2a581307016368474eb4e9646c663a5` |
+| [SSE-000020](entries/sse-000020.md) | 2 | `5e57310c28e7cabfb73b72ad5e645ea83f16fe65504c5b471aa31ebe4914a017` |
