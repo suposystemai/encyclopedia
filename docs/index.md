@@ -49,6 +49,6 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains sixteen accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains twenty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 <div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>CATALOGUE / DECEMBER 2026</span></div>
