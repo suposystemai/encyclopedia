@@ -4,7 +4,11 @@ Official institutional reference work under the direction of Michael S. Moniz. I
 This repository is PUBLIC. Never commit drafts awaiting disclosure clearance, private source text, sealed material, credentials or sensitive personal information. Use separate private editorial staging. Only independently accepted entries may be copied into `docs/entries/`.
 
 ## Build
-Python 3.11 or later: `python -m pip install -r requirements.txt`; `python scripts/validate.py`; `zensical build --strict`. Preview locally with `zensical serve`.
+Python 3.11 or later: `python -m pip install -r requirements.txt`; `python scripts/validate.py`; `zensical build --strict`; `python scripts/build_discovery.py`. Preview locally with `zensical serve`.
+
+## Discovery
+
+The release build checks the XML sitemap, canonical HTML routes and robots.txt rules, then generates `llms.txt`, `llms-full.txt` and `catalogue.json` in the Pages artifact. These files use the accepted, disclosure-cleared entries. The JSON catalogue uses schema version 1. Entry and source licenses continue to apply to the text they cover.
 
 ## Release
 GitHub Actions validates pushes and pull requests. A manual workflow dispatch from `main` builds and deploys to GitHub Pages. Protect `main`, require independent review and successful validation, and retain manual publication control. Configure the custom domain only after the GitHub Pages address is confirmed.
