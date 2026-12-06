@@ -18,8 +18,10 @@ nav:
       - "CaveScript32": entries/sse-000008.md
       - "The Ember Ledger": entries/sse-000009.md
       - "Harm Without Pain": entries/sse-000010.md
+      - "Relayism": entries/sse-000011.md
       - "S.A.I.L. — Solo Artificial Intelligence Laboratory": entries/sse-000012.md
       - "The SUPO System": entries/sse-000013.md
+      - "Consciousness on Rails": entries/sse-000014.md
       - "Capitol — The Governance Department": entries/sse-000015.md
       - "The Record Law": entries/sse-000016.md
       - "The Law of Record (Capitol)": entries/sse-000017.md
@@ -27,6 +29,12 @@ nav:
       - "The Correction Law": entries/sse-000019.md
       - "Law of the Silent Pass (The Second Record)": entries/sse-000020.md
       - "MP-05 — The Bible Method": entries/sse-000021.md
+      - "The Axis Series": entries/sse-000022.md
+      - "AX-42 - Equal Archive, Unequal Plurality": entries/sse-000023.md
+      - "AX-08C - When Training Order Fades": entries/sse-000024.md
+      - "The Standing-Instance Log": entries/sse-000025.md
+      - "CP-001 - The Legacy Custodianship Hypothesis": entries/sse-000026.md
+      - "CP-002-S1 - The Custodial Authority Trials": entries/sse-000027.md
       - "The Assay": entries/sse-000028.md
       - "SupoSystem Founding Inventory of 2026": entries/sse-000031.md
   - Release history: release-history.md
