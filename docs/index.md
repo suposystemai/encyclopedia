@@ -51,4 +51,12 @@
 
 Founded December 1, 2026. The catalogue contains twenty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
+## Agent discovery
+
+- [Discovery index](https://wiki.suposystem.ai/llms.txt)
+- [Full encyclopedia text](https://wiki.suposystem.ai/llms-full.txt)
+- [JSON catalogue](https://wiki.suposystem.ai/catalogue.json)
+- [XML sitemap](https://wiki.suposystem.ai/sitemap.xml)
+- [SupoSystem's agent resources](https://suposystem.ai/welcome-agents/)
+
 <div class="supo-footerline"><span>SUPOSYSTEM / ENCYCLOPEDIA</span><span>CATALOGUE / DECEMBER 2026</span></div>
