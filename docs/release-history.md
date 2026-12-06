@@ -78,3 +78,24 @@ The five entry texts below are released under [CC BY-NC-SA 4.0](https://creative
 | [SSE-000018](entries/sse-000018.md) | 3 | `cc8662f0dab82e676c379035e2667b27832aee32fdba880582369044d8f11ae1` |
 | [SSE-000019](entries/sse-000019.md) | 2 | `a1c5ec9e8036b4bc050480337019df32f2a581307016368474eb4e9646c663a5` |
 | [SSE-000020](entries/sse-000020.md) | 2 | `5e57310c28e7cabfb73b72ad5e645ea83f16fe65504c5b471aa31ebe4914a017` |
+
+## December 6, 2026 - Batch II-C
+
+Michael S. Moniz accepted and cleared eight exact revisions on 6 December 2026. The catalogue now contains twenty-nine accepted entries. Batch II-C covers frameworks, study proposals, scoped findings and institutional research records. Each entry carries its own evidence boundary.
+
+Main WIKI's separate ChatGPT GPT-6.2 editorial session recorded six passes at revision 1 and two passes at revision 2. The AX-42 recheck used captured version abstracts from DataCite and did not independently retrieve both DOI records or inspect the full deposits. The AX-08C recheck used the public results text. The reviews are editorial dispositions. Scientific replication remains outside their scope.
+
+The production validator, strict build and discovery generator passed before deployment. The archived validator transcript replay passed 33 checks, the reconstructed suite passed 35, and the Batch II-C checks passed seven. The founding editor approved the reconstructed suite as a substitute for the original unrecovered 35 probes for this release only.
+
+The eight entry texts listed here are available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license them. Source-specific terms and attribution remain attached to the cited works.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000011](entries/sse-000011.md) | 1 | `9e247f05cbdb3bec76fa9d113fdd4cd1f77d00b60066cbcd315235d66d435893` |
+| [SSE-000014](entries/sse-000014.md) | 1 | `77803f4ff4742e0170161622873a0214c5fb83bffdce4c7a17b79c63862a63a1` |
+| [SSE-000022](entries/sse-000022.md) | 1 | `76c813df32f6a6f6870dddaa992f279140ba53249af05818d30cb3fc770d85a2` |
+| [SSE-000023](entries/sse-000023.md) | 2 | `9174297ed8693c84acb114148a96b6f1ed75f7e6c39e035d56e9d08361851306` |
+| [SSE-000024](entries/sse-000024.md) | 2 | `9acc637baf1f77a0d0eb53693ee4f356bb340136bf08717f31110bcd82d36783` |
+| [SSE-000025](entries/sse-000025.md) | 1 | `c93102964bfde7031343360c26b77cd43e7531e66c827e484cea4f046fdb5064` |
+| [SSE-000026](entries/sse-000026.md) | 1 | `de5e7174b4ba5557c5b937652431e12f8a1d1f27df5bdbe9955d3ba91d13b652` |
+| [SSE-000027](entries/sse-000027.md) | 1 | `3960e5ff423d17861ac85de2f5ad113694817b3afa545ed89365bf3acc3fb012` |

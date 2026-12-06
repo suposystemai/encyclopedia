@@ -16,3 +16,5 @@ GitHub Actions validates pushes and pull requests. A manual workflow dispatch fr
 The six entry revisions listed in the [4 December 2026 release record](docs/release-history.md#december-4-2026-batch-ii-a-and-founding-inventory) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their text. This notice covers those revisions only. Source-specific licenses and attributions apply.
 
 The five entry revisions in the [5 December 2026 Batch II-B release record](docs/release-history.md#december-5-2026-batch-ii-b) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their text. Source-specific licenses and attributions apply.
+
+The eight revisions listed in the [6 December 2026 Batch II-C release record](docs/release-history.md#december-6-2026-batch-ii-c) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their entry text. Source-specific licenses and attribution apply.
