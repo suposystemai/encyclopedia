@@ -1,0 +1,15 @@
+# Search and AI retrieval crawlers
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Allow: /
+
+# User-directed retrieval
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://wiki.suposystem.ai/sitemap.xml
