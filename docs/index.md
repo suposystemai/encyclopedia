@@ -49,7 +49,7 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains twenty-nine accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains thirty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

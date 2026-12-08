@@ -99,3 +99,18 @@ The eight entry texts listed here are available under [CC BY-NC-SA 4.0](https://
 | [SSE-000025](entries/sse-000025.md) | 1 | `c93102964bfde7031343360c26b77cd43e7531e66c827e484cea4f046fdb5064` |
 | [SSE-000026](entries/sse-000026.md) | 1 | `de5e7174b4ba5557c5b937652431e12f8a1d1f27df5bdbe9955d3ba91d13b652` |
 | [SSE-000027](entries/sse-000027.md) | 1 | `3960e5ff423d17861ac85de2f5ad113694817b3afa545ed89365bf3acc3fb012` |
+
+## December 7, 2026 - Batch II-D
+
+Michael S. Moniz accepted and cleared two exact revisions on 7 December 2026. The catalogue now contains thirty-one accepted entries. This release completes the Second Production Commission and adds a public institutional atlas and a documentary case history. The two entries preserve their respective evidence boundaries.
+
+Main WIKI's separate ChatGPT GPT-6.2 editorial session recorded both revision 1 passes on 6 December. It checked the exact manuscripts and reopened all three cited public pages. The MICHAEL-1 review covered the public website edition page. The linked PDF, separate methodology edition and private repository were outside that review.
+
+The production validator, strict build and discovery generator passed before deployment. The archived validator transcript replay passed 33 checks, the reconstructed suite passed 35, and the Batch II-D checks passed eight. The founding editor approved the reconstructed suite as a substitute for the original unrecovered 35 probes for Batch II-D only.
+
+The two entry texts listed here are available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license them. Source-specific terms and attribution remain attached to the cited works.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000029](entries/sse-000029.md) | 1 | `c6a3d4d637cc5db1265c93fda3147a08cde8343a74cba5073c191f1bb04bd5bd` |
+| [SSE-000030](entries/sse-000030.md) | 1 | `08cd850aa5ce63db8e7737bf23c3fbfe3f7dc9ee4c3be55e2b15e7f12705d006` |
