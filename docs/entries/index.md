@@ -1,6 +1,6 @@
 # Entry index
 
-Thirty-one accepted records. The catalogue includes the Founding Edition, the Founding Inventory and Batches II-A through II-D. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Thirty-three accepted records. The catalogue includes the Founding Edition, the Founding Inventory and Batches II-A through III-A. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Thirty-one accepted records. The catalogue includes the Founding Edition, the Fo
 | SSE-000006 | [Z-Doom](sse-000006.md) | creative work | 3 |
 | SSE-000007 | [Under the Porch](sse-000007.md) | creative work | 3 |
 | SSE-000008 | [CaveScript32](sse-000008.md) | technical specification | 3 |
-| SSE-000009 | [The Ember Ledger](sse-000009.md) | institutional record | 3 |
+| SSE-000009 | [The Ember Ledger](sse-000009.md) | institutional record | 4 |
 | SSE-000010 | [Harm Without Pain](sse-000010.md) | concept note | 4 |
 | SSE-000011 | [Relayism](sse-000011.md) | philosophical framework | 1 |
 | SSE-000012 | [S.A.I.L. — Solo Artificial Intelligence Laboratory](sse-000012.md) | institutional record | 2 |
@@ -35,5 +35,7 @@ Thirty-one accepted records. The catalogue includes the Founding Edition, the Fo
 | SSE-000029 | [The Supo Commonwealth](sse-000029.md) | institutional record | 1 |
 | SSE-000030 | [MICHAEL-1 - Building an External Mind](sse-000030.md) | historical record | 1 |
 | SSE-000031 | [SupoSystem Founding Inventory of 2026](sse-000031.md) | institutional record | 2 |
+| SSE-000032 | [Crosscurrents](sse-000032.md) | institutional record | 1 |
+| SSE-000033 | [Intellectual transmission and evidence methodology](sse-000033.md) | methodology | 1 |
 
 [Release and review history](../release-history.md).
