@@ -39,6 +39,8 @@ nav:
       - "The Supo Commonwealth": entries/sse-000029.md
       - "MICHAEL-1 - Building an External Mind": entries/sse-000030.md
       - "SupoSystem Founding Inventory of 2026": entries/sse-000031.md
+      - "Crosscurrents": entries/sse-000032.md
+      - "Intellectual transmission and evidence methodology": entries/sse-000033.md
   - Release history: release-history.md
 theme:
   variant: modern
