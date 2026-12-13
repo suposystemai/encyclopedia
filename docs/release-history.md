@@ -130,3 +130,18 @@ The three entry texts listed here are available under [CC BY-NC-SA 4.0](https://
 | [SSE-000009](entries/sse-000009.md) | 4 | `bd1ba182c1b138bd2b4583e27b9985398fb4a697940e06a56183a8e2ae9941ff` |
 | [SSE-000032](entries/sse-000032.md) | 1 | `927bcb28cf02914fd9f1baeb04afc15a42b23cdf8dc98c30884b83bce9becbb7` |
 | [SSE-000033](entries/sse-000033.md) | 1 | `e7f9eae4fdecf73171f810619fe40d3e3bc0f923cf8fa1e332de75bc65183bd5` |
+
+## December 13, 2026 - Batch III-C
+
+Michael S. Moniz accepted and cleared two reviewed revision 1 entries on 13 December 2026, MP-04 — The Falsification Register and When the Stronger Pull Switches. The catalogue now contains thirty-five accepted entries.
+
+Main WIKI recorded both passes on 13 December in a separate ChatGPT GPT-6.2 editorial session. The review compared the exact manuscripts with the MP-04 source, version 3.2 mathematical report and companion, pinned Lean statements and published process record. The mathematical entry distinguishes formal results under stated assumptions, grid counts and numerical examples.
+
+The production validator, strict build and discovery generation passed before deployment. The reconstructed suite passed 35 checks, the archived transcript replay passed 33 and the batch tests passed eight. Michael S. Moniz approved the reconstructed suite as a substitute for the unavailable original probes for Batch III-C only.
+
+The two entry texts listed here are available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license them. The Zenodo deposit and separately licensed GitHub code retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000034](entries/sse-000034.md) | 1 | `6d7f7a7074c215e0dd1cb13d928855698eb8f937ebcb3fcbad576c3aa541dd48` |
+| [SSE-000035](entries/sse-000035.md) | 1 | `217fa46650c6f131462007a08600877b4c0e6bcb16f606b3c73ecf9ffee37ce4` |

@@ -1,6 +1,6 @@
 # Entry index
 
-Thirty-three accepted records. The catalogue includes the Founding Edition, the Founding Inventory and Batches II-A through III-A. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Thirty-five accepted records. The catalogue includes the Founding Edition, the Founding Inventory and released Batches II-A through III-C. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -37,5 +37,7 @@ Thirty-three accepted records. The catalogue includes the Founding Edition, the 
 | SSE-000031 | [SupoSystem Founding Inventory of 2026](sse-000031.md) | institutional record | 2 |
 | SSE-000032 | [Crosscurrents](sse-000032.md) | institutional record | 1 |
 | SSE-000033 | [Intellectual transmission and evidence methodology](sse-000033.md) | methodology | 1 |
+| SSE-000034 | [MP-04 — The Falsification Register](sse-000034.md) | methodology | 1 |
+| SSE-000035 | [When the Stronger Pull Switches](sse-000035.md) | research finding | 1 |
 
 [Release and review history](../release-history.md).
