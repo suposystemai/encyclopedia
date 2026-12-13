@@ -22,3 +22,5 @@ The eight revisions listed in the [6 December 2026 Batch II-C release record](do
 The two revisions listed in the [7 December 2026 Batch II-D release record](docs/release-history.md#december-7-2026-batch-ii-d) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their entry text. Source-specific licenses and attribution apply.
 
 The three revisions listed in the [11 December 2026 Batch III-A release record](docs/release-history.md#december-11-2026-batch-iii-a) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their entry text. Source-specific licenses and attribution apply.
+
+The two revisions listed in the [13 December 2026 Batch III-C release record](docs/release-history.md#december-13-2026-batch-iii-c) are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license their entry text. Source-specific licenses and attribution apply.

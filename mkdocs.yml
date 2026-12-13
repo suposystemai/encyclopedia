@@ -41,6 +41,8 @@ nav:
       - "SupoSystem Founding Inventory of 2026": entries/sse-000031.md
       - "Crosscurrents": entries/sse-000032.md
       - "Intellectual transmission and evidence methodology": entries/sse-000033.md
+      - "MP-04 — The Falsification Register": entries/sse-000034.md
+      - "When the Stronger Pull Switches": entries/sse-000035.md
   - Release history: release-history.md
 theme:
   variant: modern
