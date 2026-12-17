@@ -145,3 +145,17 @@ The two entry texts listed here are available under [CC BY-NC-SA 4.0](https://cr
 | --- | ---: | --- |
 | [SSE-000034](entries/sse-000034.md) | 1 | `6d7f7a7074c215e0dd1cb13d928855698eb8f937ebcb3fcbad576c3aa541dd48` |
 | [SSE-000035](entries/sse-000035.md) | 1 | `217fa46650c6f131462007a08600877b4c0e6bcb16f606b3c73ecf9ffee37ce4` |
+
+## December 16, 2026 - Batch III-D
+
+Michael S. Moniz accepted and cleared revision 1 of [The Arithmetic of Independence (EW-RP-001)](entries/sse-000036.md) on 16 December 2026. The catalogue now contains thirty-six accepted entries.
+
+Main WIKI recorded PASS on 16 December in a separate ChatGPT editorial session. The review compared the entry with the published v0.2.2 manuscript, the Crosscurrents source study, the series page and the versioned Zenodo deposit. The entry distinguishes agreement between checks from comparison with a justified reference. Its examples establish mathematical and synthetic results within the stated assumptions.
+
+Michael S. Moniz approved the reconstructed 35 checks in place of the unavailable original probes for Batch III-D only. The separate replay of 33 archived cases and the five batch checks cover different parts of the release process.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. The paper, companion materials and cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000036](entries/sse-000036.md) | 1 | `42e273fdaf50f0cf2f6666817247446ba562154334bcb73d18b7578fb4032150` |
