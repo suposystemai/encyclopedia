@@ -81,3 +81,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 strict: true
+extra:
+  analytics:
+    provider: google
+    property: G-557VF9EM5W
