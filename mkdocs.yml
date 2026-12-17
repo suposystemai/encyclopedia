@@ -43,6 +43,7 @@ nav:
       - "Intellectual transmission and evidence methodology": entries/sse-000033.md
       - "MP-04 — The Falsification Register": entries/sse-000034.md
       - "When the Stronger Pull Switches": entries/sse-000035.md
+      - "The Arithmetic of Independence (EW-RP-001)": entries/sse-000036.md
   - Release history: release-history.md
 theme:
   variant: modern
