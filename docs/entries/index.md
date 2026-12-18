@@ -1,6 +1,6 @@
 # Entry index
 
-Thirty-seven accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-E. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Thirty-eight accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-F. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -41,5 +41,6 @@ Thirty-seven accepted records. The catalogue includes the Founding Edition, the 
 | SSE-000035 | [When the Stronger Pull Switches](sse-000035.md) | research finding | 1 |
 | SSE-000036 | [The Arithmetic of Independence (EW-RP-001)](sse-000036.md) | research finding | 1 |
 | SSE-000037 | [The Second Record](sse-000037.md) | institutional record | 1 |
+| SSE-000038 | [The Outboard Mind](sse-000038.md) | concept note | 1 |
 
 [Release and review history](../release-history.md).

@@ -173,3 +173,17 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000037](entries/sse-000037.md) | 1 | `71878a79d37754b5ba913b160b8ce4652d0dd097d7ba16cb033b8d3d3219a303` |
+
+## December 17, 2026 - Batch III-F
+
+Michael S. Moniz accepted and cleared revision 1 of [The Outboard Mind](entries/sse-000038.md) on 17 December 2026. The catalogue now contains thirty-eight accepted entries.
+
+Folio, a separate internal ChatGPT reviewer, recorded PASS on 17 December after checking five public sources and three related entries. The December statement documents Moniz’s use of the name. The October account describes how two searches turned up a likely title. It leaves the manuscript unverified. The drafting and review sessions shared a provider, and the sources share a publisher. The review supplies no independent corroboration.
+
+Michael S. Moniz approved the 35 reconstructed checks in place of the unavailable original probes for Batch III-F only. The 33 archived cases and eight batch checks were run separately.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000038](entries/sse-000038.md) | 1 | `c1bec34111d3cde64f84431af2d749b2713bf116d24419fe9a8c6b074bc5e0b7` |
