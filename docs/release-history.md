@@ -187,3 +187,17 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000038](entries/sse-000038.md) | 1 | `c1bec34111d3cde64f84431af2d749b2713bf116d24419fe9a8c6b074bc5e0b7` |
+
+## December 18, 2026 - Batch III-G
+
+Michael S. Moniz accepted and cleared revision 1 of [Operational Biography](entries/sse-000039.md) on 18 December 2026. The catalogue now contains thirty-nine accepted entries.
+
+Folio, a separate internal ChatGPT reviewer, recorded PASS on 17 December after checking four citations and three related entries. The publication page and PDF describe one edition. The three works share a project history, and the drafting and review sessions shared a provider. The sources document one operator resuming work across tools. The proposed test with a second operator has no reported result in these sources.
+
+Michael S. Moniz approved the 35 reconstructed checks in place of the unavailable original probes for Batch III-G only. The 33 archived cases and eight batch checks were run separately.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000039](entries/sse-000039.md) | 1 | `52580405dc74dbdaf7b1690f78cfb2263d19046862a42579f635985ca4d57192` |
