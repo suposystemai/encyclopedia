@@ -46,6 +46,7 @@ nav:
       - "The Arithmetic of Independence (EW-RP-001)": entries/sse-000036.md
       - "The Second Record": entries/sse-000037.md
       - "The Outboard Mind": entries/sse-000038.md
+      - "Operational Biography": entries/sse-000039.md
   - Release history: release-history.md
 theme:
   variant: modern
