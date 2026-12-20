@@ -48,6 +48,7 @@ nav:
       - "The Outboard Mind": entries/sse-000038.md
       - "Operational Biography": entries/sse-000039.md
       - "SupoLantern": entries/sse-000040.md
+      - "Charlie": entries/sse-000041.md
   - Release history: release-history.md
 theme:
   variant: modern
