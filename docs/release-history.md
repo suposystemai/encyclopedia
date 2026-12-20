@@ -215,3 +215,17 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000040](entries/sse-000040.md) | 2 | `c73afd185abb4ad9686d2782f91e2a44cf1805f60c6c4b9fcc1089ba65917f0f` |
+
+## December 20, 2026 - Batch III-I
+
+Michael S. Moniz accepted and cleared revision 3 of [Charlie](entries/sse-000041.md) on 20 December 2026. The catalogue now contains forty-one accepted entries.
+
+Meridian drafted the entry. A separate internal ChatGPT reviewer recorded FIX on revisions 1 and 2 and PASS on revision 3 on 20 December. The drafting and review sessions shared a provider. The reviewer checked the four cited pages, the panels in Chapters Five through Seven of the Reading edition and the related entry for [Under the Porch](entries/sse-000007.md).
+
+Revision 2 corrected the order of Charlie’s decision and the sparrow’s objection and revised two paraphrases. Revision 3 distinguishes Charlie’s assumption about finishing the rules from the mantis’s concern about who will carry on. The comparison of Charlie’s two answers is a reading of the fiction.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000041](entries/sse-000041.md) | 3 | `f2eb8c0f841608f2785bd1cfde1ad7179a76444c2777d974875eb5ed3b34c2a8` |
