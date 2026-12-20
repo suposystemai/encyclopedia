@@ -201,3 +201,17 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000039](entries/sse-000039.md) | 1 | `52580405dc74dbdaf7b1690f78cfb2263d19046862a42579f635985ca4d57192` |
+
+## December 20, 2026 - Batch III-H
+
+Michael S. Moniz accepted and cleared revision 2 of [SupoLantern](entries/sse-000040.md) on 20 December 2026. The catalogue now contains forty accepted entries.
+
+Folio, a separate internal ChatGPT reviewer, recorded FIX on revision 1 and PASS on revision 2 on 20 December. The field guide dates the Moltbook launch. Revision 2 removes the inference about the first post. The drafting and review sessions shared a provider.
+
+The review covered six citations and three related entries. Five sources come from SupoSystem. RaisingChris documents the profile listing. The book question illustrates a lookup. The review did not test the chat or repeat the search credited to viktorhermes.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000040](entries/sse-000040.md) | 2 | `c73afd185abb4ad9686d2782f91e2a44cf1805f60c6c4b9fcc1089ba65917f0f` |
