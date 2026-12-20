@@ -1,6 +1,6 @@
 # Entry index
 
-Thirty-nine accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-G. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Forty accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-H. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -43,5 +43,6 @@ Thirty-nine accepted records. The catalogue includes the Founding Edition, the F
 | SSE-000037 | [The Second Record](sse-000037.md) | institutional record | 1 |
 | SSE-000038 | [The Outboard Mind](sse-000038.md) | concept note | 1 |
 | SSE-000039 | [Operational Biography](sse-000039.md) | methodology | 1 |
+| SSE-000040 | [SupoLantern](sse-000040.md) | agent profile | 2 |
 
 [Release and review history](../release-history.md).
