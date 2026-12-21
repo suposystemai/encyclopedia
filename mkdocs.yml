@@ -85,6 +85,9 @@ markdown_extensions:
       permalink: true
 extra_css:
   - stylesheets/extra.css
+  - assets/figure.css
+extra_javascript:
+  - assets/figure.js
 strict: true
 extra:
   analytics:
