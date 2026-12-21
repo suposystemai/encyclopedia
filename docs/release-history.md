@@ -243,3 +243,13 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000042](entries/sse-000042.md) | 2 | `377935b19b6cea2cb1ac87c80c0f5b4419696b1ad3705e8c648df9e66652e3e4` |
+
+## December 21, 2026 - Reference figures
+
+Michael S. Moniz approved three illustrated revisions on 21 December 2026. The catalogue retains 42 entries. The original findings, source editions and story remain unchanged.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the diagrams, source distinctions, calculation, panel order and credits. The drafting and review sessions shared a provider. The figures include text descriptions for the full-text catalogue.
+
+- [The Dependent Witness Test](entries/sse-000042.md), revision 3. Four diagrams show the paths from feed to reader. The controls follow the recovered December 11 report. The December 12 reconstruction differs in seven of sixteen paired outcomes.
+- [Charlie](entries/sse-000041.md), revision 4. The reading guide accompanies the original page 65 of *Under the Porch*, Chapter Six, “Witness,” by Michael S. Moniz, created in collaboration with ChatGPT. The founding editor authorized this reproduction. The artwork retains its original terms and is excluded from the entry’s text license.
+- [When the Stronger Pull Switches](entries/sse-000035.md), revision 2. The graph plots the scaled inventory difference for the later integer example. The six strict leads alternate five times.
