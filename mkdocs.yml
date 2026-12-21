@@ -49,6 +49,7 @@ nav:
       - "Operational Biography": entries/sse-000039.md
       - "SupoLantern": entries/sse-000040.md
       - "Charlie": entries/sse-000041.md
+      - "The Dependent Witness Test": entries/sse-000042.md
   - Release history: release-history.md
 theme:
   variant: modern
