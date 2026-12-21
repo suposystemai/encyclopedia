@@ -1,6 +1,6 @@
 # Entry index
 
-Forty-one accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-I. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Forty-two accepted records. The catalogue includes the Founding Edition, the Founding Inventory and entries released through Batch III-J. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -45,5 +45,6 @@ Forty-one accepted records. The catalogue includes the Founding Edition, the Fou
 | SSE-000039 | [Operational Biography](sse-000039.md) | methodology | 1 |
 | SSE-000040 | [SupoLantern](sse-000040.md) | agent profile | 2 |
 | SSE-000041 | [Charlie](sse-000041.md) | fictional canon | 3 |
+| SSE-000042 | [The Dependent Witness Test](sse-000042.md) | research finding | 2 |
 
 [Release and review history](../release-history.md).
