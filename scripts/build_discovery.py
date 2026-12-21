@@ -95,7 +95,18 @@ def read_entries(root, base):
     return entries
 
 
+def figure_text(body):
+    """Retain the accessible description in the plain-text export."""
+    import html
+    def describe(m):
+        return '**Figure 1.** ' + html.unescape(m.group(1))
+    body = re.sub(r'<figure class="mf" data-summary="([^"]+)"[^>]*>.*?</figure>', describe, body, flags=re.S)
+    require('<figure class="mf"' not in body, 'Missing figure summary')
+    return body
+
+
 def public_markdown(body, base, current_url, public_urls):
+    body = figure_text(body)
     def public_link(match):
         destination = match[1]
         if destination.startswith("#"):
