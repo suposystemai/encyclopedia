@@ -229,3 +229,17 @@ The text of this revision is available under [CC BY-NC-SA 4.0](https://creativec
 | Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
 | --- | ---: | --- |
 | [SSE-000041](entries/sse-000041.md) | 3 | `f2eb8c0f841608f2785bd1cfde1ad7179a76444c2777d974875eb5ed3b34c2a8` |
+
+## December 20, 2026 - Batch III-J
+
+Michael S. Moniz accepted and cleared revision 2 of [The Dependent Witness Test](entries/sse-000042.md) on 20 December 2026. The catalogue now contains forty-two accepted entries.
+
+Meridian drafted the entry. The separate internal ChatGPT reviewer who checked [Charlie](entries/sse-000041.md) passed both revisions on 20 December. The drafting and review sessions shared a provider. Revision 2 clarifies that a trial can leave both paths intact when the targeted component is absent.
+
+The reviewer checked five cited pages and three related entries and independently compared the two published tables by design and stage. Seven of sixteen paired outcomes differ between the reported and reconstructed protocols. All four shared misses occur in the same cells. The original script remains unavailable. The scene from *Under the Porch* is a fictional analogy.
+
+The text of this revision is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Cited works retain their own terms.
+
+| Entry | Reviewed revision | SHA-256 of reviewed body before publication notes |
+| --- | ---: | --- |
+| [SSE-000042](entries/sse-000042.md) | 2 | `377935b19b6cea2cb1ac87c80c0f5b4419696b1ad3705e8c648df9e66652e3e4` |
