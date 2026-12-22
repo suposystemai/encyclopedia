@@ -34,9 +34,9 @@ Forty-two accepted records. The catalogue includes the Founding Edition, the Fou
 | SSE-000028 | [The Assay](sse-000028.md) | institutional record | 2 |
 | SSE-000029 | [The Supo Commonwealth](sse-000029.md) | institutional record | 1 |
 | SSE-000030 | [MICHAEL-1 - Building an External Mind](sse-000030.md) | historical record | 1 |
-| SSE-000031 | [SupoSystem Founding Inventory of 2026](sse-000031.md) | institutional record | 2 |
-| SSE-000032 | [Crosscurrents](sse-000032.md) | institutional record | 1 |
-| SSE-000033 | [Intellectual transmission and evidence methodology](sse-000033.md) | methodology | 1 |
+| SSE-000031 | [SupoSystem Founding Inventory of 2026](sse-000031.md) | institutional record | 3 |
+| SSE-000032 | [Crosscurrents](sse-000032.md) | institutional record | 2 |
+| SSE-000033 | [Intellectual transmission and evidence methodology](sse-000033.md) | methodology | 2 |
 | SSE-000034 | [MP-04 — The Falsification Register](sse-000034.md) | methodology | 2 |
 | SSE-000035 | [When the Stronger Pull Switches](sse-000035.md) | research finding | 2 |
 | SSE-000036 | [The Arithmetic of Independence (EW-RP-001)](sse-000036.md) | research finding | 2 |
