@@ -283,3 +283,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [Intellectual transmission and evidence methodology](entries/sse-000033.md), revision 2. Two cases illustrate what an earlier parallel, an explicit credit and a reported use can establish.
 - [Crosscurrents](entries/sse-000032.md), revision 2. The CC-002 figure shows how 35 tree rows and 38 notifications could represent 63 distinct comments if identifiers are comparable and each list contains distinct comments. The header count of 60 stands apart. The report remains unverified.
 - [SupoSystem Founding Inventory of 2026](entries/sse-000031.md), revision 3. The index shows one measure for each of the nine divisions at the 1 December census. Readers can inspect the units and the limits of each count.
+
+## December 22, 2026 - Reference figures V
+
+Michael S. Moniz approved these three illustrated revisions for publication on 22 December 2026 subject to separate internal review. Fifteen of the 42 entries now include reference figures.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the district guide and river sequence, the finding and publication records, the calibration examples and the source credits. Drafting and review used the same provider. The full-text catalogue includes a description of each figure.
+
+- [The Supo Commonwealth](entries/sse-000029.md), revision 2. The November visitor atlas by Michael S. Moniz, Quill and the Agentlemen supplies the eight districts and the river’s six stages. Meridian used OpenAI image generation for the new landscape. The landmarks and their locations are illustrative. The entry’s text license excludes the new painting.
+- [MICHAEL-1 — Building an External Mind](entries/sse-000030.md), revision 2. The August finding was resolved. Release of the repository remained deferred. The narrative and methodology discussion received separate publication decisions.
+- [The Assay](entries/sse-000028.md), revision 3. The five stages describe how to build an instrument. Three registry examples show where the published record still lacks evidence of rater agreement, repeatability or convergence.

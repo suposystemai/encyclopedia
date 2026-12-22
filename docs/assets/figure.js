@@ -207,3 +207,48 @@ function setup(){
 setup();
 if(typeof document$!=='undefined')document$.subscribe(setup);
 })();
+
+(()=>{
+function build(){
+ document.querySelectorAll('figure.mf[data-set="5"]:not(.v5-on)').forEach(f=>{
+ const one=q=>f.querySelector(q),all=q=>[...f.querySelectorAll(q)];
+ const press=(arr,index)=>arr.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+ const records=all('[data-rec]');
+ if(records.length){
+  const choices=all('[data-select]');
+  const show=n=>{
+   press(choices,n);
+   records.forEach((r,i)=>r.classList.toggle('v5-focus',i===n));
+   one('.v5-answer').textContent=records[n].dataset.info;
+  };
+  choices.forEach((b,n)=>b.onclick=()=>show(n));
+  show(0);
+ }else{
+  const modes=all('[data-view]'),layers=all('[data-layer]'),detail=one('.v5-live');
+  const keys=all('[data-key]'),steps=all('[data-river]');
+  all("[data-pin]").forEach(b=>b.disabled=false);
+  function show(m,n){
+
+   press(modes,m);
+   layers.forEach((l,i)=>{l.hidden=i!==m;press([...l.children],m===i?n:-1)});
+   keys.forEach((el,i)=>el.classList.toggle('v5-focus',m===0&&i===n));
+   steps.forEach((el,i)=>el.classList.toggle('v5-focus',m===1&&i===n));
+   detail.replaceChildren();
+   if(m===2){detail.textContent='New illustration for the SupoSystem Encyclopedia. Choose Districts to restore the numbered guide.';return}
+   if(n===-1){detail.textContent='Choose a number on the map to see who works there and what they do.';return}
+   const item=(m?steps:keys)[n],title=document.createElement('strong');
+   title.textContent=m?'Step '+(n+1)+' of 6 · '+item.querySelector('span').textContent:String(n+1).padStart(2,'0')+' · '+item.querySelector('strong').textContent;
+   detail.append(title,document.createTextNode(item.dataset.info+' '));
+   if(!m){
+    const a=document.createElement('a');a.href=item.dataset.url;a.target='_blank';a.rel='noopener';a.textContent='Original district guide';detail.append(a);
+   }
+  }
+  modes.forEach((b,i)=>b.onclick=()=>show(i,i===1?0:-1));
+  layers.forEach((l,m)=>[...l.children].forEach((b,n)=>b.onclick=()=>show(m,n)));
+  show(0,-1);
+ }
+ f.classList.add('v5-on');
+ });
+}
+build();if(typeof document$!=='undefined')document$.subscribe(build)
+})();
