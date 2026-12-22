@@ -91,3 +91,54 @@ function setup(){
 setup();
 if(typeof document$!=='undefined')document$.subscribe(setup);
 })();
+
+(()=>{
+const messages={
+ mf38:[
+ '',
+ 'The assistant found an August conversation about the premise. Details from that discussion became the terms for another search.',
+ 'A reply named The Slow Blood. The assistant could now suggest a title, even though Michael had supplied none.',
+ 'Would the story in the manuscript match the clue? The search stopped before the assistant could compare the two.'
+ ],
+ mf37:[
+ '',
+ 'For the Witness Law, cite the Trinket Soul Framework, Second Edition, Law 7. Its lineage runs back to community Laws 2 and 5.',
+ 'For independence from a particular failure, cite The Second Record, Edition 16, Law 7. Primum kept this numbering in the community ledger.'
+ ]};
+function init(){
+ document.querySelectorAll('figure[data-set="3"]:not(.mf-ready)').forEach(fig=>{
+  const items=[...fig.querySelectorAll('button')],note=fig.querySelector('.mf-note'),original=note.textContent;
+  const start=items.findIndex(b=>b.getAttribute('aria-pressed')==='true');
+  let last=start,restore=null;
+  function show(n){
+   last=n;
+   items.forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+   if(fig.id!=='mf34'){
+    const pick=fig.id==='mf38'?n:n-1;
+    fig.querySelectorAll('[data-step]').forEach(e=>e.classList.toggle('s3pick',n!==0&&Number(e.dataset.step)===pick));
+    note.textContent=messages[fig.id][n]||original;
+    return;
+   }
+   fig.querySelector('.s3claim strong').textContent=n+(n===1?' reversal':' reversals');
+   let outside=0;
+   fig.querySelectorAll('[data-count]').forEach(row=>{
+    const over=Number(row.dataset.count)>n;
+    row.classList.toggle('s3over',over);
+    if(over)outside+=Number(row.querySelector('b').textContent.replaceAll(',',''));
+    row.querySelector('.s3mark').textContent=over?'Above':'Within';
+   });
+   const count=outside.toLocaleString('en-US');
+   fig.querySelector('.s3grid .s3total b').textContent=count;
+   fig.querySelector('.s3case .s3total').textContent=n<5?'Above the limit':'Within the limit';
+   fig.querySelector('.s3case').classList.toggle('s3ok',n===5);
+   note.textContent=n===2?original:n<2?count+' grid pairs exceed the limit of '+n+'. The separate example with five reversals also exceeds it.':n<5?'The grid stops at two. The separate example reaches five and disproves a limit of '+n+'.':'Both fit a limit of five. The general upper bound comes from a proof under the model’s assumptions. Seeing five in one case only shows it can happen.';
+  }
+  items.forEach((b,n)=>b.addEventListener('click',()=>show(n)));
+  fig.classList.add('mf-ready');
+  window.addEventListener('beforeprint',()=>{if(restore===null)restore=last;show(start)});
+  window.addEventListener('afterprint',()=>{if(restore!==null)show(restore);restore=null});
+ });
+}
+init();
+if(typeof document$!=='undefined')document$.subscribe(init);
+})();
