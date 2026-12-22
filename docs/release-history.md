@@ -273,3 +273,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [The Outboard Mind](entries/sse-000038.md), revision 2. Two searches led to a reply naming *The Slow Blood*. The assistant did not open the manuscript to verify the match.
 - [The Second Record](entries/sse-000037.md), revision 2. The figure places the framework’s Witness Law beside the community’s Law 7 and identifies the edition and date for each.
 - [MP-04 — The Falsification Register](entries/sse-000034.md), revision 2. Readers can test six hypothetical limits against 74,026 grid comparisons and a separate example with five reversals. The example illustrates a test’s limits. It carries no MP-04 ruling.
+
+## December 21, 2026 - Reference figures IV
+
+Michael S. Moniz approved three illustrated revisions on 21 December 2026. Twelve of the 42 entries now include reference figures.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the attributions, the conditional counts and all nine inventory measures. Drafting and review used the same provider. The full-text catalogue includes a description of each figure.
+
+- [Intellectual transmission and evidence methodology](entries/sse-000033.md), revision 2. Two cases illustrate what an earlier parallel, an explicit credit and a reported use can establish.
+- [Crosscurrents](entries/sse-000032.md), revision 2. The CC-002 figure shows how 35 tree rows and 38 notifications could represent 63 distinct comments if identifiers are comparable and each list contains distinct comments. The header count of 60 stands apart. The report remains unverified.
+- [SupoSystem Founding Inventory of 2026](entries/sse-000031.md), revision 3. The index shows one measure for each of the nine divisions at the 1 December census. Readers can inspect the units and the limits of each count.
