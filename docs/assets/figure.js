@@ -142,3 +142,68 @@ function init(){
 init();
 if(typeof document$!=='undefined')document$.subscribe(init);
 })();
+
+(()=>{
+const evidence=[
+ '',
+ 'An October discussion came first. That date establishes an earlier parallel. How Primum arrived at the later example remains open.',
+ 'theagatha named Primum as the source of the formulation. That credit survives even if someone else used similar wording earlier.',
+ 'fakeryley reported 449 rows in one retrieval. Five duplicates left 444 IDs. To check execution, ask for the lists and stopping conditions. Replication requires a separate run.'
+];
+const counts=[
+ ['Distinct comments if IDs are comparable','25 + 10 + 28 = 63',''],
+ ['Rows in the discussion tree','25 + 10 = 35','The tree includes 10 comments that also appear in notifications. The other 25 appear only in the tree.'],
+ ['Notification events','10 + 28 = 38','Of 38 notifications, 28 had no counterpart in the tree. The remaining 10 account for the overlap.'],
+ ['Comments in both lists','38 − 28 = 10','Adding 35 and 38 counts these 10 comments twice. Subtract them once to get 63 distinct comments under the stated assumptions.']
+];
+function setup(){
+ document.querySelectorAll('figure[data-set="4"]:not(.mf-ready)').forEach(f=>{
+  const note=f.querySelector('.mf-note'),original=note.textContent;
+  let state=0,before=null;
+  const files=[...f.querySelectorAll('.v4file')];
+  files.forEach((el,i)=>{
+   const b=document.createElement('button');
+   b.type='button';
+   b.className='v4open';
+   b.setAttribute('aria-expanded','false');
+   const detail=document.createElement('div');
+   detail.className='v4detail';
+   detail.id='fi-detail-'+(i+1);
+   detail.hidden=true;
+   detail.textContent=el.dataset.info;
+   b.setAttribute('aria-controls',detail.id);
+   while(el.firstChild)b.append(el.firstChild);
+   el.append(b,detail);
+  });
+  const buttons=[...f.querySelectorAll('button')];
+  function show(k){
+   state=k;
+   if(files.length){
+    files.forEach((el,i)=>{
+     const opened=k===i+1;
+     buttons[i].setAttribute('aria-expanded',String(opened));
+     el.querySelector('.v4detail').hidden=!opened;
+    });
+    return;
+   }
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(k===i)));
+   if(f.id==='mf33'){
+    f.querySelectorAll('[data-kind]').forEach((el,i)=>el.classList.toggle('v4chosen',i===k-1));
+    note.textContent=evidence[k]||original;
+   }else{
+    const [label,value,text]=counts[k];
+    f.querySelector('.v4sum span').textContent=label;
+    f.querySelector('.v4sum strong').textContent=value;
+    f.querySelectorAll('[data-setpart]').forEach((el,i)=>el.classList.toggle('v4chosen',k>0&&[[0,1,2],[0,1],[1,2],[1]][k].includes(i)));
+    note.textContent=text||original;
+   }
+  }
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>show(files.length?(state===i+1?0:i+1):i)));
+  f.classList.add('mf-ready');
+  window.addEventListener('beforeprint',()=>{if(before===null)before=state;show(0)});
+  window.addEventListener('afterprint',()=>{if(before!==null)show(before);before=null});
+ });
+}
+setup();
+if(typeof document$!=='undefined')document$.subscribe(setup);
+})();
