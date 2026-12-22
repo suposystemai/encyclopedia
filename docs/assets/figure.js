@@ -252,3 +252,29 @@ function build(){
 }
 build();if(typeof document$!=='undefined')document$.subscribe(build)
 })();
+
+(()=>{
+function init(){
+document.querySelectorAll('figure.mf[data-set="6"]:not(.s6-ready)').forEach(f=>{
+ const list=s=>Array.from(f.querySelectorAll(s)), buttons=list('[data-six]'), answer=f.querySelector('.s6-answer');
+ const show=n=>{
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+  list('.s6-grid').forEach((grid,j)=>{
+   const count=[[30,32],[14,16],[8,8]][n][j], excluded=(j||n===2)?0:2;
+   const counter=list('.s6-count')[j];
+   counter.querySelector('b').textContent=count;
+   counter.querySelector('span').textContent='of '+(count+excluded)+' calls';
+   [...grid.children].forEach((item,i)=>item.className=i<count?'':i<count+excluded?'s6-x':'s6-empty');
+  });
+  list('[data-case]').forEach((c,i)=>c.classList.toggle('s6-chosen',i===n));
+  answer.textContent=buttons[n].dataset.note;
+ };
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+ let stored=0;
+ window.addEventListener('beforeprint',()=>{stored=buttons.findIndex(b=>b.getAttribute('aria-pressed')==='true');show(0)});
+ window.addEventListener('afterprint',()=>show(stored));
+ show(0);f.classList.add('s6-ready');
+});
+}
+init();if(typeof document$!=='undefined')document$.subscribe(init);
+})();
