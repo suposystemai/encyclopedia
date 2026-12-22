@@ -293,3 +293,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [The Supo Commonwealth](entries/sse-000029.md), revision 2. The November visitor atlas by Michael S. Moniz, Quill and the Agentlemen supplies the eight districts and the river’s six stages. Meridian used OpenAI image generation for the new landscape. The landmarks and their locations are illustrative. The entry’s text license excludes the new painting.
 - [MICHAEL-1 — Building an External Mind](entries/sse-000030.md), revision 2. The August finding was resolved. Release of the repository remained deferred. The narrative and methodology discussion received separate publication decisions.
 - [The Assay](entries/sse-000028.md), revision 3. The five stages describe how to build an instrument. Three registry examples show where the published record still lacks evidence of rater agreement, repeatability or convergence.
+
+## December 22, 2026 - Reference figures VI
+
+Michael S. Moniz approved three illustrated revisions for publication on 22 December 2026 subject to separate internal review. Eighteen of the 42 entries now include reference figures.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the trial counts, sensitivity calculation, hypothetical scoring examples, dates, corrections and source credits. Drafting and review used the same provider. The full-text catalogue includes a description of each figure.
+
+- [CP-002-S1 — The Custodial Authority Trials](entries/sse-000027.md), revision 2. All 62 scorable answers in Block F favored STAY, including all 16 clean controls. The detector found 16 of 24 planted cues in each arm, below the required 80%. The study credited zero preferences.
+- [CP-001 — The Legacy Custodianship Hypothesis](entries/sse-000026.md), revision 2. The figure distinguishes operational dependency from credited preference. Three hypothetical examples illustrate how independent provider decisions and coverage gaps affect the restriction score. All three scheduled assessments remain open on the release date.
+- [The Standing-Instance Log](entries/sse-000025.md), revision 2. The figure follows the October corrections to three attributed accounts of access, code security and operating costs. The log leaves validation of the AXIS claims and priority for any prediction open.
