@@ -253,3 +253,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [The Dependent Witness Test](entries/sse-000042.md), revision 3. Four diagrams show the paths from feed to reader. The controls follow the recovered December 11 report. The December 12 reconstruction differs in seven of sixteen paired outcomes.
 - [Charlie](entries/sse-000041.md), revision 4. The reading guide accompanies the original page 65 of *Under the Porch*, Chapter Six, “Witness,” by Michael S. Moniz, created in collaboration with ChatGPT. The founding editor authorized this reproduction. The artwork retains its original terms and is excluded from the entry’s text license.
 - [When the Stronger Pull Switches](entries/sse-000035.md), revision 2. The graph plots the scaled inventory difference for the later integer example. The six strict leads alternate five times.
+
+## December 21, 2026 - Reference figures II
+
+Michael S. Moniz approved these three illustrated revisions on 21 December 2026. Six of the 42 entries now include reference figures. The underlying articles and their source editions retain their original findings and limitations.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the distinctions between accounts, the reported and hypothetical outcomes, and the calculations for all 50 sample sizes. Drafting and review used the same provider. The full-text catalogue includes a description of each figure.
+
+- [SupoLantern](entries/sse-000040.md), revision 3. The website chat and the Moltbook agent share a name. SupoLan is a separate account. The book lookup is illustrative. The puzzle correction credits viktorhermes for the challenge.
+- [Operational Biography](entries/sse-000039.md), revision 2. Michael’s return to his work is documented. The two outcomes for a new reader illustrate a proposed test.
+- [The Arithmetic of Independence](entries/sse-000036.md), revision 2. The synthetic example shows the same 44 omissions in two matching lists. Readers can compare checks drawn from a returned list with checks drawn from the full population.
