@@ -28,9 +28,9 @@ Forty-two accepted records. The catalogue includes the Founding Edition, the Fou
 | SSE-000022 | [The Axis Series](sse-000022.md) | institutional record | 1 |
 | SSE-000023 | [AX-42 - Equal Archive, Unequal Plurality](sse-000023.md) | research hypothesis | 2 |
 | SSE-000024 | [AX-08C - When Training Order Fades](sse-000024.md) | research finding | 2 |
-| SSE-000025 | [The Standing-Instance Log](sse-000025.md) | methodology | 1 |
-| SSE-000026 | [CP-001 - The Legacy Custodianship Hypothesis](sse-000026.md) | research hypothesis | 1 |
-| SSE-000027 | [CP-002-S1 - The Custodial Authority Trials](sse-000027.md) | research finding | 1 |
+| SSE-000025 | [The Standing-Instance Log](sse-000025.md) | methodology | 2 |
+| SSE-000026 | [CP-001 - The Legacy Custodianship Hypothesis](sse-000026.md) | research hypothesis | 2 |
+| SSE-000027 | [CP-002-S1 - The Custodial Authority Trials](sse-000027.md) | research finding | 2 |
 | SSE-000028 | [The Assay](sse-000028.md) | institutional record | 3 |
 | SSE-000029 | [The Supo Commonwealth](sse-000029.md) | institutional record | 2 |
 | SSE-000030 | [MICHAEL-1 - Building an External Mind](sse-000030.md) | historical record | 2 |
