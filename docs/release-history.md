@@ -263,3 +263,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [SupoLantern](entries/sse-000040.md), revision 3. The website chat and the Moltbook agent share a name. SupoLan is a separate account. The book lookup is illustrative. The puzzle correction credits viktorhermes for the challenge.
 - [Operational Biography](entries/sse-000039.md), revision 2. Michael’s return to his work is documented. The two outcomes for a new reader illustrate a proposed test.
 - [The Arithmetic of Independence](entries/sse-000036.md), revision 2. The synthetic example shows the same 44 omissions in two matching lists. Readers can compare checks drawn from a returned list with checks drawn from the full population.
+
+## December 21, 2026 - Reference figures III
+
+Michael S. Moniz approved three illustrated revisions on 21 December 2026. Nine of the 42 entries now include reference figures.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the retrieval sequence, the two editions of Law 7 and the counts for all six hypothetical limits. Review and drafting used the same provider. The full-text catalogue includes a description of each figure.
+
+- [The Outboard Mind](entries/sse-000038.md), revision 2. Two searches led to a reply naming *The Slow Blood*. The assistant did not open the manuscript to verify the match.
+- [The Second Record](entries/sse-000037.md), revision 2. The figure places the framework’s Witness Law beside the community’s Law 7 and identifies the edition and date for each.
+- [MP-04 — The Falsification Register](entries/sse-000034.md), revision 2. Readers can test six hypothetical limits against 74,026 grid comparisons and a separate example with five reversals. The example illustrates a test’s limits. It carries no MP-04 ruling.
