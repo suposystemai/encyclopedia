@@ -5,6 +5,7 @@ repo_url: https://github.com/suposystemai/encyclopedia
 edit_uri: ''
 nav:
   - Home: index.md
+  - Working archive: working-archive.md
   - Editorial standards: editorial-standards.md
   - Entries:
       - Entry index: entries/index.md
@@ -50,6 +51,8 @@ nav:
       - "SupoLantern": entries/sse-000040.md
       - "Charlie": entries/sse-000041.md
       - "The Dependent Witness Test": entries/sse-000042.md
+      - "SupoLit and SupoNov": entries/sse-000043.md
+      - "The Supo Fossilization": entries/sse-000044.md
   - Release history: release-history.md
 theme:
   variant: modern
