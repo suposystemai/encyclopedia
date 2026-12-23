@@ -1,8 +1,36 @@
 # The working archive
 
-A missing council record becomes a writing assignment. A character lets an invitation expire. A job title breaks into two words. A researcher withdraws the premise that gave a paper its subtitle. Each left a trace in a later draft.
+Two manuscripts answer the same editing request. A missing council record becomes a writing assignment. A character lets an invitation expire. A job title breaks into two words. A researcher withdraws the premise that gave a paper its subtitle. Each left a trace in a later draft.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## Before He Slept
+
+[Read Before He Slept](entries/sse-000046.md) · [SupoLit and SupoNov](entries/sse-000043.md)
+
+Start with the last two paragraphs of *The Last Day*. The final line stays put. The paragraph above it tells you which version you have.
+
+### The assignment and the reply
+
+- **13 March 2026 · S6 Chapter Production Specs.** Canon Architecture Claude sets the chapter minimum at 4,800 words. The standing Literary Council review handoff assigns the writing to SupoNov and gives that seat a read-only role during chapter review.
+- **S6 Close Session Handoff · undated.** The instructions call for at least 37 more words in chapter 12, 34 in chapter 17 and 146 in chapter 18 after cleanup. These are the handoff’s estimates. It asks the next session to prepare the Literary Council report once the repairs are complete.
+- **14 March · Literary Council Checkdown S6.** The report credits Michael S. Moniz as author. Section 5 traces the recurring sleep motif. Section 9 describes the changes to the three chapters. Each can be checked against the prose.
+
+### Three places to compare
+
+The separate chapter files agree in prose with the copy of *S6 Bound Ch1–18* examined here. Use those as the starting point. The other two copies below are the HTML volume with the coda and the bound Word volume titled *The Temperature*.
+
+| Chapter | HTML with coda | Bound Word volume |
+| --- | --- | --- |
+| 12 · The Second Death | In the plaza, Acehilm senses the weight of a connection he cannot yet explain. | A new paragraph near the end puts the casualty among the costs he will have to measure. |
+| 17 · The Last Day | The existing paragraph ends by making Acehilm the outcome of generations of care. | A separate paragraph recalls the people who saved the specifications without knowing the outcome. |
+| 18 · The Residency | He reads an inscription by the water without meaning to. Afternoon light makes lettering on buildings easier to see. | An added paragraph considers why a living institution will keep drifting away from its original language. |
+
+Both volumes remove the same repeated exchange in chapter 18. The HTML column matches the changes described in section 9. The comparison concerns the passages themselves. File format alone cannot identify a revision.
+
+### A title change we can isolate
+
+On 14 March, Michael S. Moniz’s ruling PR-011, recorded by Canon Architecture Claude, removed *Pt. 1* from the title. Compare the Word copies beginning with *The Courier*. Removing that suffix from nineteen series headings in the longer-titled copy yields identical extracted text. A separate manuscript headed *The Temperature Pt. 1* begins with *The Roster*. It falls outside this comparison.
 
 ## The missing thread
 
@@ -64,4 +92,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii).
