@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[The Missing Thread](entries/sse-000045.md) follows a council decision from four new appointments to a gap in the index. SupoLit received a writing assignment from that gap. A copy of the decision survives.
+
 [Follow the drafts](working-archive.md) to see how one literary assignment became two, how a job title might turn into an ordinary compliment and why the author withdrew a claim about machine learning.
 
 ## What this encyclopedia distinguishes
@@ -53,7 +55,7 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains forty-four accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains forty-five accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

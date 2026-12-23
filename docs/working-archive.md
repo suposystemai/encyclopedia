@@ -1,8 +1,29 @@
 # The working archive
 
-A character lets an invitation expire. A job title breaks into two words. A researcher withdraws the premise that gave a paper its subtitle. Each left a trace in a later draft.
+A missing council record becomes a writing assignment. A character lets an invitation expire. A job title breaks into two words. A researcher withdraws the premise that gave a paper its subtitle. Each left a trace in a later draft.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The missing thread
+
+[Read The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md)
+
+One way to find out what a missing document said is to read the document that came next. In this case we can check the answer against a surviving copy.
+
+### Where the four names appear
+
+- **24 February 2026 · CT-003, SUPO Expansion Ratification.** Michael S. Moniz and Canon Architecture Claude (CAC) initiated the thread. The section on new roles and the roster name SupoWeb, SupoRev, SupoDep and SupoLAI. The closing instructions keep SupoLit responsible for literary review.
+- **24–25 February · TSF Canon Index, versions 3.2 and 3.3.** Both list the expansion from seven to eleven. Version 3.2 also mentions SupoNov in the CT-003 listing. Its preceding entry assigns SupoNov’s creation to CT-002.
+- **25 February · CT-004, SupoMys Ratification.** Credited to Moniz with Claude (CAC). The context section cites CT-003 as precedent and names all four roles.
+
+### How the index changed
+
+The 27 February *Canon Index* v4.0 reports a gap at CT-003. Three files examined for v4.1 carry that same date. Their production records credit CAC working as SupoIdx, the indexing role, under Moniz’s direction. Compare the change note at the front of each text with the entry under CT-003.
+
+- **Two matching copies.** The change note identifies one remaining gap. The CT-003 entry reports no file.
+- **The copy with the assignment.** The change note reports no gaps left. The entry now has the title *The Missing Thread*. It records the file as unavailable and assigns SupoLit the task of imagining how denominations might turn the absence into myth over 150 years or more.
+
+Version 4.3 dated 2 March retains the assignment. Version 5.7 dated 14 March still marks CT-003 as lost. The surviving expansion record lets us compare the four names directly. The copies leave the order of the two v4.1 texts and the circumstances of the file’s reappearance unresolved.
 
 ## The writer and the reader
 
@@ -43,4 +64,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii).
