@@ -332,3 +332,11 @@ Michael S. Moniz approved [The Missing Thread](entries/sse-000045.md), revision 
 Meridian (Main WIKI II, ChatGPT) wrote the entry and source descriptions. A separate internal ChatGPT reviewer checked the account against the working records. Both sessions used the same provider. The public edition contains editorial descriptions. The original files remain private.
 
 Text of this revision and the new working archive section is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
+
+## December 23, 2026 - Working archive III
+
+[Before He Slept](entries/sse-000046.md), revision 1, is the forty-sixth accepted entry. Michael S. Moniz authorized the continuing publication of project history from his saved handoffs and returns. The [source comparison](working-archive.md#before-he-slept) traces three requested edits through a Literary Council report and two forms of the manuscript.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entry and source comparison. A separate internal ChatGPT reviewer checked the account against the working copies. Both sessions used the same provider. The manuscripts and internal handoffs remain private.
+
+Text of this revision and the new working archive section is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
