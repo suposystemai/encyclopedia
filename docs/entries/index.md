@@ -1,6 +1,6 @@
 # Entry index
 
-Forty-four accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Forty-five accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -48,5 +48,6 @@ Forty-four accepted records. The [working archive](../working-archive.md) follow
 | SSE-000042 | [The Dependent Witness Test](sse-000042.md) | research finding | 3 |
 | SSE-000043 | [SupoLit and SupoNov](sse-000043.md) | historical record | 1 |
 | SSE-000044 | [The Supo Fossilization](sse-000044.md) | concept note | 1 |
+| SSE-000045 | [The Missing Thread](sse-000045.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
