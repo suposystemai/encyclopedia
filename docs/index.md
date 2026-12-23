@@ -36,6 +36,10 @@
   </a>
 </div>
 
+## The working archive
+
+[Follow the drafts](working-archive.md) to see how one literary assignment became two, how a job title might turn into an ordinary compliment and why the author withdrew a claim about machine learning.
+
 ## What this encyclopedia distinguishes
 
 <div class="supo-principle-grid">
@@ -49,7 +53,7 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains forty-two accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains forty-four accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

@@ -313,3 +313,14 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [The Axis Series](entries/sse-000022.md), revision 2. The AXIS Observatory maps the seven Omnibus volumes to reading routes. Volume 0 documents the shelf as of 9 August 2026. The November studies have separate records.
 - [AX-08C — When Training Order Fades](entries/sse-000024.md), revision 3. At 256 readout updates the native contrast fell within the practical margin, while swapping hidden layers still revealed a meaningful difference. The chart preserves the earlier replication caveat.
 - [AX-42 — Equal Archive, Unequal Plurality](entries/sse-000023.md), revision 3. The figure distinguishes the June proposal from the November pilots. The reviewer checked the pilot counts against revision 2 and the identifiers against the publication directory. The Zenodo abstracts were unavailable for a fresh check. The pilots leave the broader question about diversity across model families open.
+
+## December 23, 2026 - Working archive
+
+Michael S. Moniz authorized publication of SupoSystem project history from his saved working documents on 23 December 2026. The [working archive](working-archive.md) opens with two new entries and a comparison of four drafts of [AX-08C](entries/sse-000024.md). The catalogue now contains forty-four entries.
+
+- [SupoLit and SupoNov](entries/sse-000043.md), revision 1. The open council proposal, the subsequent expansion record and the operational registry document different stages of the division of literary work.
+- [The Supo Fossilization](entries/sse-000044.md), revision 1. The entry distinguishes the five-stage account from the speculative sixth stage in a longer copy.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and source descriptions. A separate internal ChatGPT reviewer checked the accounts against working copies and published material. Both sessions used the same provider. The public descriptions preserve project history while the underlying private records remain with the author.
+
+Text of these two revisions and the working archive page is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
