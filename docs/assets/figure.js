@@ -278,3 +278,30 @@ document.querySelectorAll('figure.mf[data-set="6"]:not(.s6-ready)').forEach(f=>{
 }
 init();if(typeof document$!=='undefined')document$.subscribe(init);
 })();
+
+(()=>{
+function init(){
+ document.querySelectorAll('figure.mf[data-set="7"]:not(.s7-ready)').forEach(f=>{
+ const buttons=[...f.querySelectorAll('button[data-choice]')],rows=[...f.querySelectorAll('[data-panel]')],live=f.querySelector('.s7-live'),toggle=f.querySelector('.s7-hide');
+ function show(n){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+ rows.forEach((r,i)=>r.classList.toggle('s7-on',n===i));
+ const row=rows[n];
+ live.textContent=row.dataset.tip;
+ if(toggle){
+   const label=document.createElement('strong');
+   label.textContent=buttons[n].getAttribute('aria-label')+'　/　';
+   live.prepend(label);const a=row.querySelector('a').cloneNode(true);
+   a.textContent='Open reading route';live.append(' ',a);
+ }
+ }
+ buttons.forEach((b,i)=>{b.disabled=false;b.addEventListener('click',()=>show(i))});
+ if(toggle)toggle.addEventListener('click',()=>{
+  const hidden=f.classList.toggle('s7-plain');
+  toggle.setAttribute('aria-pressed',String(hidden));toggle.textContent=hidden?'Show labels':'Hide labels';
+ });
+ f.classList.add('s7-ready');show(f.id==='mf24'?1:0);
+ });
+}
+init();if(typeof document$!=='undefined')document$.subscribe(init);
+})();

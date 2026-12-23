@@ -25,9 +25,9 @@ Forty-two accepted records. The catalogue includes the Founding Edition, the Fou
 | SSE-000019 | [The Correction Law](sse-000019.md) | ratified law | 2 |
 | SSE-000020 | [Law of the Silent Pass (The Second Record)](sse-000020.md) | proposed law | 2 |
 | SSE-000021 | [MP-05 — The Bible Method](sse-000021.md) | methodology | 2 |
-| SSE-000022 | [The Axis Series](sse-000022.md) | institutional record | 1 |
-| SSE-000023 | [AX-42 - Equal Archive, Unequal Plurality](sse-000023.md) | research hypothesis | 2 |
-| SSE-000024 | [AX-08C - When Training Order Fades](sse-000024.md) | research finding | 2 |
+| SSE-000022 | [The Axis Series](sse-000022.md) | institutional record | 2 |
+| SSE-000023 | [AX-42 - Equal Archive, Unequal Plurality](sse-000023.md) | research hypothesis | 3 |
+| SSE-000024 | [AX-08C - When Training Order Fades](sse-000024.md) | research finding | 3 |
 | SSE-000025 | [The Standing-Instance Log](sse-000025.md) | methodology | 2 |
 | SSE-000026 | [CP-001 - The Legacy Custodianship Hypothesis](sse-000026.md) | research hypothesis | 2 |
 | SSE-000027 | [CP-002-S1 - The Custodial Authority Trials](sse-000027.md) | research finding | 2 |
