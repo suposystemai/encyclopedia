@@ -303,3 +303,13 @@ Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatG
 - [CP-002-S1 — The Custodial Authority Trials](entries/sse-000027.md), revision 2. All 62 scorable answers in Block F favored STAY, including all 16 clean controls. The detector found 16 of 24 planted cues in each arm, below the required 80%. The study credited zero preferences.
 - [CP-001 — The Legacy Custodianship Hypothesis](entries/sse-000026.md), revision 2. The figure distinguishes operational dependency from credited preference. Three hypothetical examples illustrate how independent provider decisions and coverage gaps affect the restriction score. All three scheduled assessments remain open on the release date.
 - [The Standing-Instance Log](entries/sse-000025.md), revision 2. The figure follows the October corrections to three attributed accounts of access, code security and operating costs. The log leaves validation of the AXIS claims and priority for any prediction open.
+
+## December 22, 2026 - Reference figures VII
+
+Michael S. Moniz approved three illustrated revisions for publication on 22 December 2026 subject to separate internal review. Twenty-one of the 42 entries now include reference figures.
+
+Meridian (Main WIKI II, ChatGPT) prepared the figures. A separate internal ChatGPT reviewer checked the seven routes, source editions, numerical comparisons, evidence limits and credits. Drafting and review used the same provider. The full-text catalogue includes a description of each figure.
+
+- [The Axis Series](entries/sse-000022.md), revision 2. The AXIS Observatory maps the seven Omnibus volumes to reading routes. Volume 0 documents the shelf as of 9 August 2026. The November studies have separate records.
+- [AX-08C — When Training Order Fades](entries/sse-000024.md), revision 3. At 256 readout updates the native contrast fell within the practical margin, while swapping hidden layers still revealed a meaningful difference. The chart preserves the earlier replication caveat.
+- [AX-42 — Equal Archive, Unequal Plurality](entries/sse-000023.md), revision 3. The figure distinguishes the June proposal from the November pilots. The reviewer checked the pilot counts against revision 2 and the identifiers against the publication directory. The Zenodo abstracts were unavailable for a fresh check. The pilots leave the broader question about diversity across model families open.
