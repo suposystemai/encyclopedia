@@ -389,3 +389,14 @@ Michael S. Moniz authorized the history of the fiction reset and the investigati
 - [Where Chapter Eleven Went Wrong](entries/sse-000055.md), revision 1. A fourteen-chapter restart, four chapters set aside in a single book, three matching rebuilds and a continuity correction.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-million-word-reset). A separate internal ChatGPT reviewer checked the evidence and passed both entries. Drafting and review used the same provider. Source manuscripts and existing editions are unchanged.
+
+## December 24, 2026 - Working archive IX
+
+Michael S. Moniz authorized the working archive histories. This installment follows the changing plots and reading order of *The Expenditure*. The catalogue contains fifty-seven accepted entries.
+
+- [The Seven Master Timelines](entries/sse-000056.md), revision 1. The February plan, seven March timelines and the passage of the twenty into Book Nine.
+- [The Name and the Room](entries/sse-000057.md), revision 1. The S3 instructions, the S4 signature and the room that returns in the B6 draft.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [comparison tables](working-archive.md#the-seven-master-timelines). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider.
+
+Catalogue correction for SSE-000054 and SSE-000055. The related-entry identifiers now match the links in the published articles. This removes duplicate identifiers and a self-reference. Both article bodies and their review hashes are unchanged.
