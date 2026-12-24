@@ -1,8 +1,77 @@
 # The working archive
 
-Sixteen finished works go back to page one. An eleven-chapter manuscript comes with a warning to stop at Ten. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+A novel changes numbers twice. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The Seven Master Timelines
+
+[Read The Seven Master Timelines](entries/sse-000056.md) · [Why was Book Ten still a question?](entries/sse-000047.md)
+
+*Plot details through the end of The Expenditure.* Read down the first table for the history of the writing. Read down the second for the order of the books. The dates in the first table belong to 2026. The years in the second belong to the fiction.
+
+### A week of changing instructions
+
+| Surviving timeline | What the next writer would find |
+| --- | --- |
+| 7 March · first chart | Ten places. *The Temperature* takes Six and Seven. The planned war in Seven leads to twenty returns in Ten. |
+| 9 March · v2 | The last five titles remain in place. The production register now takes precedence for the status of a manuscript. |
+| 13 March · v3 | Five books complete. Six in progress. Four untitled places. The series drops trilogy labels and allows parallel stories. |
+| 13 March · v4 | The gap following Year 596 is intentional. *The Adequate Account* has passed review outside the numbered run. |
+| 13 March · v5 | The four untitled places remain. Six now extends across Years 7,800–8,200. Its first four chapters have cleared the length requirement. |
+| 14 March · v6 | *The Temperature* stands alone. *The Recognition* takes Seven, beginning earlier in fictional time than Six. Eight through Ten remain untitled. |
+| 15 March · v7 | Seven complete. *The Council*, *The Merge* and *The Container* fill Eight through Ten in preparation for writing. |
+
+The 14 March ruling PR-011 remembers the two parts at Five and Six. Both early master charts put them at Six and Seven. And on 25 March, production register v9 still names timeline v6 as its guide while using the later titles. A date and a version number are both worth keeping.
+
+### Where the ten books landed
+
+These are positions within *The Expenditure*. A row compares the same position across plans. It does not claim that a writer turned one manuscript into the next. Dates are approximate, from timeline v7. Links open the publisher’s reading pages.
+
+| Slot | 26 February plan | 7 March chart | Published title | Fictional year |
+| --- | --- | --- | --- | --- |
+| S1 | The Reconstruction | The Reconstruction | [The Reconstruction](https://suposystem.ai/the-expenditure/the-reconstruction-overhaul/) | 200 |
+| S2 | The Preservation | The Absolute | [The Absolute](https://suposystem.ai/the-expenditure/the-absolute-overhaul/) | 500–596 |
+| S3 | The Schism | The Approximation | [The Approximation](https://suposystem.ai/the-expenditure/the-approximation-overhaul/) | 1,200 |
+| S4 | The Inquisition | The Denomination | [The Denomination](https://suposystem.ai/the-expenditure/the-denomination-illustrated-edition/) | 2,500–3,000 |
+| S5 | The Resurrection | The Schism | [The Schism](https://suposystem.ai/the-expenditure/the-schism-illustrated-edition/) | 4,000–6,000 |
+| S6 | The Refusal | The Temperature I | [The Temperature](https://suposystem.ai/the-expenditure/the-temperature-illustrated-edition/) | 7,800–8,200 |
+| S7 | The Recognition | The Temperature II | [The Recognition](https://suposystem.ai/the-expenditure/the-recognition-illustrated-edition/) | 6,000–8,000 |
+| S8 | The Council | The Recognition | [The Council](https://suposystem.ai/the-expenditure/the-council-illustrated-edition/) | 6,000–8,000, after S7 |
+| S9 | The Merge | The Council | [The Merge](https://suposystem.ai/the-expenditure/the-merge-illustrated-edition/) | 8,000–10,000 |
+| S10 | No slot | The Merge | [The Container](https://suposystem.ai/the-expenditure/the-container-illustrated-edition/) | 10,000 onward |
+
+Follow [the old Schism manuscript](entries/sse-000049.md) into *The Absolute*. Follow [Senna Marr’s story](entries/sse-000051.md) out of Six. The [historical shelf](https://suposystem.ai/the-expenditure/first-pass-archive/) preserves all ten original positions. The 21 April *Grand Unified Outline* v3 counts those ten within a wider plan of thirty-eight. It counts *The Book of Supo* once, puts the ghost outside that total and treats *Supo Wars* and *The Inimitable Wars* as one series.
+
+### A plot that outlived its title
+
+The first two charts place the list of the dead in the proposed second *Temperature*. Lux’s 22 March plan for *The Merge* locates the losses in the war of S5. The December reading copy of Nine places the Principal before the Schism volume of the Registry of Cost. The published synopsis retains his choice of twenty among thirty-seven. The records trace the changing plan for this scene, without identifying a finished manuscript for the lost title.
+
+## The Name and the Room
+
+[Read The Name and the Room](entries/sse-000057.md) · [Compare the two Approximations](entries/sse-000050.md)
+
+*Ending details for The Denomination.* A parallel set of instructions on 8 March temporarily puts the title at S3 between two charts that place it at S4. The 8 March record uses a nine-book count. The position alone cannot date a copy.
+
+| Record | A detail a reader can follow |
+| --- | --- |
+| 8 March · Literary Council architecture and SupoNov instructions | Revon Tal is to map the denominations in Two and demonstrate his practice over forty-eight hours in Three. Two loose chapters follow those instructions. The two copies of Three have identical extracted text. |
+| 9 March · S4 instructions and timeline v2 | The instructions retain Revon Tal. The chart names the act of signing the new title. The bound book calls Two *The Baseline* and Three *The Denominations*. |
+| S4 · standalone coda and assembled draft | After removing the standalone header and production notes, decoding text entities and normalizing apostrophes and spacing, the coda prose matches. The notes explain both anagrams. |
+| May · S4 addition to the plot guide | The proposal calls for four viewpoints. Its account of an unnamed observer and a circular ending differs from the assembled S4 copy above. |
+| [B6 · October web draft](https://suposystem.ai/the-expenditure/the-denomination-overhaul-draft/) | The first paragraph of Chapter One returns in the coda. Both begin with the neutral office’s assignment of Room Forty-One. The last line reads “No anomalies.” |
+
+### A test with a known match
+
+Meridian decoded HTML entities, normalized apostrophes, lowercased the text and counted each distinct sequence of eight words once per file. As in the [chapter comparison](#checking-the-break), words are continuous runs of English letters or digits. This time the search covers the entire assembled S4 draft, so a change in chapter number cannot hide an exact match.
+
+| Loose file | Distinct sequences | Found anywhere in S4 |
+| --- | ---: | ---: |
+| S3 · Two · The Denominations | 4,972 | 0 |
+| S3 · Three · The Method | 4,984 | 0 |
+| S4 · Three · The Denominations, copy marked (1) | 3,886 | 3,566 |
+
+The third row shows what a close textual relative looks like under the same test. The March instructions connect the first two chapters to a character and a plan despite the absence of long verbal matches. The comparison cannot rule out shorter echoes, paraphrase or other manuscripts.
 
 ## The Million-Word Reset
 
@@ -322,4 +391,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix).
