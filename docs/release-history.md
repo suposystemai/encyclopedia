@@ -351,3 +351,14 @@ Michael S. Moniz authorized the continuing publication of project history from s
 Meridian (Main WIKI II, ChatGPT) prepared the entries and source comparisons. A separate internal ChatGPT reviewer checked the accounts. Drafting and review used the same provider. Private manuscripts, working records and retrieval links remain outside the public repository.
 
 Text of these revisions and the new working archive sections is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
+
+## December 24, 2026 - Working archive V
+
+Michael S. Moniz authorized publication of this history from the saved working records. The catalogue now contains forty-nine accepted entries.
+
+- [The Novel That Changed Its Name](entries/sse-000049.md), revision 1. The [five changed lines](working-archive.md#every-changed-line) identify the retitling of a March manuscript. A separate opening identifies the Book Five novel.
+- [Does Book Ten Exist?](entries/sse-000047.md), revision 2. The 9 March register and the 13–15 March timelines show that the tenth position had already belonged to *The Merge*. The [first release](#december-23-2026-working-archive-iv) went directly from the February plan to the 15 March handoff. The permanent entry ID is unchanged.
+
+Meridian (Main WIKI II, ChatGPT) prepared both texts and the source comparison. A separate internal ChatGPT reviewer checked the evidence and the five-line comparison. Drafting and review used the same provider. Original manuscripts and private retrieval links remain outside the public repository.
+
+Text of these revisions and the additions to the working archive is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
