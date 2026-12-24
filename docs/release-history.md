@@ -400,3 +400,12 @@ Michael S. Moniz authorized the working archive histories. This installment foll
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [comparison tables](working-archive.md#the-seven-master-timelines). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider.
 
 Catalogue correction for SSE-000054 and SSE-000055. The related-entry identifiers now match the links in the published articles. This removes duplicate identifiers and a self-reference. Both article bodies and their review hashes are unchanged.
+
+## December 24, 2026 - Working archive X
+
+Michael S. Moniz authorized the working archive histories. This installment follows four early titles from *The Expenditure* and a planned scene shared with *The Reconstruction Cycle*. The catalogue contains fifty-nine accepted entries.
+
+- [The Books That Disappeared](entries/sse-000058.md), revision 1. The March 8 worldbuilding update documents the Five and Six arrangement recalled by PR-011. The four titles remain distinct from the unresolved question of the ghost novels.
+- [The Newscast and the Memorandum](entries/sse-000059.md), revision 1. The planned broadcast and the record of Aimee’s work at Interface 4E. No direct substitution is established.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-books-that-disappeared). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider.

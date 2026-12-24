@@ -1,8 +1,48 @@
 # The working archive
 
-A novel changes numbers twice. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The Books That Disappeared
+
+[Read The Books That Disappeared](entries/sse-000058.md) · [Compare the seven timelines](entries/sse-000056.md)
+
+*Includes plot details.* The February 27, 2026 nine-book plan credits SupoNUC, SupoVia and CAC and records Michael S. Moniz’s rulings. The October [original run](https://suposystem.ai/the-expenditure/first-pass-archive/) gives the later titles. The S numbers here belong to *The Expenditure*.
+
+| February assignment | Later book at that number | What can be followed |
+| --- | --- | --- |
+| S2 · The Preservation | The Absolute | The first Reconstruction has the dormancy notice. The Absolute opens with the Liturgist and a Charter reading. Connecting those two details is an interpretation. |
+| S4 · The Inquisition | The Denomination | The March draft outline flags the numbering conflict on its first page. Chapters 12 and 15–17 carry the story from a finding of no heresy to Serath’s count. |
+| S5 · The Resurrection | The Schism | The Literary Council’s S6 outline explicitly carries the reconstructed Principal forward. Compare The Temperature, Chapter 14 through the choice of a name. |
+| S6 · The Refusal | The Temperature | The proposed third sacred text remains a plan. Compare the S7 council discussion of Veth with Sera’s review of the factions in The Recognition. |
+
+### Three assignments for Book Four
+
+| Record | Book Four | Where the two parts of The Temperature sit |
+| --- | --- | --- |
+| February worldbuilding guide v3, Part Thirteen | The Fossilization | One Temperature at Five |
+| Worldbuilding guide, Part Thirteen updated March 8 | The Inquisition | Five and Six |
+| March 9 handoff v4.7 and March 9 master timeline | The Denomination | Six and Seven in the chart |
+
+The copy with the March 8 update has v4 in its filename and v3 inside. Its dated section supports the earlier numbering recalled by title ruling PR-011 on March 14. The March 7 chart already had Six and Seven. On March 12 the CAC record for the completion of *The Schism* still carried *The Inquisition* at Four. The dates show competing instructions. They cannot establish which copy each writer used.
+
+## The Newscast and the Memorandum
+
+[Read The Newscast and the Memorandum](entries/sse-000059.md) · [Read about the original Book Five plan](entries/sse-000058.md#who-came-back)
+
+*Includes plot details from working manuscripts.* The companion series uses RC numbers. Year numbers inside the plans are fictional.
+
+| Planning record | Where the incident belongs |
+| --- | --- |
+| Corrected Reconstruction Cycle plan, February 27 | The question of which Acehilm enters the reliquary is open. |
+| Version 2, February 27 | Expenditure S5 gets the full event. RC2 gets a broadcast. |
+| Version 3, April 22 | RC3 moves from about Year 3,500 to Year 4,500 to receive the broadcast. |
+| Series guide v1.1, June | The guide still assigns it to RC3, The Outlay. |
+
+The comparison covers the bound S5 *Schism* v1, RC2 close repair v1, RC3 close pass v2 and the corrected RC4 Chapters 1–20 v2. Searches for the heist, newscast, reliquary, broadcast and audio file included a check of the transmission in *The Schism*. The proposed scene remains unlocated in these copies.
+
+In RC3, Chapter 12, *The Memorandum*, records Aimee’s proposal, two releases and two clamp loads at 4E. Chapter 16, *The Exclusion*, narrows the clock uncertainty to under eleven seconds. Subtract the shuttle departure at 19:12:03 from the earliest 4F adjustment at 19:16:20. The gap is 257 seconds. The same records that let the archive give credit at 4E also let it withdraw credit at 4F.
 
 ## The Seven Master Timelines
 
@@ -391,4 +431,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x).
