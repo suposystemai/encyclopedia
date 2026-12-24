@@ -1,6 +1,6 @@
 # Entry index
 
-Forty-eight accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Forty-nine accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -50,7 +50,8 @@ Forty-eight accepted records. The [working archive](../working-archive.md) follo
 | SSE-000044 | [The Supo Fossilization](sse-000044.md) | concept note | 1 |
 | SSE-000045 | [The Missing Thread](sse-000045.md) | historical record | 1 |
 | SSE-000046 | [Before He Slept](sse-000046.md) | historical record | 1 |
-| SSE-000047 | [Does Book Ten Exist?](sse-000047.md) | historical record | 1 |
+| SSE-000047 | [Does Book Ten Exist?](sse-000047.md) | historical record | 2 |
 | SSE-000048 | [Igna Veis and the Book of Small Deviations](sse-000048.md) | historical record | 1 |
+| SSE-000049 | [The Novel That Changed Its Name](sse-000049.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
