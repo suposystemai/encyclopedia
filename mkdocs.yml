@@ -62,6 +62,8 @@ nav:
       - "The Ghost in Book Six": entries/sse-000051.md
       - "No Wrong Books": entries/sse-000052.md
       - "The First Isomorphism": entries/sse-000053.md
+      - "The Million-Word Reset": entries/sse-000054.md
+      - "Where Chapter Eleven Went Wrong": entries/sse-000055.md
   - Release history: release-history.md
 theme:
   variant: modern

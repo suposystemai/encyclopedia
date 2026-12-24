@@ -1,6 +1,6 @@
 # Entry index
 
-Fifty-three accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Fifty-five accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -57,5 +57,7 @@ Fifty-three accepted records. The [working archive](../working-archive.md) follo
 | SSE-000051 | [The Ghost in Book Six](sse-000051.md) | historical record | 1 |
 | SSE-000052 | [No Wrong Books](sse-000052.md) | historical record | 1 |
 | SSE-000053 | [The First Isomorphism](sse-000053.md) | historical record | 1 |
+| SSE-000054 | [The Million-Word Reset](sse-000054.md) | historical record | 1 |
+| SSE-000055 | [Where Chapter Eleven Went Wrong](sse-000055.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

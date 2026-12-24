@@ -380,3 +380,12 @@ Michael S. Moniz authorized the investigation of the early novels under the work
 - [The First Isomorphism](entries/sse-000053.md), revision 1. Four copies, the February handoff and the B1 reading edition show how the opening chapters and ending changed.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#no-wrong-books). A separate internal ChatGPT reviewer checked the evidence and passed both entries. Drafting and review used the same provider. No source manuscript or previously published edition was edited.
+
+## December 24, 2026 - Working archive VIII
+
+Michael S. Moniz authorized the history of the fiction reset and the investigation of duplicate numbers and titles in Books Three to Six. The catalogue contains fifty-five accepted entries.
+
+- [The Million-Word Reset](entries/sse-000054.md), revision 1. The April decision, the changing voice rules and the September decision to defer measurement until after drafting.
+- [Where Chapter Eleven Went Wrong](entries/sse-000055.md), revision 1. A fourteen-chapter restart, four chapters set aside in a single book, three matching rebuilds and a continuity correction.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-million-word-reset). A separate internal ChatGPT reviewer checked the evidence and passed both entries. Drafting and review used the same provider. Source manuscripts and existing editions are unchanged.
