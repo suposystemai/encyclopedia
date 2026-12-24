@@ -409,3 +409,12 @@ Michael S. Moniz authorized the working archive histories. This installment foll
 - [The Newscast and the Memorandum](entries/sse-000059.md), revision 1. The planned broadcast and the record of Aimee’s work at Interface 4E. No direct substitution is established.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-books-that-disappeared). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider.
+
+## December 24, 2026 - Working archive XI
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains sixty-one accepted entries.
+
+- [The War with the Sentences](entries/sse-000060.md), revision 1. The prose instructions for the first Reconstruction Cycle novel, a count of all twenty chapters and a close reading of a loose chair.
+- [The Sixth Item](entries/sse-000061.md), revision 1. Two corrected passages recur in the revised fifteen-chapter collection. A sequence involving tea survives the revisions.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-war-with-the-sentences). A separate internal ChatGPT reviewer passed the two entries and comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
