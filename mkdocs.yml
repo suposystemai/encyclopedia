@@ -68,6 +68,8 @@ nav:
       - "The Name and the Room": entries/sse-000057.md
       - "The Books That Disappeared": entries/sse-000058.md
       - "The Newscast and the Memorandum": entries/sse-000059.md
+      - "The War with the Sentences": entries/sse-000060.md
+      - "The Sixth Item": entries/sse-000061.md
   - Release history: release-history.md
 theme:
   variant: modern
