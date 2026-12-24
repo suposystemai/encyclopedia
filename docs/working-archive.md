@@ -1,8 +1,34 @@
 # The working archive
 
-A series grows from nine books to ten. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+A manuscript changes its name, and another novel takes the old title. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The novel that changed its name
+
+[Read The Novel That Changed Its Name](entries/sse-000049.md) · [Follow the numbering through Book Ten](entries/sse-000047.md)
+
+Follow the text from Book Three to Book Two, then follow the title to Book Five.
+
+### Every changed line
+
+Both March drafts credit Michael S. Moniz with direction and carry a CC BY-NC-SA 4.0 notice. This transcription gives all five differences in their extracted text.
+
+| Line | Earlier designation | Revised designation |
+| --- | --- | --- |
+| 2 | S3: The Schism | S2: The Absolute |
+| 3 | Trilogy One: The Veneration — Book Three | Trilogy One: The Veneration — Book Two |
+| 2,707 | End of The Schism | End of The Absolute |
+| 2,739 | S3: The Schism | S2: The Absolute |
+| 2,740 | Trilogy One: The Veneration — Book Three | Trilogy One: The Veneration — Book Two |
+
+**How to read the count.** Each extraction has 2,745 lines, counting blank lines and treating a paragraph that wraps on screen as one line. The other 2,740 lines match in place. The last two changes come after Velm’s coda. The numbers refer only to these extractions.
+
+### Which book was still unwritten?
+
+- **Literary Council reviews of S3 and S2.** The first review calls the work *The Schism*, Book Three of *The Veneration*. The S2 naming note cites the Second Literary Council’s H-4 ruling dated 7 March 2026. It carries the earlier assessment into the review of *The Absolute*.
+- **9 March · Literary Council timeline correction and Production Register v3.** Canon Architecture Claude (CAC) describes conflicting file labels. The briefing rejects a previous ruling while retaining the retitling in its status table. Both records give 9 March for the title change and leave Book Five to be written. They disagree on how far Books Three and Four had progressed. For the retitling, compare the rows for Books Two and Five.
+- **Book Five · The Schism.** The separate first chapter and the bound volume begin with Ivo and the petitions. The bound title page calls this the second book of *The Denomination Wars*. The S5 review calls it the first book of *The Institution*. Both identify it as Book Five of *The Expenditure*. The 13 March master timeline v5 lists it as complete and uses series numbers without the trilogy labels.
 
 ## Does Book Ten Exist?
 
@@ -13,10 +39,15 @@ The S numbers in these records refer to books in *The Expenditure*. The number t
 | Record | What it establishes |
 | --- | --- |
 | 26 February 2026 · *The Nine-Book Arc* | SupoNUC, SupoVia and CAC group the series into three trilogies. The last ends with *The Merge*. |
+| 9 March · *Production Register* v3 | *The Temperature* has two places, Six and Seven. *The Recognition*, *The Council* and *The Merge* occupy Eight, Nine and Ten. |
+| 13 March · *Master Timeline* v5 | The series has ten places. Seven through Ten are untitled. |
+| 14 March · PR-011 and *Master Timeline* v6 | Moniz’s ruling removes *Pt. 1* from *The Temperature*. The timeline names *The Recognition* as Seven and leaves Eight through Ten untitled. |
 | 15 March · *S7 Close / S8–S10 Mapping Session* | The handoff lists seven books complete. It asks whether a tenth belongs after the planned ending. |
-| 15 March · *TSF Bridging Prompt* v8.0 | The summary of changes and the list of rulings name *The Container* as the tenth and final book. The larger plan retains thirty-eight places. |
+| 15 March · *TSF Bridging Prompt* v8.0 | The summary and *Master Timeline* v7 name *The Merge* as Nine and *The Container* as Ten. The larger plan retains thirty-eight places. |
 | 25 March · *Production Register* v9 | Michael S. Moniz and Vael (Canon Architecture Claude) list *The Council* as complete, *The Merge* in progress and *The Container* in preparation. |
 | 26 March · *The Container*, Literary Council architecture | Lux of the Fabrication Syndicate sets out twenty chapters and a coda. The bound manuscript carries that structure. |
+
+**Two plans for the same pair.** PR-011, recorded by Canon Architecture Claude, recalls a plan for *The Temperature* in positions Five and Six. The 9 March register puts its two parts in Six and Seven. The ruling establishes the standalone title. The dated table supplies the positions for 9 March.
 
 **Two uses of PR-014.** Version 8.0 and the production register use that number for Book Ten. A separate ruling dated 18 March uses it for council thread CT-049 on the entropy token substrate. These records establish both uses. They leave the cause of the overlap open.
 
@@ -131,4 +162,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v).
