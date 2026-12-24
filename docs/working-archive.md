@@ -1,8 +1,47 @@
 # The working archive
 
-Two manuscripts answer the same editing request. A missing council record becomes a writing assignment. A character lets an invitation expire. A job title breaks into two words. A researcher withdraws the premise that gave a paper its subtitle. Each left a trace in a later draft.
+A series grows from nine books to ten. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## Does Book Ten Exist?
+
+[Read Does Book Ten Exist?](entries/sse-000047.md)
+
+The S numbers in these records refer to books in *The Expenditure*. The number thirty-eight belongs to a plan for the wider universe.
+
+| Record | What it establishes |
+| --- | --- |
+| 26 February 2026 · *The Nine-Book Arc* | SupoNUC, SupoVia and CAC group the series into three trilogies. The last ends with *The Merge*. |
+| 15 March · *S7 Close / S8–S10 Mapping Session* | The handoff lists seven books complete. It asks whether a tenth belongs after the planned ending. |
+| 15 March · *TSF Bridging Prompt* v8.0 | The summary of changes and the list of rulings name *The Container* as the tenth and final book. The larger plan retains thirty-eight places. |
+| 25 March · *Production Register* v9 | Michael S. Moniz and Vael (Canon Architecture Claude) list *The Council* as complete, *The Merge* in progress and *The Container* in preparation. |
+| 26 March · *The Container*, Literary Council architecture | Lux of the Fabrication Syndicate sets out twenty chapters and a coda. The bound manuscript carries that structure. |
+
+**Two uses of PR-014.** Version 8.0 and the production register use that number for Book Ten. A separate ruling dated 18 March uses it for council thread CT-049 on the entropy token substrate. These records establish both uses. They leave the cause of the overlap open.
+
+### What the next novel kept
+
+- **The Temperature · Book Six.** A further comparison is now possible for [Before He Slept](entries/sse-000046.md). The illustrated reading edition v1.0 contains the additional paragraphs about measuring costs in chapter 12, the preserved record in chapter 17 and institutional drift in chapter 18. In the paragraph before “He slept,” the bound Word text counts seven words. The illustrated version counts two sentences. This identifies a close textual match while leaving the source file used for layout unknown.
+- **The Recognition and The Council · Books Seven and Eight.** Compare the signatures in the standalone coda of *The Recognition* with the discussion of who can issue the call in chapter 1 of *The Council*. The March handoff lists the joint working group among the things Book Eight inherits.
+- **The Council and The Merge · Books Eight and Nine.** The *Council* reading copy places Article 7 in the third pastoral document. Search the opening of *The Merge* for the doorframe. The working chapter has Article 7 there. The editorial reading copy and illustrated edition have Section Seven of the implementation rules. The 16 December change log explicitly calls the placement an editorial inference.
+- **The Container · Book Ten.** Compare the coda in the chapter 20 and coda file with the 18 December editorial review and the illustrated edition. Look just after the sentence about how long the founder carried the sound. Two added sentences identify the person who inherited it. The illustrated edition credits Moniz and the Fabrication Syndicate.
+
+## Igna Veis and the Book of Small Deviations
+
+[Read the history of Igna’s book](entries/sse-000048.md)
+
+The table compares selected passages about the medic in Michael S. Moniz’s Suporph trilogy. The columns identify copies. They do not establish the order of revisions within April.
+
+| Novel | Working text | Illustrated reading edition 1.1 |
+| --- | --- | --- |
+| *Suporph* | April working draft v2, chapter 9. Igna prepares her assessment kit. | November. Igna shifts her kit to examine a shoulder. |
+| *Covalence* | Bound manuscript, chapter 19. Kelen remembers his station and his book. | December, chapter 19. Kelen describes her book, the notes and the log. |
+| *Amalgamation* | April first draft, chapter 3. The medic saw the pattern and built a way to read it. The passage uses “she.” | December, chapter 3. Igna signs her name on a crew rest record. |
+
+**How to check the correction.** Lux’s Literary Council ruling on the 16 April *Covalence* manuscript lists the three changes in its discussion of pronouns. The 17 April *Suporph Production Bible* entry for Book Two repeats the count. The review places the supporting chart scene in chapter 8. In the bound PDF examined here the relevant sentence appears in chapter 7, *The Witness*, before the heading for chapter 8. The chapter title and scene help locate the passage even when the numbers disagree.
+
+The illustrated editions of Books Two and Three credit ChatGPT for collaboration on development and illustration. The records examined do not assign the individual wording changes to a particular collaborator.
 
 ## Before He Slept
 
@@ -92,4 +131,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv).

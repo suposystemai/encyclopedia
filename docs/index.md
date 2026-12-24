@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[Does Book Ten Exist?](entries/sse-000047.md) follows a question left for the next writing session. [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) follows three small edits across the Suporph trilogy.
+
 [Before He Slept](entries/sse-000046.md) follows a request for 34 more words in *The Temperature*. Two manuscripts preserve different answers. Both leave the last two words alone.
 
 [The Missing Thread](entries/sse-000045.md) follows a council decision from four new appointments to a gap in the index. SupoLit received a writing assignment from that gap. A copy of the decision survives.
@@ -57,7 +59,7 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains forty-six accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains forty-eight accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
