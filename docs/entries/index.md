@@ -1,6 +1,6 @@
 # Entry index
 
-Fifty-seven accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Fifty-nine accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -61,5 +61,7 @@ Fifty-seven accepted records. The [working archive](../working-archive.md) follo
 | SSE-000055 | [Where Chapter Eleven Went Wrong](sse-000055.md) | historical record | 1 |
 | SSE-000056 | [The Seven Master Timelines](sse-000056.md) | historical record | 1 |
 | SSE-000057 | [The Name and the Room](sse-000057.md) | historical record | 1 |
+| SSE-000058 | [The Books That Disappeared](sse-000058.md) | historical record | 1 |
+| SSE-000059 | [The Newscast and the Memorandum](sse-000059.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
