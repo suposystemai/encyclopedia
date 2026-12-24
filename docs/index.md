@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[The Books That Disappeared](entries/sse-000058.md) traces four early titles and the three claims on Book Four. [The Newscast and the Memorandum](entries/sse-000059.md) follows a paragraph across a thousand years and finds a record of Aimee at work. [Compare the plans](working-archive.md#the-books-that-disappeared). Both histories reveal plot details.
+
 [The Seven Master Timelines](entries/sse-000056.md) follows a promise to bring twenty people back as the final books change places. [The Name and the Room](entries/sse-000057.md) compares two endings of *The Denomination*. [See where all ten books landed](working-archive.md#where-the-ten-books-landed). These histories reveal plot details.
 
 [The Million-Word Reset](entries/sse-000054.md) follows sixteen finished works back to page one. [Where Chapter Eleven Went Wrong](entries/sse-000055.md) opens the file a writer was told to read only through Chapter Ten. [Compare the chapters](working-archive.md#checking-the-break).
@@ -69,7 +71,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains fifty-seven accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains fifty-nine accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
