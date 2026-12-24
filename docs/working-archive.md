@@ -1,8 +1,56 @@
 # The working archive
 
-A manuscript changes its name, and another novel takes the old title. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Two auditors take different routes to the same question. A finished novel loses its number. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The two approximations
+
+[Read The Two Approximations](entries/sse-000050.md) · [Open the reading edition](https://suposystem.ai/the-expenditure/the-approximation-overhaul/)
+
+The February reconciliation credits SupoNov and Canon Architecture. The March outline by Michael S. Moniz and Canon Architecture Claude explicitly maps the earlier S2 designation to S3. The 12 March Literary Council review says it was prepared retrospectively by Canon Architecture Claude from production materials. It leaves chapter titles unverified. The table below uses the manuscripts themselves.
+
+| Copy of *The Approximation* | Opening | Where the copy ends |
+| --- | --- | --- |
+| S2 · Bound | *The Auditor’s Brief*. Six hours to Cellan. | Anarom le Cort’s closing notation, Year 200. |
+| S3 · Bound | *The Method*. Forty-one days from Waypost Henris-2 to Calloure-7. | A heading for *What the Nine Hundred and Forty-One Years Have Been* and a credit line. |
+| S3 · Complete | *The Method*. Forty-one days from the regional hub to Calloure-7. | *Ten Years Later*. The auditor starts another consultation at Henris-2. |
+| B5 / S3 · Reading manuscript v0.3 | *The Method*. Forty-one days from Thenarc Station to Calloure-7, told in the third person. | Chapter Eighteen, *The Record*. The consultation at Archimedis-3 is on file. |
+
+**The two codas.** The March outline specifies the auditor as the only narrator. The separate draft of *What the Nine Hundred and Forty-One Years Have Been* explains an exception for Acehilm’s testimony. A clean copy preserves the testimony without those notes. The other standalone coda contains the text of *Ten Years Later* found in *Complete*. These are alternatives. No ending has been inserted into any file.
+
+**A check on the titles.** Compare the eighteen numbered headings in each of the first three copies. Ignore case and remove the chapter number. The two S3 lists agree in all eighteen positions. The S2 list shares just *The Method* with them, in a different position. In S2 Chapter Three, look for the three queries. In both S3 openings, look for the transfer that takes 0.12 seconds. The figures belong to the fiction.
+
+## The ghost in Book Six
+
+[Read The Ghost in Book Six](entries/sse-000051.md) · [Original Run Archive](https://suposystem.ai/the-expenditure/first-pass-archive/#ghost) · [Illustrated edition](https://suposystem.ai/the-adequate-account-illustrated-edition/)
+
+### A chair in two rooms
+
+| Record | What the next session inherited |
+| --- | --- |
+| Chapter Thirteen, *Reception* | On Day 52, Senna Marr meets Wren Dall in a consultation room. |
+| 12 March 2026 · Chapter Fourteen handoff and draft of *The Panel* | The handoff assigns the chair to Tessara Vann. The draft seats Vann at the center of the table. |
+| 12 March · Corrected handoff | The Literary Council correction log points to Day 52. The same woman now chairs the formal hearing. |
+| Clean chapter and Ghost manuscript | The earlier draft has 33 occurrences of Vann. The clean chapter has 33 of Dall. The clean chapter body agrees with the bound Word copy after straightening quotation marks and apostrophes and trimming outer whitespace. |
+
+### When the instructions disagreed
+
+- **12 March · PR-001.** Moniz’s ruling calls four books under earlier numbering ghost novels. It closes a question about the end of *The Absolute* at Year 596. It supplies no list of four rejected stories.
+- **13 March · Session note and handoff v5.5.** The note records a finished novel about Senna and a plan for a courier and a reconstruction. The handoff treats the older timeline as authoritative, reports a conflicting decision by Moniz and pauses production pending a check.
+- **13 March · Handoff v5.6 and Production Register v6.** The correction gives numbering authority to the register. *The Absolute* is Two, *The Approximation* Three, *The Schism* Five and *The Temperature* Six. The register defines a ghost novel as canonical within the universe and outside the sequence. It lists *The Adequate Account* separately.
+- **14 March to 21 April.** The closing handoff records the standalone title *The Temperature*. The 25 March register by Moniz and Vael lists *The Adequate Account* outside the count. The April *Grand Unified Outline* likewise counts a completed Ghost outside the 38 planned books.
+
+### Which manuscript is which?
+
+| Comparison | Result |
+| --- | --- |
+| Senna · Ghost and *Temperature Pt. 1* Bound, two Google documents | Exact match of extracted text, including the old title. |
+| Senna · Ghost and *Temperature Pt. 1* Final, two Word documents | Exact match within this pair as well. |
+| Courier · *Temperature Pt. 1* and *Temperature*, two Google documents | The only change is the removal of the part designation in nineteen title lines. |
+| Senna · Ghost and the November illustrated contents page | All sixteen chapter titles and the coda title agree after allowing for case and heading punctuation. |
+
+The October archive identifies the Ghost file by its old title strip. The November edition names Senna and opens with *The Roster*. A later literary asset register distinguishes the abandoned artifact and the published work, yet its source record for the novel also names the Ghost file. Separate catalogue records alone cannot establish separate plots. The comparisons cover saved text within each pair and the public chapter list. They do not establish identical formatting, a complete revision history or identical published prose.
 
 ## The novel that changed its name
 
@@ -162,4 +210,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi).

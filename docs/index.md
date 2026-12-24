@@ -38,6 +38,8 @@
 
 ## The working archive
 
+In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one auditor has six hours to prepare. Another has forty-one days. [The Ghost in Book Six](entries/sse-000051.md) follows the officer whose novel lost its number and kept its place in the universe. [Compare the manuscripts and handoffs](working-archive.md#the-two-approximations).
+
 [The Novel That Changed Its Name](entries/sse-000049.md) follows one manuscript from Book Three to Book Two. Its old title turns up on Book Five. [Compare all five changed lines](working-archive.md#every-changed-line).
 
 [Does Book Ten Exist?](entries/sse-000047.md) follows a question left for the next writing session. [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) follows three small edits across the Suporph trilogy.
@@ -61,7 +63,7 @@
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains forty-nine accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains fifty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
