@@ -1,8 +1,52 @@
 # The working archive
 
-Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The War with the Sentences
+
+[Read The War with the Sentences](entries/sse-000060.md) · [Read The Sixth Item](entries/sse-000061.md)
+
+*Includes plot details.* Michael S. Moniz’s second drafting contract for *The Reconstruction Cycle* describes the older habit in terms of sentence openings. The August 14, 2026 prose guide sets ceilings of 20 percent for *The* and 22 percent for *I*. The two right-hand columns count paragraphs separately.
+
+| Chapter One | Sentences starting with The | Sentences starting with I | Paragraphs starting with The | Paragraphs starting with I |
+| --- | --- | --- | --- | --- |
+| Standalone Maintenance, unsuffixed | 63 of 403 | 117 of 403 | 11 of 60 | 17 of 60 |
+| Five-chapter collection | 70 of 403 | 52 of 403 | 12 of 60 | 5 of 60 |
+| Final master | 70 of 403 | 52 of 403 | 12 of 60 | 5 of 60 |
+
+The August 14 register marks the unsuffixed chapter as superseded. The comparison uses the actual opening in the five-chapter collection and the master. In both, Acehilm finds the loose edge by touch. Chapter Twenty is also called *The Maintenance*. Use the chapter number to distinguish them.
+
+### How the count was made
+
+Use the Word text, one extracted paragraph per line. Remove chapter numbers, titles, blank lines and scene dividers. Count a paragraph end as a boundary. Within a paragraph split after a period, question mark or exclamation mark followed by an optional closing double quote and whitespace. Include dialogue, ignore surrounding double quotes, discard fragments without a letter or digit and count the exact opening word *I* or *The*. Contractions beginning with an apostrophe after the opening word count toward it. For average length divide the number of whitespace-separated words by the prose paragraph count.
+
+The master has 1,140 prose paragraphs across 20 chapters. Every chapter is within the 55–65 paragraph range. The largest opening shares are 72 of 374 for *The* in Five and 87 of 397 for *I* in Two. Of the chapters outside the 90–100 word average, One averages 89.6, Nine 89.5 and Sixteen 89.9 to one decimal place. These are fresh measurements. They do not reproduce the original reviewer’s software or measure every constraint in the guide.
+
+## The Sixth Item
+
+[Read The Sixth Item](entries/sse-000061.md) · [Compare the earlier case of Chapter Eleven](entries/sse-000055.md)
+
+The August 14 register names two repairs in Chapter Two, *The Belt*. Sural should stop once before announcing the missing stock. Acehilm should go to the workshop once on his return. The rows follow the scope and version labels of the surviving collections. They do not establish the order in which a writer opened them.
+
+| Copy of Book One | Sural stops | Workshop trips stated |
+| --- | --- | --- |
+| Standalone Chapter Two | Twice | Twice |
+| Chapters 1–5 | Once | Once |
+| Chapters 1–10 | Once | Once |
+| Chapters 1–15, first copy | Once | Once |
+| Chapters 1–15, v1.1 | Twice | Twice |
+| Chapters 1–20, first copy | Twice | Twice |
+| Chapters 1–20, v1.1 | Twice | Twice |
+| Final master, Word | Twice | Twice |
+| Final master, PDF | Twice | Twice |
+
+The first three collections agree on Chapter Two. The revised fifteen-chapter collection and the first twenty-chapter collection agree with the standalone text. The two fifteen-chapter copies differ in Chapters 2, 10, 11, 12, 14 and 15. The last five of those changes persist in the master. The revised twenty-chapter text matches the Word master throughout. These comparisons concern extracted text. The PDF check covers the passages in question.
+
+The two twenty-chapter copies give 87 *I* openings out of 395 and 397 sentences respectively. If a closing quotation mark blocks a split, the second count becomes 87 of 395 instead. This small difference crosses the threshold. Both readings leave the same repeated actions on the page.
+
+For the tea, see the August prose guide’s Chapter Two example, the depot and workshop passages in *The Belt*, Chapter Sixteen (*The Background*), Chapter Nineteen (*The Room*) and the August 17 handoff for Book Two. The interpretation of the three scenes belongs to the encyclopedia.
 
 ## The Books That Disappeared
 
@@ -431,4 +475,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi).
