@@ -60,6 +60,8 @@ nav:
       - "The Novel That Changed Its Name": entries/sse-000049.md
       - "The Two Approximations": entries/sse-000050.md
       - "The Ghost in Book Six": entries/sse-000051.md
+      - "No Wrong Books": entries/sse-000052.md
+      - "The First Isomorphism": entries/sse-000053.md
   - Release history: release-history.md
 theme:
   variant: modern
