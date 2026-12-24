@@ -1,8 +1,61 @@
 # The working archive
 
-Four manuscripts become three books. One of them has four surviving copies compared here. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Sixteen finished works go back to page one. An eleven-chapter manuscript comes with a warning to stop at Ten. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## The Million-Word Reset
+
+[Read The Million-Word Reset](entries/sse-000054.md) · [Follow the first Isomorphism](entries/sse-000053.md)
+
+### Four attempts to hear a sentence
+
+| Working record | What the writer was asked to do |
+| --- | --- |
+| 24–25 April 2026 · *Fabrication Syndicate Bible* v10, *Plot Bible* v1 and *Novels Bible* v1 | Archive sixteen works. Retain the story plans and write the prose again. The estimate of 1,413,087 words and the reset to zero describe two different counts. |
+| 25–26 April · *Isomorphism* voice sheets v1 and v2 | The first test counted all *The* openings. The revision singled out short, independent declarations beginning with *The* and a noun. |
+| May review · Axis, *Register Architecture for Novel Production* v1, B3 score map and v10.4 amendment | Ask what the sentence measures. The provisional paper describes technical words qualifying each other long after the object has disappeared. The 3 May score map puts Chapters Eight, Eleven, Seven and Ten first for attention. |
+| 1 September · *Fabrication Syndicate Bible* v11.1 | Drop the minimum and first-pass target for chapter length. Move numerical tests to the end of drafting. |
+
+The [Book Five comparison](https://suposystem.ai/the-supo-system/supo-development-story/#b5-revision-case-study) lets the reader try the test. In Chapter Five an old terminal gives way to an auditor waiting for a record. The October count of segments beginning with *The* falls from 93 of 170 to 8 of 169. The test counts sentence openings. Only the passages can tell a reader who is waiting for what.
+
+### The navigator gets a name
+
+Meridian repeated the October test on the earlier and rebuilt texts of Chapter Eighteen, *The Record*. Exclude both heading lines. Split after a period, question mark or exclamation mark followed by whitespace and an uppercase English letter or opening double quote. Allow an opening double quote when checking for the word *The*. The same procedure reproduces the October results for Five and Six.
+
+| Opening in Chapter Eighteen | Earlier copy | Rebuild |
+| --- | ---: | ---: |
+| *The* | 72 of 141 | 23 of 141 |
+| *The navigator* | 5 | 0 |
+| *Pollu* | 0 | 5 |
+
+The second row is part of the first. In the departure scene an occupational title gives way to a name. The counts describe the effect of an edit. They cannot tell us who requested it.
+
+## Where Chapter Eleven Went Wrong
+
+[Read Where Chapter Eleven Went Wrong](entries/sse-000055.md) · [Return to the March numbering problem](entries/sse-000052.md)
+
+### Same number, different pages
+
+| Book | What survives | What settles the question |
+| --- | --- | --- |
+| [B3 · S1](https://suposystem.ai/the-expenditure/the-reconstruction-overhaul/) | Two early parts, a combined fourteen-chapter manuscript and two complete copies. One complete copy still says Chapters 1–15. | Both complete copies contain twenty chapters. Changing the range to 1–20 and removing a stray partial-range line makes their extracted texts identical. The 4 May report records the earlier restart. |
+| [B4 · S2](https://suposystem.ai/the-expenditure/the-absolute-overhaul/) | An eleven-chapter manuscript, the 5 May plan, the 6 May handoff, two loose Twelves and the completed book. | Ten carries over. Eleven changes from *The Instrument’s Question* to *The Completion*. The handoff orders a new Eleven through Fourteen. A separate Chapter Six labeled as a voice test explicitly excludes itself from the book. |
+| [B5 · S3](https://suposystem.ai/the-expenditure/the-approximation-overhaul/) | An early first act and three files marked for rebuilding. | Each rebuilt chapter matches the corresponding complete text after spacing is normalized. The evidence for a sentence-opening problem in Five and Six does not establish the reason for editing Eighteen. |
+| [B6 · S4](https://suposystem.ai/the-expenditure/the-denomination-overhaul-draft/) | An eighteen-chapter manuscript with a coda and an October web draft. | The manuscript contains fourteen occurrences each of *eight postings* and *eleven postings*. The web edition documents correction of the former. The draft label belongs to this edition. |
+
+### Checking the break
+
+Meridian compared the extracted text of the B3 Acts I and II manuscript with the complete copy headed 1–20, and the B4 Chapters 1–11 manuscript with the complete book. The comparison pairs chapters by number and drops the chapter-number line. It retains the title and any intervening section labels. After lowercasing, each continuous run of letters a–z or digits 0–9 counts as a word. Punctuation and spaces separate words. Each distinct sequence of eight consecutive words counts once per chapter, including sequences that cross a line break.
+
+| Chapter | Distinct sequences in early copy | In complete copy | In both |
+| --- | ---: | ---: | ---: |
+| B3 · One | 5,316 | 6,193 | 1 |
+| B3 · Eight | 5,220 | 6,231 | 0 |
+| B4 · Ten | 5,066 | 5,066 | 5,066 |
+| B4 · Eleven | 5,139 | 5,862 | 0 |
+
+The one shared sequence in B3 joins a title to a sentence. No other same-numbered pair in the first fourteen chapters of B3 shares a sequence. A match measures repeated language. The May reports supply the decisions and dates.
 
 ## No Wrong Books
 
@@ -269,4 +322,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii).
