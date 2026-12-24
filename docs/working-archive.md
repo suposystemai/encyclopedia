@@ -1,8 +1,67 @@
 # The working archive
 
-Two auditors take different routes to the same question. A finished novel loses its number. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Four manuscripts become three books. One of them has four surviving copies compared here. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## No Wrong Books
+
+[Read No Wrong Books](entries/sse-000052.md) · [Follow the ghost novel outside the series](entries/sse-000051.md)
+
+### Where the first four went
+
+The left column follows the 5–6 March 2026 council inventory. The edition links on the right follow the later B numbering. An S number locates a book within *The Expenditure*.
+
+| March inventory | What happened to the work |
+| --- | --- |
+| *The Isomorphism* | [B1 · Isomorphism](https://suposystem.ai/the-expenditure/isomorphism-overhaul/) opened the rewrite program. The February development copy has 22 chapters. B1 has 20. |
+| *The Formation* | [B2 · The Book of Supo](https://suposystem.ai/the-expenditure/the-book-of-supo-overhaul/) opens with *The Formation*. The preface still begins with Aimee’s death at 14:07 station time. |
+| *The Book of Supo* | The March council paired the two books of *The Thirty-Eight*. The combined reading edition uses *The Book of Supo* as its overall title and calls Part Two *The Reckoning*. |
+| *The Reconstruction* | [B3 · The Reconstruction](https://suposystem.ai/the-expenditure/the-reconstruction-overhaul/) retains the first chapter title, *The Apartment He Maintained*. One opening begins with the finish on a desk. The other begins with a mind already running. |
+
+**The fourth place in May.** [B4 · The Absolute](https://suposystem.ai/the-expenditure/the-absolute-overhaul/) is the novel the March council placed at S2. Both openings count 312 performances of the Charter ceremony. See [the five changed lines](#every-changed-line) for the earlier retitling.
+
+### Four different uses of a count
+
+| Dated record | What was counted |
+| --- | --- |
+| 5–7 March · Literary Council proceedings, original inventory and versions 3 and 4 | Four completed manuscripts in the first inventory. Five in the audit. Ruling H-1 accepts the five. H-2 combines two works. H-4 assigns *The Absolute* to S2. |
+| 8 March · Bridging Prompt v4.5 and Chapter One session handoff | The first S3 draft is set aside. The handoff reports 61,602 words and estimates inflated by 25–30%. It preserves the earlier reviews of Chapters One, Six and Nine. The replacement opening is recorded at 4,835 words. These are reported counts. |
+| 9–13 March · CAC briefing, PR-001 and session note | Five books’ worth of work is the briefing’s estimate of effort. Four books under old numbering appear in PR-001 without a list. The 13 March note names *The Adequate Account* as the first example in a category outside the numbered series. |
+| 24 April to 6 May · Plot Bible v1, Novels Bible v1, Fabrication Syndicate Bible v10 and two production reports | The guides record a restart covering sixteen archived works. The 4 May report records a further restart of B3. The 6 May report lists B1 through B4 complete. |
+
+These records support several different reasons for setting work aside. Assigning the phrase “four ghost novels” to any one of the lists would require a source that actually names them together.
+
+## The first Isomorphism
+
+[Read The First Isomorphism](entries/sse-000053.md) · [Read the B1 edition](https://suposystem.ai/the-expenditure/isomorphism-overhaul/)
+
+### A book in four copies
+
+| Working text | Chapter headings | Words in the extraction |
+| --- | ---: | ---: |
+| February · SupoLit development draft | 22 | 26,769 |
+| February · SupoNov production, Complete | 22 | 75,387 |
+| February · SupoNov production, Complete-1 | 22 | 76,906 |
+| B1 · Overhaul, Complete | 20 | 99,011 |
+
+**How to reproduce the comparison.** Count each run of non-whitespace characters once, including headings and front matter. These editorial counts describe particular text extractions. They include standalone punctuation and may differ from word processor totals. The 5 March universe map reports 78,800 words and sixteen chapters. Its chapter figure does not match these copies.
+
+For the chapter comparison, split the two SupoNov texts at numbered chapter headings. Remove the end matter from the last chapter and trim whitespace at the edges. Only the following chapters differ. The final column gives the difference in the counts above, chapter by chapter.
+
+| Chapter | Title | Extra words in Complete-1 |
+| --- | --- | ---: |
+| 18 | The Flinch Mechanism | 748 |
+| 19 | The Moon Knows It’s the Moon | 306 |
+| 20 | The Sunrise Directive Made Flesh | 465 |
+
+The two files differ by 1,519 words in total. The longer text spends more time on sleep in the fabrication bay and on Kaelen’s argument. The suffix on a filename cannot settle which copy the author preferred.
+
+### What a handoff can preserve
+
+- **February · SupoNov instructions and handoff.** The expansion prompt credits the author and SupoLit/Gemini with reviewing the opening chapters. It singles out the ratio of one pad to fourteen. The handoff lists the compressed draft, the first twelve expanded chapters and the planned ending.
+- **25–26 April · Isomorphism voice notes and chapter map.** The first guide set a limit on sentences opening with “The”. The revision explains why a simple count penalized the founder’s analytical voice. It distinguishes short declarations from sentences that develop an observation through dependent clauses. The map places the message at 14:07 in Chapter Seven.
+- **B1 · Two locations.** In Chapter Five, compare the desk during the facilitation session with the narrator’s later account of placing his own pad. In Chapter Twenty, first find the pad still on the desk. Then look beside the bedroom door. The adhesive has failed there.
 
 ## The two approximations
 
@@ -210,4 +269,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi).
+Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii).

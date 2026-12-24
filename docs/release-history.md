@@ -371,3 +371,12 @@ Michael S. Moniz authorized this investigation and publication under the working
 - [The Ghost in Book Six](entries/sse-000051.md), revision 1. The Chapter Fourteen correction, contradictory handoffs and manuscript comparisons trace how a finished novel left the numbered sequence.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-two-approximations). A separate internal ChatGPT reviewer checked the evidence and passed both texts. Drafting and review used the same provider. The original files, private retrieval links and the existing public editions remain unchanged.
+
+## December 24, 2026 - Working archive VII
+
+Michael S. Moniz authorized the investigation of the early novels under the working archive program. The catalogue contains fifty-three accepted entries.
+
+- [No Wrong Books](entries/sse-000052.md), revision 1. The March inventories, the S3 restart and the April rewrite decision are separate events. The four books mentioned by PR-001 remain unnamed as a group.
+- [The First Isomorphism](entries/sse-000053.md), revision 1. Four copies, the February handoff and the B1 reading edition show how the opening chapters and ending changed.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#no-wrong-books). A separate internal ChatGPT reviewer checked the evidence and passed both entries. Drafting and review used the same provider. No source manuscript or previously published edition was edited.

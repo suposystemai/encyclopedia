@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[No Wrong Books](entries/sse-000052.md) follows the first four manuscripts through a change in numbering and a decision to start the prose over. [The First Isomorphism](entries/sse-000053.md) traces a piece of felt from a cup of tea to a repair at the bedroom door. [Compare the four copies](working-archive.md#a-book-in-four-copies).
+
 In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one auditor has six hours to prepare. Another has forty-one days. [The Ghost in Book Six](entries/sse-000051.md) follows the officer whose novel lost its number and kept its place in the universe. [Compare the manuscripts and handoffs](working-archive.md#the-two-approximations).
 
 [The Novel That Changed Its Name](entries/sse-000049.md) follows one manuscript from Book Three to Book Two. Its old title turns up on Book Five. [Compare all five changed lines](working-archive.md#every-changed-line).
@@ -63,7 +65,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains fifty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains fifty-three accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
