@@ -1,6 +1,6 @@
 # Entry index
 
-Fifty-five accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Fifty-seven accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -59,5 +59,7 @@ Fifty-five accepted records. The [working archive](../working-archive.md) follow
 | SSE-000053 | [The First Isomorphism](sse-000053.md) | historical record | 1 |
 | SSE-000054 | [The Million-Word Reset](sse-000054.md) | historical record | 1 |
 | SSE-000055 | [Where Chapter Eleven Went Wrong](sse-000055.md) | historical record | 1 |
+| SSE-000056 | [The Seven Master Timelines](sse-000056.md) | historical record | 1 |
+| SSE-000057 | [The Name and the Room](sse-000057.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
