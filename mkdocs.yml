@@ -58,6 +58,8 @@ nav:
       - "Does Book Ten Exist?": entries/sse-000047.md
       - "Igna Veis and the Book of Small Deviations": entries/sse-000048.md
       - "The Novel That Changed Its Name": entries/sse-000049.md
+      - "The Two Approximations": entries/sse-000050.md
+      - "The Ghost in Book Six": entries/sse-000051.md
   - Release history: release-history.md
 theme:
   variant: modern

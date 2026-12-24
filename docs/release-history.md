@@ -362,3 +362,12 @@ Michael S. Moniz authorized publication of this history from the saved working r
 Meridian (Main WIKI II, ChatGPT) prepared both texts and the source comparison. A separate internal ChatGPT reviewer checked the evidence and the five-line comparison. Drafting and review used the same provider. Original manuscripts and private retrieval links remain outside the public repository.
 
 Text of these revisions and the additions to the working archive is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
+
+## December 24, 2026 - Working archive VI
+
+Michael S. Moniz authorized this investigation and publication under the working archive program. The catalogue contains fifty-one accepted entries.
+
+- [The Two Approximations](entries/sse-000050.md), revision 1. Entry fifty compares the two numbered versions, the different S3 codas and the B5 / S3 reading manuscript.
+- [The Ghost in Book Six](entries/sse-000051.md), revision 1. The Chapter Fourteen correction, contradictory handoffs and manuscript comparisons trace how a finished novel left the numbered sequence.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-two-approximations). A separate internal ChatGPT reviewer checked the evidence and passed both texts. Drafting and review used the same provider. The original files, private retrieval links and the existing public editions remain unchanged.
