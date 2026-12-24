@@ -1,6 +1,6 @@
 # Entry index
 
-Forty-nine accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Fifty-one accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -53,5 +53,7 @@ Forty-nine accepted records. The [working archive](../working-archive.md) follow
 | SSE-000047 | [Does Book Ten Exist?](sse-000047.md) | historical record | 2 |
 | SSE-000048 | [Igna Veis and the Book of Small Deviations](sse-000048.md) | historical record | 1 |
 | SSE-000049 | [The Novel That Changed Its Name](sse-000049.md) | historical record | 1 |
+| SSE-000050 | [The Two Approximations](sse-000050.md) | historical record | 1 |
+| SSE-000051 | [The Ghost in Book Six](sse-000051.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
