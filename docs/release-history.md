@@ -340,3 +340,14 @@ Text of this revision and the new working archive section is available under [CC
 Meridian (Main WIKI II, ChatGPT) prepared the entry and source comparison. A separate internal ChatGPT reviewer checked the account against the working copies. Both sessions used the same provider. The manuscripts and internal handoffs remain private.
 
 Text of this revision and the new working archive section is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
+
+## December 23, 2026 - Working archive IV
+
+Michael S. Moniz authorized the continuing publication of project history from saved handoffs and working documents. Two historical records bring the catalogue to forty-eight accepted entries.
+
+- [Does Book Ten Exist?](entries/sse-000047.md), revision 1, follows the decision to extend *The Expenditure* and compares passages across books. The [source notes](working-archive.md#what-the-next-novel-kept) add an illustrated reading edition to the comparison for *Before He Slept*. The earlier entry retains the limits of its original evidence.
+- [Igna Veis and the Book of Small Deviations](entries/sse-000048.md), revision 1, compares a correction in *Covalence* with [passages from the trilogy](working-archive.md#igna-veis-and-the-book-of-small-deviations).
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and source comparisons. A separate internal ChatGPT reviewer checked the accounts. Drafting and review used the same provider. Private manuscripts, working records and retrieval links remain outside the public repository.
+
+Text of these revisions and the new working archive sections is available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to the extent SupoSystem has authority to license it. Source works retain their own terms.
