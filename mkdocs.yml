@@ -74,6 +74,8 @@ nav:
       - "The Missing Second Case": entries/sse-000063.md
       - "We Kept Moving": entries/sse-000064.md
       - "The Visible Repair": entries/sse-000065.md
+      - "Four Seconds": entries/sse-000066.md
+      - "Emergency Contact": entries/sse-000067.md
   - Release history: release-history.md
 theme:
   variant: modern
