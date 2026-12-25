@@ -1,6 +1,6 @@
 # Entry index
 
-Sixty-nine accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Seventy-one accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -73,5 +73,7 @@ Sixty-nine accepted records. The [working archive](../working-archive.md) follow
 | SSE-000067 | [Emergency Contact](sse-000067.md) | historical record | 1 |
 | SSE-000068 | [Six Millimeters Above the Cradle](sse-000068.md) | historical record | 1 |
 | SSE-000069 | [The Fifth Recognition](sse-000069.md) | historical record | 1 |
+| SSE-000070 | [The Fourth Trial](sse-000070.md) | historical record | 1 |
+| SSE-000071 | [The Ballerina’s Spire](sse-000071.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
