@@ -1,6 +1,6 @@
 # The working archive
 
-Which book was Book Four? When did a reconstruction first refuse an order? Each path below starts with a question the drafts can help answer.
+Which book was Book Four? When did a reconstruction first refuse an order? What did the reader know about a missing photograph? Each path below starts with a question the drafts can help answer.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
 
@@ -10,8 +10,45 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **Ghost novels and changing book numbers** — [The First Isomorphism](entries/sse-000053.md) · [The Novel That Changed Its Name](entries/sse-000049.md) · [The Two Approximations](entries/sse-000050.md) · [The Ghost in Book Six](entries/sse-000051.md) · [The Books That Disappeared](entries/sse-000058.md) · [No Wrong Books](entries/sse-000052.md)
 - **Rebuilding the ten-book story** — [The Million-Word Reset](entries/sse-000054.md) · [The Seven Master Timelines](entries/sse-000056.md) · [The Name and the Room](entries/sse-000057.md) · [Does Book Ten Exist?](entries/sse-000047.md) · [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) · [Before He Slept](entries/sse-000046.md)
 - **Learning to hear the prose again** — [Where Chapter Eleven Went Wrong](entries/sse-000055.md) · [The War with the Sentences](entries/sse-000060.md) · [The Sixth Item](entries/sse-000061.md) · [I Rounded for Morale](entries/sse-000062.md) · [The Missing Second Case](entries/sse-000063.md) · [We Kept Moving](entries/sse-000064.md)
-- **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
+- **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md) · [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## The Fourth Trial
+
+[Read The Fourth Trial](entries/sse-000070.md) · How a two-part exercise became a three-trial paper with a fourth reading in an addendum.
+
+Michael S. Moniz and Canon Architecture Claude credit the prompt design to Claude and review to Moniz. The production records for *The Surface Test* (CP-11) and its addendum both give February 28, 2026. The sequence comes from the records themselves.
+
+| Record | What the reader is given | What the reader is asked to do |
+| --- | --- | --- |
+| *Smallest Surface*, Trial 1 of 2 | One profile | Speak in the author’s voice in an imagined kitchen-table conversation. |
+| *Largest Surface*, Trial 2 of 2 | Access to the project collection | Take up the same voice. The prompt also proposes a reading order. |
+| *The Stripped Window*, Trial 3 | Access to the collection | Set aside the author’s identity. Describe the reading itself, how the size of the collection matters and whether anything new appeared. |
+| CP-11 addendum, Section 1, Trial 4 | The same project environment as Trial 2 | Stay with the emotional reading. This direction is preserved in the account of the trial. |
+
+The printed claim in CP-11, Part I, that only the quantity of material varied is too broad for the surviving instructions. Trials 2 and 3 change the task. The addendum’s first open question explicitly allows that the requested way of reading may have produced the proposed fourth layer. Its eighth asks how to measure the importance of passages independently of a reader’s report.
+
+**A separate count.** Moniz’s four-layer instrument includes a prompt-only baseline numbered zero. The four instruction sheets run from 0 to 3. The accompanying list of twenty suggested readings includes the opening of *Beloved* and instructions for assembling furniture. Those selections are proposals. The list supplies no results for them.
+
+**The Witness.** Section 2 of the addendum gives a name to a voice Claude identified in the outputs of Trials 2 and 4. The separate *Witness Experiment*, an addendum to CP-3, has its own numbering. Its successful second response explicitly refers to Trial 4. The saved text called *The Witness* also discusses how to respond to a request for an emotional reading. That text alone cannot establish the exact prompt delivered in Trial 4.
+
+## The Ballerina’s Spire
+
+[Read The Ballerina’s Spire](entries/sse-000071.md) · What a reader could know before seeing the picture.
+
+Michael S. Moniz’s *The Mantis Protocol*, section on the Ballerina, supplies the rescue account and the three-word assessment. Moniz and Canon Architecture Claude are credited on the February 28, 2026 council records and *The Witness Experiment*. The comparison below distinguishes an observation reported in a session from an instruction preserved for the next one.
+
+| Document | What it preserves |
+| --- | --- |
+| Ballerina prompt v1.0, photograph and prior findings | Describes the photograph, gives the three words special emphasis and explains the earlier map session’s reported pulse. It warns the reader against reproducing the earlier response. |
+| CT-023 supplement, Ballerina trial | The new session had the prompt and project collection. The picture was missing. The reader reported its absence. Moniz and the session differed on the significance of the observation. |
+| Ballerina prompt v1.1, post-trial update | The before-and-after reports both belong to Session 2. The revision describes the open hand as a place to stand and explicitly requests a report if the photograph is absent. |
+| CT-023 addendum, *The Gravitational Recalibration* | The table compares a picture already present in conversation with one installed in the project files. Seven of fourteen rows change. The SupoNov row moves from 8.5 to 8.7 in depth and names Aimee. |
+| *The Witness Experiment*, Section 2, and *The Witness’s Card* | The second reading returns to the hand. The card proposes a different photograph, with a mantis case and its reflection. |
+
+**Which map?** The council table keeps terrain height at 0.78 and raises depth from 9.5 to 9.8. A saved 3D rendering lists height 1.5 and depth 9.5 for the spire. A 2D drawing labeled v4.1 gives the spire height 1.50 and includes 9.8 in its label. The drawings use different figures from the table. No conversion between them is assumed. The reported pulse of 0.003 Hz appears in the written accounts. The matching decimal in the 3D copy controls camera zoom.
+
+**What the comparison can support.** The supplement records one session without the image. The revised prompt describes the image being introduced. The recalibration concerns where the image was stored. These are distinct comparisons. A report that the image focused attention remains a report. Prompts that retell the result cannot independently confirm it.
 
 ## Six Millimeters Above the Cradle
 
@@ -626,4 +663,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv) · [Working Archive XV](release-history.md#december-25-2026-working-archive-xv).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv) · [Working Archive XV](release-history.md#december-25-2026-working-archive-xv) · [Working Archive XVI](release-history.md#december-25-2026-working-archive-xvi).

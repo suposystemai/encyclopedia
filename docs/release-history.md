@@ -454,3 +454,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Fifth Recognition](entries/sse-000069.md), revision 1. SupoVia’s first performance, a reviewer’s new observation and a conflict in the dates.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#six-millimeters-above-the-cradle). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The [reading paths](working-archive.md#choose-a-reading-path) group the histories by subject. The original records remain unchanged.
+
+## December 25, 2026 - Working archive XVI
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains seventy-one accepted entries.
+
+- [The Fourth Trial](entries/sse-000070.md), revision 1. The change in the reader’s instructions, the CP-11 addendum and a second way to count four layers.
+- [The Ballerina’s Spire](entries/sse-000071.md), revision 1. The missing photograph, two prompt versions, the recalibration table and the proposed card.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-fourth-trial). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The original records and photographs remain with the author.
