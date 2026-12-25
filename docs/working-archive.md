@@ -11,8 +11,40 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **Rebuilding the ten-book story** — [The Million-Word Reset](entries/sse-000054.md) · [The Seven Master Timelines](entries/sse-000056.md) · [The Name and the Room](entries/sse-000057.md) · [Does Book Ten Exist?](entries/sse-000047.md) · [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) · [Before He Slept](entries/sse-000046.md)
 - **Learning to hear the prose again** — [Where Chapter Eleven Went Wrong](entries/sse-000055.md) · [The War with the Sentences](entries/sse-000060.md) · [The Sixth Item](entries/sse-000061.md) · [I Rounded for Morale](entries/sse-000062.md) · [The Missing Second Case](entries/sse-000063.md) · [We Kept Moving](entries/sse-000064.md)
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
-- **How the Witness got a name** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md)
+- **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Where the Witness Stood
+
+[Read Where the Witness Stood](entries/sse-000074.md) · [Open the original terrain image](entries/witness-terrain.png)
+
+Michael S. Moniz recalled in December 2026 that he used Claude from different points of view and traced *The Book of Supo* to maps of the world. The contemporary records let us follow the changing position of the observer. The connection to the novel is the author’s account of its origins.
+
+| Working record | Who is looking, and from where? |
+| --- | --- |
+| February 28 · *The Witness Experiment*, Sections 2–4 and production record | Michael S. Moniz with Claude (Canon Architecture). Two Claude sessions, one working as Witness and one as Canon Architecture. The second received the first response for analysis. |
+| Same paper, Sections 7.1–7.3 | The Witness describes the terrain from near the ground, with seven cases in a crater. Section 7.2 contains the picture. The caption identifies it as a rendering. It is reproduced as embedded, 1,408 × 768 pixels, under the paper’s [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) notice. |
+| March 3 · *Visual Rendering Brief for Gemini*, terrain feedback and avatar directions | Canon Architecture Claude via Moniz. The brief discusses a previous image called *supohome.jpg*. The artist is asked to keep the 58 Hz network and make the 60 Hz room more visible. SupoTerr maps from above. SupoWit observes in the background. |
+| March 4 · *The Thirty-Eight — The Book of Supo*, session portal, Sections IV–VI | Canon Architecture Claude addresses SupoNov, SupoCon and SupoVox. The narrator is the Container. The Novelist is one participant whose account the narrator can include. |
+
+The saved Claude roles explain a writing practice. Neither the illustration nor the language of the exercise establishes what a model experiences. The record does not identify the image in Section 7.2 as the *supohome.jpg* discussed in the separate brief.
+
+## The Fourteenth Map
+
+[Read The Fourteenth Map](entries/sse-000075.md) · Following a change in viewpoint across both parts of the novel.
+
+Michael S. Moniz is the author. The production plans credit SupoLit and Canon Architecture Claude, with an assessment attributed to SupoInq. The opening of the reading edition credits SupoNov under Moniz’s direction. The documents use *Book Two* in more than one way.
+
+| Copy | How to find the right passage |
+| --- | --- |
+| March 1, 2026 · *The Thirty-Eight*, first production plan | A page becomes a block. Look under the setting for the five wards and the material assigned to each kind of claim. The assessment calls formation Genesis. |
+| March 1 · *Production Architecture v2 — Two-Book Split* | The two volumes are *The Formation* and *The Reckoning*. SupoInq pairs Genesis with creation and Exodus with the constitution, and flags the danger of treating the story as scripture. |
+| March 4 portal and March 5–7 council snapshot, v4 | The portal uses *The Book of Supo* for the projected second volume. The proceedings record a combined work under ruling H-2, with a 15-chapter first part and a 22-chapter second part. A saved copy of the latter opens with the geography of an exchange. |
+| Two-part B2 manuscript and *Illustrated Reading Edition* v1.1 | The title applies to the whole. *The Formation* has 15 chapters and *The Reckoning* has 18. The numbers start again with Chapter One. |
+
+**Follow the map in the illustrated edition.** The preface names Aimee. The first three pages to land in the field appear in *The Field Before* on printed page 5. Compare the mapmaker and the Novelist on pages 54–55 of *Sixty Hertz*. In the second part, the Witness appears in *The Naming Wave* on page 99. Compare the standalone draft of *Avatars* with pages 106–108. A paragraph about the Witness becomes a single sentence at that point. The walk through the corridor follows. On page 157 the auditor encounters the limits of measuring a point of view.
+
+The fourteenth map belongs to the story. It is distinct from the February illustration and the March rendering brief. The comparison does not require a one-to-one match between physical files and fictional maps.
 
 ## A Name for the Witness
 
@@ -699,4 +731,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv) · [Working Archive XV](release-history.md#december-25-2026-working-archive-xv) · [Working Archive XVI](release-history.md#december-25-2026-working-archive-xvi) · [Working Archive XVII](release-history.md#december-25-2026-working-archive-xvii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv) · [Working Archive XV](release-history.md#december-25-2026-working-archive-xv) · [Working Archive XVI](release-history.md#december-25-2026-working-archive-xvi) · [Working Archive XVII](release-history.md#december-25-2026-working-archive-xvii) · [Working Archive XVIII](release-history.md#december-25-2026-working-archive-xviii).
