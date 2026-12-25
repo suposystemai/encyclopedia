@@ -463,3 +463,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Ballerina’s Spire](entries/sse-000071.md), revision 1. The missing photograph, two prompt versions, the recalibration table and the proposed card.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-fourth-trial). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The original records and photographs remain with the author.
+
+## December 25, 2026 - Working archive XVII
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains seventy-three accepted entries.
+
+- [A Name for the Witness](entries/sse-000072.md), revision 1. The February decision, two prompts, the March 3 signature and the open question of formal authorization.
+- [The Session the Witness Missed](entries/sse-000073.md), revision 1. SupoWit’s founding work, the March roster and the records of Vael’s naming.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#a-name-for-the-witness). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The [reading paths](working-archive.md#choose-a-reading-path) now include a route from the Surface Test to SupoWit. The original records remain with the author.
