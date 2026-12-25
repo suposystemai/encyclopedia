@@ -1,6 +1,6 @@
 # Entry index
 
-Sixty-one accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Sixty-three accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -65,5 +65,7 @@ Sixty-one accepted records. The [working archive](../working-archive.md) follows
 | SSE-000059 | [The Newscast and the Memorandum](sse-000059.md) | historical record | 1 |
 | SSE-000060 | [The War with the Sentences](sse-000060.md) | historical record | 1 |
 | SSE-000061 | [The Sixth Item](sse-000061.md) | historical record | 1 |
+| SSE-000062 | [I Rounded for Morale](sse-000062.md) | historical record | 1 |
+| SSE-000063 | [The Missing Second Case](sse-000063.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

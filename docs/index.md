@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[I Rounded for Morale](entries/sse-000062.md) follows a change in the rhythm of *The Reconstruction Cycle* from a crooked wall to a race against a shift change. [The Missing Second Case](entries/sse-000063.md) traces seven lines restored in Book Two. [Compare the two novels](working-archive.md#i-rounded-for-morale). Both histories reveal plot details.
+
 [The War with the Sentences](entries/sse-000060.md) asks what a writer gains by changing how often a man says “I.” [The Sixth Item](entries/sse-000061.md) follows two corrections that vanished from a later manuscript. [Compare the nine copies](working-archive.md#the-sixth-item). Both histories reveal plot details.
 
 [The Books That Disappeared](entries/sse-000058.md) traces four early titles and the three claims on Book Four. [The Newscast and the Memorandum](entries/sse-000059.md) follows a paragraph across a thousand years and finds a record of Aimee at work. [Compare the plans](working-archive.md#the-books-that-disappeared). Both histories reveal plot details.
@@ -73,7 +75,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains sixty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains sixty-three accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

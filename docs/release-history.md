@@ -418,3 +418,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Sixth Item](entries/sse-000061.md), revision 1. Two corrected passages recur in the revised fifteen-chapter collection. A sequence involving tea survives the revisions.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#the-war-with-the-sentences). A separate internal ChatGPT reviewer passed the two entries and comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
+
+## December 25, 2026 - Working archive XII
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains sixty-three accepted entries.
+
+- [I Rounded for Morale](entries/sse-000062.md), revision 1. The fourth question in the August handoff, the opening of Book Two and the rhythm of the traffic room.
+- [The Missing Second Case](entries/sse-000063.md), revision 1. Seven restored lines, a missing joke and a shorter ending.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#i-rounded-for-morale). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.

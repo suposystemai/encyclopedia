@@ -70,6 +70,8 @@ nav:
       - "The Newscast and the Memorandum": entries/sse-000059.md
       - "The War with the Sentences": entries/sse-000060.md
       - "The Sixth Item": entries/sse-000061.md
+      - "I Rounded for Morale": entries/sse-000062.md
+      - "The Missing Second Case": entries/sse-000063.md
   - Release history: release-history.md
 theme:
   variant: modern
