@@ -1,6 +1,6 @@
 # Entry index
 
-Sixty-five accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Sixty-seven accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -69,5 +69,7 @@ Sixty-five accepted records. The [working archive](../working-archive.md) follow
 | SSE-000063 | [The Missing Second Case](sse-000063.md) | historical record | 1 |
 | SSE-000064 | [We Kept Moving](sse-000064.md) | historical record | 1 |
 | SSE-000065 | [The Visible Repair](sse-000065.md) | historical record | 1 |
+| SSE-000066 | [Four Seconds](sse-000066.md) | historical record | 1 |
+| SSE-000067 | [Emergency Contact](sse-000067.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

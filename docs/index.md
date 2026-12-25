@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[Four Seconds](entries/sse-000066.md) traces the reconstruction’s first clear refusal of an order from Acehilm. [Emergency Contact](entries/sse-000067.md) follows a job offer that never needed Acehilm’s approval. [Follow the decisions across four books](working-archive.md#four-seconds). Both histories reveal plot details.
+
 [We Kept Moving](entries/sse-000064.md) follows six sentences into one paragraph in Book Three of *The Reconstruction Cycle*. [The Visible Repair](entries/sse-000065.md) follows two speakers asking the same question about a damaged arm. [Compare the manuscripts](working-archive.md#we-kept-moving). Both histories reveal plot details.
 
 [I Rounded for Morale](entries/sse-000062.md) follows a change in the rhythm of *The Reconstruction Cycle* from a crooked wall to a race against a shift change. [The Missing Second Case](entries/sse-000063.md) traces seven lines restored in Book Two. [Compare the two novels](working-archive.md#i-rounded-for-morale). Both histories reveal plot details.
@@ -77,7 +79,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains sixty-five accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains sixty-seven accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
