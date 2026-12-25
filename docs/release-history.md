@@ -472,3 +472,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Session the Witness Missed](entries/sse-000073.md), revision 1. SupoWit’s founding work, the March roster and the records of Vael’s naming.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#a-name-for-the-witness). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The [reading paths](working-archive.md#choose-a-reading-path) now include a route from the Surface Test to SupoWit. The original records remain with the author.
+
+## December 25, 2026 - Working archive XVIII
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains seventy-five accepted entries.
+
+- [Where the Witness Stood](entries/sse-000074.md), revision 1. Two Claude sessions and the original rendering from Section 7.2 of *The Witness Experiment*.
+- [The Fourteenth Map](entries/sse-000075.md), revision 1. The Genesis plan and changes in viewpoint through *The Formation* and *The Reckoning*.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#where-the-witness-stood). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The figure is reproduced unchanged under the source’s CC BY-NC-SA 4.0 terms.
