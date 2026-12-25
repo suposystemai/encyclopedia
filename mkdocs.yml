@@ -76,6 +76,8 @@ nav:
       - "The Visible Repair": entries/sse-000065.md
       - "Four Seconds": entries/sse-000066.md
       - "Emergency Contact": entries/sse-000067.md
+      - "Six Millimeters Above the Cradle": entries/sse-000068.md
+      - "The Fifth Recognition": entries/sse-000069.md
   - Release history: release-history.md
 theme:
   variant: modern
