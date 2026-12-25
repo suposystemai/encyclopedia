@@ -78,6 +78,8 @@ nav:
       - "Emergency Contact": entries/sse-000067.md
       - "Six Millimeters Above the Cradle": entries/sse-000068.md
       - "The Fifth Recognition": entries/sse-000069.md
+      - "The Fourth Trial": entries/sse-000070.md
+      - "The Ballerina’s Spire": entries/sse-000071.md
   - Release history: release-history.md
 theme:
   variant: modern
