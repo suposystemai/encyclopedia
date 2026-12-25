@@ -72,6 +72,8 @@ nav:
       - "The Sixth Item": entries/sse-000061.md
       - "I Rounded for Morale": entries/sse-000062.md
       - "The Missing Second Case": entries/sse-000063.md
+      - "We Kept Moving": entries/sse-000064.md
+      - "The Visible Repair": entries/sse-000065.md
   - Release history: release-history.md
 theme:
   variant: modern

@@ -1,8 +1,44 @@
 # The working archive
 
-A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Two people ask the same question at a fabrication counter. A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## We Kept Moving
+
+[Read We Kept Moving](entries/sse-000064.md) · [Return to Book Two](#i-rounded-for-morale)
+
+*Includes plot details from The Reconstruction Cycle, Book Three.* The August 2026 first movement collection opens with questions for a reader. Question four asks what Acehilm carries forward. In Chapter Four find the two uses of “RC2” in the narration. Compare the full review and close pass where the narrator remembers the station. For the paragraph experiment, read from the hand on the outbound rail to the end of Chapter One in both full copies.
+
+| Chapter | Review paragraphs | Close pass paragraphs | Review sentence units | Close pass sentence units |
+| --- | ---: | ---: | ---: | ---: |
+| The Cut | 653 | 411 | 699 | 691 |
+| The Receiving State | 797 | 537 | 855 | 848 |
+| The Margin | 795 | 450 | 852 | 830 |
+| The Intercept | 595 | 353 | 651 | 644 |
+| The Receiving Load | 765 | 439 | 805 | 798 |
+| **First movement** | **3,605** | **2,190** | **3,862** | **3,811** |
+
+Count nonempty Word body paragraphs containing letters or numbers. Remove front matter, chapter numbers, titles, repeated series headings and scene dividers. Treat manual line breaks inside paragraphs as spaces. Count words by splitting on whitespace. The review has 23,354 words in these chapters and the close pass has 23,383. Use the [same sentence boundaries as before](#how-the-count-was-made) within each paragraph. Count fragments and dialogue. Units of five words or fewer total 2,380 in the review and 2,336 in the close pass. These figures describe the text. They cannot tell us how long a reader pauses.
+
+The preliminary count for *The Cut* included one extra copy of the series title in the review and two in the close pass. The table excludes all three. The distinction matters again in Chapter Seven.
+
+## The Visible Repair
+
+[Read The Visible Repair](entries/sse-000065.md) · [Compare the Book Two repair](#the-missing-second-case)
+
+*Includes the Bridge 5 decision.* For Chapter Seven, *The Sequence*, use the same counting rules. The series production guide distinguishes the individual working chapter from a collection assembled for reading.
+
+| Copy | Prose paragraphs | Words | Opening action |
+| --- | ---: | ---: | --- |
+| Second movement, Chapters Six to Ten | 64 | 4,038 | Bridge 5 moves |
+| Full manuscript review v1 | 165 | 3,967 | Acehilm stops tightening the mount |
+| Full manuscript close pass v2 | 177 | 3,967 | Acehilm stops tightening the mount |
+| Standalone dialogue cleanup v3 | 177 | 3,967 | Acehilm stops tightening the mount |
+
+The first paragraph in the movement collection has 81 words. The full review omits it. After calibration, a reference to what “RC2” taught the pair becomes a specific memory of keeping an old state separate from the one currently in use. The new wording adds ten words. Together those changes account for the difference of 71 words.
+
+Trim each prose paragraph and join with one space. The full review, close pass and standalone chapter give the same string. Keep the breaks and only the last two agree. Check the separation of “Arm?” from its speaker tag in the review, the two questions about replacing the shell and the moment Cai calls for the second measurement chain. For the difference between qualification and identity, read the exchange after the signatures.
 
 ## I Rounded for Morale
 
@@ -519,4 +555,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii).

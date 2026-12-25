@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[We Kept Moving](entries/sse-000064.md) follows six sentences into one paragraph in Book Three of *The Reconstruction Cycle*. [The Visible Repair](entries/sse-000065.md) follows two speakers asking the same question about a damaged arm. [Compare the manuscripts](working-archive.md#we-kept-moving). Both histories reveal plot details.
+
 [I Rounded for Morale](entries/sse-000062.md) follows a change in the rhythm of *The Reconstruction Cycle* from a crooked wall to a race against a shift change. [The Missing Second Case](entries/sse-000063.md) traces seven lines restored in Book Two. [Compare the two novels](working-archive.md#i-rounded-for-morale). Both histories reveal plot details.
 
 [The War with the Sentences](entries/sse-000060.md) asks what a writer gains by changing how often a man says “I.” [The Sixth Item](entries/sse-000061.md) follows two corrections that vanished from a later manuscript. [Compare the nine copies](working-archive.md#the-sixth-item). Both histories reveal plot details.
@@ -75,7 +77,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains sixty-three accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains sixty-five accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

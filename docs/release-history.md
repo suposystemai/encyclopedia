@@ -427,3 +427,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Missing Second Case](entries/sse-000063.md), revision 1. Seven restored lines, a missing joke and a shorter ending.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#i-rounded-for-morale). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
+
+## December 25, 2026 - Working archive XIII
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains sixty-five accepted entries.
+
+- [We Kept Moving](entries/sse-000064.md), revision 1. A chapter ending, a memory of the station and paragraph counts for the opening movement of Book Three.
+- [The Visible Repair](entries/sse-000065.md), revision 1. Four copies of Chapter Seven, a missing opening and two questions at a fabrication station.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#we-kept-moving). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
