@@ -1,8 +1,52 @@
 # The working archive
 
-A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## I Rounded for Morale
+
+[Read I Rounded for Morale](entries/sse-000062.md) · [Compare the Book One instructions](entries/sse-000060.md)
+
+*Includes plot details.* Michael S. Moniz’s August 14, 2026 prose guide closes with three questions about cost, fiction and voice. Section 7 of the August 17 Book Two handoff adds a question about who has grounds to disagree with Acehilm. Sections 6.1 and 6.6 give somebody in the room authority over its present use. The series review guide asks what each repetition adds.
+
+### Where the rhythm changes
+
+The count uses sentences and fragments of five words or fewer. The five-word cutoff is an editorial choice for this comparison. It was never a target in either of the two guides compared here.
+
+| Text | Short units | Share |
+| --- | ---: | ---: |
+| Book One, final Word master | 2,691 of 9,467 | 28.4% |
+| Book Two, full review copy | 6,270 of 10,867 | 57.7% |
+| Book Two, close repair | 6,110 of 10,602 | 57.6% |
+| Book Two, opening chapter | 338 of 602 | 56.1% |
+| Book Two, Chapter Three | 911 of 1,337 | 68.1% |
+| Book Two, Chapter Four | 503 of 777 | 64.7% |
+
+In the Book One master the highest share occurs in Chapter Sixteen (38.8%). In the Book Two close repair the lowest occurs in Chapter Ten (48.6%). The whole-book difference survives a change in counting method. Join each book’s body lines with spaces before splitting at punctuation and the shares are 2,691 of 9,467 and 6,009 of 10,500.
+
+Use [the earlier sentence boundaries](#how-the-count-was-made), stripping double quotes at the edges of each unit and counting words by whitespace. Omit headings, scene breaks and front matter. Include dialogue and in-story displays. The result measures a feature of the page. It cannot measure reading pleasure or establish how the author counted.
+
+### What the copies establish
+
+Compare the standalone Chapter Three with the first five chapters, the cumulative ten, the full review, the first full edit and the close repair. Chapter Three agrees across those copies except for one divider in the ten-chapter collection. The opening five chapter bodies in the five-chapter collection agree with the full review and both edits. The comparison starts after the chapter number and title and trims outer whitespace. In Chapter Four, follow the failed test at 1517, the provisional fix and the separate live check after certification at 1857.
+
+## The Missing Second Case
+
+[Read The Missing Second Case](entries/sse-000063.md) · [Compare the two repairs in Book One](entries/sse-000061.md)
+
+*Includes the ending of Book Two.* The full review labels itself a reading copy. The two edits have the same internal title, *Full Book Edit 01*. The filename of the second adds *Close Repair*. Compare their bodies chapter by chapter.
+
+| Passage | Full review | Full Book Edit 01 | Close Repair |
+| --- | --- | --- | --- |
+| Ten · Riva’s gasket | The joke and the message are present | Both cut | Both still absent |
+| Thirteen · Clean | Door, housing, mount | Door, mount | Six housing lines restored |
+| Seventeen · No Purge | Sera nods and speaks, followed by banter | The nod remains | One line of approval returns |
+| Twenty · The Filled Field | A materials query at 1611 follows the wall scene | The evening scene follows the wall | The shorter transition remains |
+
+The review and close repair differ in Chapters 8, 9, 10, 11, 13, 15, 17 and 20. The first full edit and close repair differ only by the seven inserted lines in Thirteen and Seventeen. All seven occur in the review. The sensor housing also appears in the separate collection of Chapters Eleven through Fifteen.
+
+For the cost of the change to the reconstruction, compare the three trials in Thirteen with the cutter load in Nineteen. For the omitted scene, follow the three service records from Nineteen to the old supplier study in the review copy of Twenty. The evidence for the revision is the text on either side of the cut. The reason for making it remains open.
 
 ## The War with the Sentences
 
@@ -475,4 +519,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies on 23 and 24 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii).
