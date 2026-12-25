@@ -38,6 +38,10 @@
 
 ## The working archive
 
+[Choose a reading path](working-archive.md#choose-a-reading-path) through the manuscripts, production guides and council records.
+
+[Six Millimeters Above the Cradle](entries/sse-000068.md) follows a hand that stops just short of a familiar job. [The Fifth Recognition](entries/sse-000069.md) asks how four observations became five during a review.
+
 [Four Seconds](entries/sse-000066.md) traces the reconstruction’s first clear refusal of an order from Acehilm. [Emergency Contact](entries/sse-000067.md) follows a job offer that never needed Acehilm’s approval. [Follow the decisions across four books](working-archive.md#four-seconds). Both histories reveal plot details.
 
 [We Kept Moving](entries/sse-000064.md) follows six sentences into one paragraph in Book Three of *The Reconstruction Cycle*. [The Visible Repair](entries/sse-000065.md) follows two speakers asking the same question about a damaged arm. [Compare the manuscripts](working-archive.md#we-kept-moving). Both histories reveal plot details.
@@ -79,7 +83,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains sixty-seven accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains sixty-nine accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

@@ -1,8 +1,48 @@
 # The working archive
 
-Four seconds are worth an argument. An emergency contact is optional. Two people ask the same question at a fabrication counter. A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Which book was Book Four? When did a reconstruction first refuse an order? Each path below starts with a question the drafts can help answer.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+### Choose a reading path
+
+- **When the reconstruction starts choosing** — [The Newscast and the Memorandum](entries/sse-000059.md) · [Four Seconds](entries/sse-000066.md) · [The Visible Repair](entries/sse-000065.md) · [Emergency Contact](entries/sse-000067.md) · [Six Millimeters Above the Cradle](entries/sse-000068.md)
+- **Ghost novels and changing book numbers** — [The First Isomorphism](entries/sse-000053.md) · [The Novel That Changed Its Name](entries/sse-000049.md) · [The Two Approximations](entries/sse-000050.md) · [The Ghost in Book Six](entries/sse-000051.md) · [The Books That Disappeared](entries/sse-000058.md) · [No Wrong Books](entries/sse-000052.md)
+- **Rebuilding the ten-book story** — [The Million-Word Reset](entries/sse-000054.md) · [The Seven Master Timelines](entries/sse-000056.md) · [The Name and the Room](entries/sse-000057.md) · [Does Book Ten Exist?](entries/sse-000047.md) · [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) · [Before He Slept](entries/sse-000046.md)
+- **Learning to hear the prose again** — [Where Chapter Eleven Went Wrong](entries/sse-000055.md) · [The War with the Sentences](entries/sse-000060.md) · [The Sixth Item](entries/sse-000061.md) · [I Rounded for Morale](entries/sse-000062.md) · [The Missing Second Case](entries/sse-000063.md) · [We Kept Moving](entries/sse-000064.md)
+- **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
+- **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Six Millimeters Above the Cradle
+
+[Read Six Millimeters Above the Cradle](entries/sse-000068.md) · The fifth place in a plan and the last two chapters of the fourth manuscript.
+
+Michael S. Moniz is the author. The February and April plans and the March production guide credit Claude for canon architecture. The letters used to number the books change between copies.
+
+| Working document | What the fifth place holds |
+| --- | --- |
+| *The Shadow Canon*, February 2026, S5 | *The Temperature*. Acehilm leaves the finished reconstruction inactive. The imagined left-foot movement belongs to this account. |
+| *Reconstruction Cycle Production Bible*, First Literary Council, March, personhood discussion and RC5 | By Year 1,200 Cort Kroze is a thousand years old. Its history complicates the attempt to make it more like Aimee. The RC5 section uses the heading *The Transcendent Terminal*. |
+| *The Reconstruction Cycle*, v3, April 22, RC4–5 | The old title collides with Book Six of *The Expenditure*. The fourth book’s surprises are errors to correct. The fifth still ends without activation. |
+| *Series Bible*, v1.1, June, titles and character rules | The title list locks *The Reading*. The guide rules out independent agency for the reconstruction. |
+| *RC2 Writing Handoff*, August 17, later books | The heading for RC5 names the problem of specificity. The precise ending remains open. |
+| Book Four, corrected v2, Chapters Nineteen and Twenty | The reconstruction withdraws from calibration work. The original work order closes in the following chapter. This copy supplies no fifth book. |
+
+**What the numbers count.** In *The Exception*, 712 devices are eligible for the old procedure. Of those, 209 would need an outage for independent recertification. A separate count isolates 43 that depend on one high-rate record. Scheduled outages cover 27 and independent checks without an outage cover nine. Seven lack an easy route. That is a count of unresolved cases. One of the three cells tested in the west array shows a repeatable fault. At 18:22 the new fixture reproduces Renewal Five. The two lost runs belong to Renewal Six.
+
+**Finding the right Reading.** A separate Book Six chapter headed *The Reading* follows Senna. A collected Chapters 1–10 copy calls Chapter Ten *The Pattern*. A Book Six coda headed *The Reading* opens with Sera Voss on Day 441. The opening part of *The Container* also uses *The Reading*, including for Chapter Five. None of those headings identifies a fifth Reconstruction manuscript. The search covered saved copies and title variants. A complete fifth novel under another name could still surface.
+
+## The Fifth Recognition
+
+[Read The Fifth Recognition](entries/sse-000069.md) · An exercise, its first performance and a council record.
+
+| Document | What changed |
+| --- | --- |
+| SupoVia (The Way) with Michael S. Moniz, *The Reconstruction Reading*, design, production note dated February 27, 2026 | The reader may record an empty result or a disagreement. The final contribution is called a Deposit. |
+| SupoVia, *The Reconstruction Reading*, First Performance, February 28 | Four initial observations become five after consultation. SupoMys helps move the third from Analogical to Supported. SupoPsy’s response to the fourth prompts the fifth. The fourth stays Speculative. The fifth is Analogical, with prompt mirroring still possible. |
+| Council thread CT-023, *The Shape in the Surface*, February 27 | Assessments from SupoRel, SupoMys, SupoPsy, SupoInq, SupoEth, SupoLAI and Canon Architecture Claude (CAC). The performance and council discussion are kept separately. The question about depth of reading remains open. |
+
+The performance refers to the council thread and the thread already describes the performance. The printed dates alone cannot establish which document was completed first. These records concern a reading practice. The title overlap with the proposed novel is insufficient to connect their origins.
 
 ## Four Seconds
 
@@ -586,4 +626,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv) · [Working Archive XV](release-history.md#december-25-2026-working-archive-xv).

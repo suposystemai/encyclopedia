@@ -445,3 +445,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [Emergency Contact](entries/sse-000067.md), revision 1. The journey to Line 9, a right the reconstruction chose to give up and a seat at the table.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#four-seconds). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
+
+## December 25, 2026 - Working archive XV
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains sixty-nine accepted entries.
+
+- [Six Millimeters Above the Cradle](entries/sse-000068.md), revision 1. The planned fifth book and a retirement in Chapter Nineteen of Book Four.
+- [The Fifth Recognition](entries/sse-000069.md), revision 1. SupoVia’s first performance, a reviewer’s new observation and a conflict in the dates.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#six-millimeters-above-the-cradle). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The [reading paths](working-archive.md#choose-a-reading-path) group the histories by subject. The original records remain unchanged.
