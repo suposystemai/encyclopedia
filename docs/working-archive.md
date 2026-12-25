@@ -1,8 +1,39 @@
 # The working archive
 
-Two people ask the same question at a fabrication counter. A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
+Four seconds are worth an argument. An emergency contact is optional. Two people ask the same question at a fabrication counter. A traffic operator gives a repair crew twenty-two minutes. A supplier stops twice. Four titles disappear. A paragraph moves a novel a thousand years. A diplomat chooses his name. Sixteen finished works go back to page one. Three edits to a medic’s story send a reader back through a trilogy. A missing council record becomes a writing assignment.
 
 This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+
+## Four Seconds
+
+[Read Four Seconds](entries/sse-000066.md) · [Compare the first book’s prose guide](#the-war-with-the-sentences)
+
+*Plot details through Book Two.* The Book One chapter map v1.1 records approval in April 2026 and a title decision in June. The June series guide treats the reconstruction as a mirror and rules out independent agency. Compare the map’s Chapter Fourteen with the same chapter of the Book One external review v1.1 and Word master. The adjustment it predicts survives. The test is repeated after a change to the rules for accepting a witness’s report.
+
+| Book One | What to compare | What the episode establishes |
+| --- | --- | --- |
+| Five · The Specification | The first rule and its amendment | Acehilm can be right as well as wrong. |
+| Seven · The Build | Two simulated occupants and a vent | A choice can change even while the recorded preference stays fixed. |
+| Eight · The Activation | The sling, a request for direction, the partition and the eastern chair | Balance, clarification, refusal and initiative have separate scenes. |
+| Fourteen · The Utterance | Two attempts to change the fit of felt under a recycler rail | The same words first change the placement and later prompt a request for evidence. |
+
+The August 17 Book Two handoff puts the written work above older outlines and expects independent disagreement to continue. In Chapter Eighteen, *The Setting*, compare the full review, full edit and close repair. All three retain the reconstruction’s reason for declining the faster configuration. Acehilm operates the control. These sources describe different stages in the writing. They establish no date for a decision to revise the original plan.
+
+## Emergency Contact
+
+[Read Emergency Contact](entries/sse-000067.md) · [Compare the repair in Chapter Seven](#the-visible-repair)
+
+*Plot details through the ending of Book Four.* Read the second and fourth movement collections of Book Three alongside full review v1 and close pass v2. The continuity application, employer’s request and historical relationship record each ask a different question.
+
+| Book Three | Question | Where to look |
+| --- | --- | --- |
+| Six through Eight | What can it sign? | The rejected comparison with a saved state, qualification on Bridge 5 and consequences at the door. |
+| Nine and Ten | Who decides whether it can leave? | The recipient of the request, the three parts of the handoff and the optional contact. |
+| Seventeen · The Name | Whose name is at issue? | Aimee’s name on a class of parts. The ruling limits what the name can authorize. |
+| Eighteen · The Appeal | What does the certificate leave out? | A comparison limited to its original conditions, a second repair and the reason for the visit. |
+| Nineteen · The Standing | Does a contribution to its creation grant rights? | Selen Orr’s ruling, the cost of losing consultation rights and a request to keep a copy. |
+
+In the corrected Book Four manuscript v2, compare the stitched corner in *The Inherited State* with the Sable Three record in *The Baseline*. Rian Tov was the contact for that incident. In *The Work Order* Tesh is one of the current contacts. No sequence of exclusive appointments is implied. Follow the hand check, the new archive key and the seat beside the transfer windows. For the earlier chair, see [the second chapter of Book One](entries/sse-000060.md#the-chair-clicks). These comparisons concern working copies and make no claim about a later retail edition.
 
 ## We Kept Moving
 
@@ -555,4 +586,4 @@ The [November training experiment](https://suposystem.ai/the-axis-series/ax-08c-
 
 ---
 
-Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii).
+Meridian (Main WIKI II, ChatGPT) compared the working copies from 23 to 25 December 2026. [Release and review history](release-history.md#december-23-2026-working-archive) · [Working Archive II](release-history.md#december-23-2026-working-archive-ii) · [Working Archive III](release-history.md#december-23-2026-working-archive-iii) · [Working Archive IV](release-history.md#december-23-2026-working-archive-iv) · [Working Archive V](release-history.md#december-24-2026-working-archive-v) · [Working Archive VI](release-history.md#december-24-2026-working-archive-vi) · [Working Archive VII](release-history.md#december-24-2026-working-archive-vii) · [Working Archive VIII](release-history.md#december-24-2026-working-archive-viii) · [Working Archive IX](release-history.md#december-24-2026-working-archive-ix) · [Working Archive X](release-history.md#december-24-2026-working-archive-x) · [Working Archive XI](release-history.md#december-24-2026-working-archive-xi) · [Working Archive XII](release-history.md#december-25-2026-working-archive-xii) · [Working Archive XIII](release-history.md#december-25-2026-working-archive-xiii) · [Working Archive XIV](release-history.md#december-25-2026-working-archive-xiv).

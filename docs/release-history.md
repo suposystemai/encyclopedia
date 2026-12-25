@@ -436,3 +436,12 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Visible Repair](entries/sse-000065.md), revision 1. Four copies of Chapter Seven, a missing opening and two questions at a fabrication station.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#we-kept-moving). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
+
+## December 25, 2026 - Working archive XIV
+
+Michael S. Moniz authorized the working archive histories. The catalogue contains sixty-seven accepted entries.
+
+- [Four Seconds](entries/sse-000066.md), revision 1. The reconstruction’s refusal, the displaced chair and two attempts to correct a piece of felt.
+- [Emergency Contact](entries/sse-000067.md), revision 1. The journey to Line 9, a right the reconstruction chose to give up and a seat at the table.
+
+Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#four-seconds). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The source manuscripts remain unchanged.
