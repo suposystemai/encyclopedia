@@ -1,6 +1,6 @@
 # Entry index
 
-Sixty-seven accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Sixty-nine accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -71,5 +71,7 @@ Sixty-seven accepted records. The [working archive](../working-archive.md) follo
 | SSE-000065 | [The Visible Repair](sse-000065.md) | historical record | 1 |
 | SSE-000066 | [Four Seconds](sse-000066.md) | historical record | 1 |
 | SSE-000067 | [Emergency Contact](sse-000067.md) | historical record | 1 |
+| SSE-000068 | [Six Millimeters Above the Cradle](sse-000068.md) | historical record | 1 |
+| SSE-000069 | [The Fifth Recognition](sse-000069.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
