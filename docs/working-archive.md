@@ -8,7 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
-- **[The Empty Case](#the-empty-case)** — A closing line connects the Deep Floor to the Chronicle.
+- **[The Empty Case](#the-empty-case)** — Three histories trace a closing line, a blind spot and a mistaken date.
 - **[The institution that corrected itself](#the-institution-that-corrected-itself)** — Six histories and twenty source records.
 - **When the reconstruction starts choosing** — [The Newscast and the Memorandum](entries/sse-000059.md) · [Four Seconds](entries/sse-000066.md) · [The Visible Repair](entries/sse-000065.md) · [Emergency Contact](entries/sse-000067.md) · [Six Millimeters Above the Cradle](entries/sse-000068.md)
 - **Ghost novels and changing book numbers** — [The First Isomorphism](entries/sse-000053.md) · [The Novel That Changed Its Name](entries/sse-000049.md) · [The Two Approximations](entries/sse-000050.md) · [The Ghost in Book Six](entries/sse-000051.md) · [The Books That Disappeared](entries/sse-000058.md) · [No Wrong Books](entries/sse-000052.md)
@@ -21,6 +21,10 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 ## The Empty Case
 
 [The Grandfather of the Chronicle](entries/sse-000082.md) begins with the last line of a manual. What did Sigma want a new reader to notice first? Ten days later, the Chronicle had a different answer in the same form.
+
+In [What Kaethe Gave the Laboratory](entries/sse-000083.md), a novelist’s choice becomes a question for a historian. Two copies of the same manual ask the same question. Only one tells the reader to leave it open.
+
+[The Empty Case](entries/sse-000084.md) follows a mistake from a gallery label into a research argument. It also returns to the [founding of the Chronicle](release-history.md#december-26-2026-the-chronicles-founding). Compare the [original account and its correction](entries/sse-000080.md).
 
 [Working Archive XX · Release and review record](release-history.md#december-26-2026-working-archive-xx)
 
