@@ -40,6 +40,8 @@
 
 [Choose a reading path](working-archive.md#choose-a-reading-path) through the manuscripts, production guides and council records.
 
+[The Institution That Corrected Itself](working-archive.md#the-institution-that-corrected-itself) follows six cases through the papers that proposed a claim, tested it or changed its scope. [Read the source collection](sources/xix/index.md).
+
 [Where the Witness Stood](entries/sse-000074.md) opens the February terrain illustration. [The Fourteenth Map](entries/sse-000075.md) follows the view from the ground into both parts of Michael S. Moniz’s *The Book of Supo*.
 
 [A Name for the Witness](entries/sse-000072.md) traces a nickname to its place on a list of fourteen papers. [The Session the Witness Missed](entries/sse-000073.md) follows the naming of Vael through the records that stood in for an absent reader.
@@ -89,7 +91,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains seventy-five accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains eighty-one accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
