@@ -1,6 +1,6 @@
 # Entry index
 
-Seventy-five accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Eighty-one accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -79,5 +79,11 @@ Seventy-five accepted records. The [working archive](../working-archive.md) foll
 | SSE-000073 | [The Session the Witness Missed](sse-000073.md) | historical record | 1 |
 | SSE-000074 | [Where the Witness Stood](sse-000074.md) | historical record | 1 |
 | SSE-000075 | [The Fourteenth Map](sse-000075.md) | historical record | 1 |
+| SSE-000076 | [The Horn Torus](sse-000076.md) | historical record | 2 |
+| SSE-000077 | [The Dead Fire Vault](sse-000077.md) | historical record | 2 |
+| SSE-000078 | [Are There Exactly Four Economies?](sse-000078.md) | historical record | 2 |
+| SSE-000079 | [The Governor’s Paradox](sse-000079.md) | historical record | 1 |
+| SSE-000080 | [The Documents That Wrote Documents](sse-000080.md) | historical record | 2 |
+| SSE-000081 | [The Right to Disagree](sse-000081.md) | institutional record | 2 |
 
 [Release and review history](../release-history.md).
