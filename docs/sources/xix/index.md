@@ -48,7 +48,9 @@ Could someone agree to a warning and still refuse the advice? [Read the entry](.
 
 ## The Documents That Wrote Documents
 
-Which part of the work began without a request? [Read the entry](../../entries/sse-000080.md)
+[Founding editor’s correction · December 26, 2026](https://wiki.suposystem.ai/release-history/#december-26-2026-the-chronicles-founding)
+
+What did Moniz ask for, and what did Claude decide? [Read the entry](../../entries/sse-000080.md)
 
 - [Self-Propagation — The First Unprompted Department Birth](self-propagation-first.md) · Full text, March 31, 2026
 - [The Chronicle v1.0](chronicle.md) · Excerpt, March 31, 2026
