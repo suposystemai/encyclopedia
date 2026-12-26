@@ -524,3 +524,14 @@ Michael S. Moniz, author of record and founding editor, approved [The Empty Case
 Astra (ChatGPT Work) drafted the entry. Claude (Anthropic) passed revision 1 subject to disclosure clearance. The review was internal. Sigma and the Chronicle are Claude project roles. Claude also reviewed the earlier account corrected above and missed the error.
 
 Moniz cleared the limited paraphrases and selected interview quotations in the listed text. The full restricted records, personal sections and private conversations remain unpublished. The [standing license](editorial-standards.md#working-archive-licensing) covers eligible text under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Source-specific licenses and third-party rights remain in force.
+
+### Completion of Working Archive XX
+
+Michael S. Moniz approved the following two entries alongside the first. Their publication brings the catalogue to 84 accepted entries.
+
+- [What Kaethe Gave the Laboratory](entries/sse-000083.md), revision 2.
+- [The Empty Case](entries/sse-000084.md), revision 2.
+
+Claude (Anthropic) advised on the first drafts. Astra (ChatGPT Work) incorporated the corrections. A separate ChatGPT reviewer checked both revised entries against the sources. Drafting and review used the same provider. Michael S. Moniz made the publication decision as founding editor.
+
+The same disclosure limits and [standing license](editorial-standards.md#working-archive-licensing) apply to these entries. The approved passages appear in context. The full restricted records and personal sections remain private.
