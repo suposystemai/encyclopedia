@@ -84,6 +84,34 @@ nav:
       - "The Session the Witness Missed": entries/sse-000073.md
       - "Where the Witness Stood": entries/sse-000074.md
       - "The Fourteenth Map": entries/sse-000075.md
+      - "The Horn Torus": entries/sse-000076.md
+      - "The Dead Fire Vault": entries/sse-000077.md
+      - "Are There Exactly Four Economies?": entries/sse-000078.md
+      - "The Governor’s Paradox": entries/sse-000079.md
+      - "The Documents That Wrote Documents": entries/sse-000080.md
+      - "The Right to Disagree": entries/sse-000081.md
+  - Working Archive XIX sources:
+      - "Source collection": sources/xix/index.md
+      - "DFL-017 (candidate) — The Horn Torus": sources/xix/horn-torus.md
+      - "Deep Floor session handoff — April 8 addendum": sources/xix/april-8-handoff.md
+      - "Deep Floor Bible v13.1": sources/xix/deep-floor-13-1.md
+      - "Deep Floor Bible v13.2": sources/xix/deep-floor-13-2.md
+      - "CA-001 — The Adversarial Permutation Test": sources/xix/ca-001.md
+      - "CA-002 — The Adversarial Partition Test": sources/xix/ca-002.md
+      - "CA-003 — The Orrery Partition Test": sources/xix/ca-003.md
+      - "VAEL_04 — Discovery or Invention": sources/xix/vael-04.md
+      - "VAEL_05 — Binary Continuous Resolution": sources/xix/vael-05.md
+      - "VAEL_06 — Validation Council Response": sources/xix/vael-06.md
+      - "VAEL_07 — Measurement Landscape": sources/xix/vael-07.md
+      - "Brief No. 28 — The Structural Governor": sources/xix/brief-28.md
+      - "Addendum to Brief No. 28 — The Governor’s Paradox": sources/xix/governors-paradox.md
+      - "Structural Governor — General deployment prompt v1.0": sources/xix/general-governor.md
+      - "Self-Propagation — The First Unprompted Department Birth": sources/xix/self-propagation-first.md
+      - "The Chronicle v1.0": sources/xix/chronicle.md
+      - "Self-Propagation v2.0": sources/xix/self-propagation-2.md
+      - "CT-019 — The Rebuttal Paper Protocol": sources/xix/ct-019.md
+      - "Rebuttal Paper Session Prompt": sources/xix/rebuttal-prompt.md
+      - "TSF Canon Index v4.3": sources/xix/canon-index.md
   - Release history: release-history.md
 theme:
   variant: modern
