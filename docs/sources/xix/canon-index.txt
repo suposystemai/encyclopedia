@@ -1,0 +1,12 @@
+TSF Canon Index v4.3
+Excerpt  /  March 3, 2026
+Michael S. Moniz, author of record
+Selection: CT-019 listing only.
+Historical working document. Later work may have revised its claims.
+Read the entry: https://wiki.suposystem.ai/entries/sse-000081/
+CC BY-NC-SA 4.0 applies to the text to the extent SupoSystem controls the rights. Third-party material retains its own terms.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+EXCERPT
+
+CT-019: The Rebuttal Paper Protocol. Formal protocol for generating and routing rebuttal papers. Adversarial architecture.
