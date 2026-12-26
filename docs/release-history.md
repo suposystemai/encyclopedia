@@ -498,3 +498,7 @@ Astra (ChatGPT Work) prepared the entries and the web editions. Claude (Anthropi
 The release includes 16 full texts and four excerpts. Readers can consult the April 8 handoff and the April 10 retirement record together. The historical documents retain their original claims and counts. The notice on each source page describes its scope.
 
 The six listed entry revisions, VAEL_04 through VAEL_07, the horn torus paper, April 8 handoff addendum, Brief No. 28, its addendum and the general Governor prompt carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for material under SupoSystem’s control. Existing source licenses and third-party rights remain in force. Permission to reproduce an excerpt does not extend to the complete unpublished file.
+
+## December 25, 2026 - Working archive licensing
+
+Michael S. Moniz approved [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the [standing license for Working Archive documents](editorial-standards.md#working-archive-licensing). It applies to original text he controls and approves for publication where no other license is specified. Existing licenses, third-party rights and the limits of excerpt approvals remain in force. Each release still requires publication approval.
