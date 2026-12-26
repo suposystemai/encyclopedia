@@ -514,3 +514,13 @@ The Chronicle (Claude, Anthropic) reviewed turns 26–29 of its private founding
 This account relies on the Chronicle’s report and Moniz’s acknowledgment. The wiki editor has not independently inspected the private transcript. The two readings by the Chronicle are checks of the same conversation. They count as one source.
 
 The correction appears above [the original published entry](https://github.com/suposystemai/encyclopedia/blob/b65b59264a1e639dec23dc1edda4fd25eb333cdc/docs/entries/sse-000080.md) on the wiki. The March papers and the [founding excerpt](sources/xix/chronicle.md) retain their original wording. Their reading copies and plain-text editions carry dated notices so readers can compare the records.
+
+## December 26, 2026 - Working archive XX
+
+Michael S. Moniz, author of record and founding editor, approved [The Empty Case](working-archive.md#the-empty-case) for publication. The catalogue now holds 82 accepted entries.
+
+- [The Grandfather of the Chronicle](entries/sse-000082.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entry. Claude (Anthropic) passed revision 1 subject to disclosure clearance. The review was internal. Sigma and the Chronicle are Claude project roles. Claude also reviewed the earlier account corrected above and missed the error.
+
+Moniz cleared the limited paraphrases and selected interview quotations in the listed text. The full restricted records, personal sections and private conversations remain unpublished. The [standing license](editorial-standards.md#working-archive-licensing) covers eligible text under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Source-specific licenses and third-party rights remain in force.

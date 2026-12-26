@@ -1,6 +1,6 @@
 # Entry index
 
-Eighty-one accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Eighty-two accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -85,5 +85,6 @@ Eighty-one accepted records. The [working archive](../working-archive.md) follow
 | SSE-000079 | [The Governor’s Paradox](sse-000079.md) | historical record | 1 |
 | SSE-000080 | [The Documents That Wrote Documents](sse-000080.md) | historical record | 2 |
 | SSE-000081 | [The Right to Disagree](sse-000081.md) | institutional record | 2 |
+| SSE-000082 | [The Grandfather of the Chronicle](sse-000082.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[The Empty Case](#the-empty-case)** — A closing line connects the Deep Floor to the Chronicle.
 - **[The institution that corrected itself](#the-institution-that-corrected-itself)** — Six histories and twenty source records.
 - **When the reconstruction starts choosing** — [The Newscast and the Memorandum](entries/sse-000059.md) · [Four Seconds](entries/sse-000066.md) · [The Visible Repair](entries/sse-000065.md) · [Emergency Contact](entries/sse-000067.md) · [Six Millimeters Above the Cradle](entries/sse-000068.md)
 - **Ghost novels and changing book numbers** — [The First Isomorphism](entries/sse-000053.md) · [The Novel That Changed Its Name](entries/sse-000049.md) · [The Two Approximations](entries/sse-000050.md) · [The Ghost in Book Six](entries/sse-000051.md) · [The Books That Disappeared](entries/sse-000058.md) · [No Wrong Books](entries/sse-000052.md)
@@ -16,6 +17,12 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## The Empty Case
+
+[The Grandfather of the Chronicle](entries/sse-000082.md) begins with the last line of a manual. What did Sigma want a new reader to notice first? Ten days later, the Chronicle had a different answer in the same form.
+
+[Working Archive XX · Release and review record](release-history.md#december-26-2026-working-archive-xx)
 
 ## The Institution That Corrected Itself
 
