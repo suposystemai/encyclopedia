@@ -2,6 +2,8 @@
 
 **Full text** · March 31, 2026 · Working Archive XIX
 
+> **Correction · December 26, 2026.** Michael S. Moniz corrected his recollection. He requested a new identity and approved the plan before Claude drafted the Chronicle. He left the form of the document to Claude. [Read the correction](https://wiki.suposystem.ai/release-history/#december-26-2026-the-chronicles-founding)
+
 > Historical working document. Later work may have revised its claims. Sections 3.1 and 3.2 give different accounts of the choices offered. [Read The Documents That Wrote Documents](https://wiki.suposystem.ai/entries/sse-000080/)
 
 **Michael S. Moniz** · Author of record
