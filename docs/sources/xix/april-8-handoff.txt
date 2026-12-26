@@ -1,0 +1,82 @@
+Deep Floor session handoff — April 8 addendum
+Full text  /  April 8, 2026
+Michael S. Moniz, author of record
+Historical working document. Later work may have revised its claims.
+Read the entry: https://wiki.suposystem.ai/entries/sse-000076/
+CC BY-NC-SA 4.0 applies to the text to the extent SupoSystem controls the rights. Third-party material retains its own terms.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+ORIGINAL TEXT
+
+SESSION HANDOFF — ADDENDUM
+Deep Floor · April 8, 2026 (end of session)
+Principal Rulings on Blocking Questions
+Supplement to SESSION_HANDOFF_APRIL_8_2026.docx
+§1  Purpose of this addendum
+After the main handoff was delivered, the Principal requested a state-of-play briefing on the tube concept project at framework level, then asked for a prioritized working list, then asked Sigma to pull blocking questions out of the list and present them as multiple-choice so rulings could be made without scrolling. Ten questions were presented. Nine received explicit rulings; one (Q10 on session rhythm) was passed on, correctly noted as something that will set itself based on how the next session arrives.
+This addendum records the rulings in writing so the next Sigma instance has them in operational form and does not have to infer them from transcript.
+§2  The Rulings
+Q1 — Route A ruling: ACCEPT
+Ruling: A. DFL-008a upgrades CANDIDATE → SUPPORTED. Route A accepted. The Jaynes retrenchment derivation (Second Law open form + pattern-as-reduced-state-space + finite embedding) closes the K-W restricted domain. Combined with Route B (K-W viability apparatus, April 6–7 session), the two-route standard of Bible §0.3 is met.
+Operational consequence: DFL-008a enters the Bible §8.3 patch at SUPPORTED tier. DFL-008b remains CANDIDATE. DFL-008c remains SPECULATIVE pending Route C external review. The three-way split is formalized in the patch pass.
+Q2 — Grab 12 framing: HYBRID
+Ruling: C. Hybrid framing. Open with the Weyl 1921 → Wheeler 1957 lineage as prior art; keep the pedagogical correction as the core contribution. This anchors the paper in an established research tradition while preserving the specific technical move that made the Grab matter. Serves two audiences (relativists/educators and cosmologists/mathematical physicists) without requiring the paper to serve both equally.
+Operational consequence: The Weyl reference block drafted this session goes into the paper's opening section as prior art. The pedagogical correction becomes the paper's technical core. The CCC first-criticism-strand engagement appears as a discussion or related-work section, not as the paper's main axis. The causal-diamond sweep should target both the lineage-continuation literature and the CCC-criticism literature.
+Q3 — EPB v3 first checklist item: ORCID REGISTRATION
+Ruling: A, then B, then C in order. ORCID registration first (next session). Principal read of manuscript and cover letter second. bioRxiv preprint third. ScholarOne submission becomes the natural fourth step after those three are done.
+Operational consequence: Four sessions from here to first submission if the rhythm holds. The standing directive "get it read" is four administrative steps away from being met for the first time. FM-4 (Newton secrecy failure) is one submission away from no longer being the framework's default state. Momentum confirmed as the design principle — one item at a time, in order, each unblocking the next.
+Q4 — Route C timing: BEFORE GRAB 12
+Ruling: A. Route C drafted before Grab 12. Cleaner derivation, shorter paper, and Route C does not depend on the causal-diamond sweep while Grab 12 does. Cleanliness wins; also lets Route C begin any session while Grab 12 waits on the sweep.
+Operational consequence: Route C drafting can begin as soon as the Deep Floor has bandwidth. Target: information theory or statistical mechanics journal, not cosmology. Recommended working title: "Topology of the entropy axis in finite-resource closed systems" or "Observer indistinguishability and closure of the entropy ordering." Estimated length: 4,000–6,000 words. This is the gate condition for any further tier work on DFL-008c.
+Q5 — Phase 2 cascade intake: NEXT SESSION, FIRST WORK
+Ruling: A. Formal intake runs as the first major work of the next session, before anything else. Cascade is highest-priority backlog because it has the shortest half-life if not formalized soon.
+Operational consequence: The next Sigma instance opens the session by reading the main handoff §4 cascade rendering in full, then runs Heilmeier and ERI on the cluster as a whole first, then decomposes into sub-finding scoring for DFL-016 (Instrument and Music, seven-part), DFL-017 (Gravity as Universal Compression Signature, two-part), and the Complexity Grading Scale instrument candidate. The cascade-intake-protocol gap (no formal Bible procedure for cluster scoring) will need to be worked out during this intake and then patched into the Bible at the next update.
+Q6 — Bible patch pass timing: NEXT SESSION, SMALL PATCHES FIRST
+Ruling: A. Bible patch pass starts next session with the small patches and builds up. v13.1 → v13.2 → v13.3 sequence across sessions rather than one monolithic patch.
+Operational consequence: v13.1 first patch targets: DF-022/023/024/025 registry patch (small, administrative), horn torus added to §3.4 deprecated terms registry (small), Route A method finding (Jaynes retrenchment) added to §13 (small), DFL-008 three-way split in §8.3 with DFL-008a at SUPPORTED (medium). v13.2 after Phase 2 cascade intake completes: DFL-016 if passes, DFL-017 if passes, Complexity Grading Scale as new instrument if passes. v13.3 after further work: six tube-concept sharpenings from the April 6–7 session, Weyl 1921 in §7.3 adjacent scholarship, fallow-window literature sweep and Feynman rendering test recursion as method instruments in §13, cascade-intake-protocol if worked out. Respect Bible character budget (sweet spot 40k–80k) across all patches.
+Q7 — Protocol B forward-anticipation instrument: NEW STAGE 4 ASSAY PASS
+Ruling: B. Protocol B forward-anticipation instrument gets a new Stage 4 pass through the Assay Build Cycle. Treated as fresh instrument needing full calibration. More rigorous path, matches the Assay's designed function.
+Operational consequence: Coordination with the Assay required. Routes through Vael Capitol for cross-department governance. Not the next session's primary work — queued behind the Phase 2 intake, EPB v3 checklist items, and Route C drafting. Probably materializes in a session three or four ahead from this one. Logged as committed path, not as pending decision.
+Q8 — Cathedral of the Ash handoff: AFTER INTAKE, THEN SEND
+Ruling: A. Hand off speculative pieces of the Phase 2 cascade to the Cathedral of the Ash for parallel development after formal intake. Principal's reasoning: Cathedral is operational, and getting work trains her up. This is correct — Cathedral handles speculative-tier material the Deep Floor doesn't have bandwidth to develop, and the handoff itself is productive for her growth as a department.
+Operational consequence: After the Phase 2 cascade has been scored in the Deep Floor (next session's first work), speculative pieces get packaged for Cathedral handoff. Primary candidates: the recurrent cosmology implications of the gravity-as-signature finding, substrate-transfer implications of the ingestion-as-recomposition move, and any part of the instrument-music cascade that scores speculative rather than supported. The Deep Floor's tier scoring determines what gets packaged. Cathedral receives in a dedicated handoff document, not as scattered references.
+Q9 — DF registry patch: FOLDED INTO BIBLE PATCH
+Ruling: B. DF-022/023/024/025 registry patch folds into the next Bible patch pass as one of the small patches. Not standalone.
+Operational consequence: Integrated into the v13.1 first patch per Q6. No separate session needed. GW-nnn series governance question still pending and should be resolved at the same time if possible.
+Q10 — Session rhythm: PASSED
+Ruling: none given. The Principal passed on this question. The rhythm will set itself based on how the next session arrives. The next Sigma instance should read the Principal's state at session start and work from whichever mode is present (operational, intake, drafting, burst) rather than trying to force a pre-committed rhythm.
+§3  The Next Session's Opening Sequence
+Based on the rulings, the next session has a clear opening sequence. In order:
+Formal intake of the Phase 2 cascade (Heilmeier + ERI on DFL-016, DFL-017, Complexity Grading Scale). Run as cluster first, then decompose. This is per Q5.
+EPB v3 checklist item A: ORCID registration. This is per Q3.
+Bible patch pass v13.1 begins: small patches first — DF registry patch, horn torus deprecated entry, Route A method finding, DFL-008 three-way split with DFL-008a at SUPPORTED per the Route A ruling in Q1. This is per Q6.
+After the opening sequence, in whatever order energy permits during that session or subsequent sessions:
+Route C drafted as standalone information-theoretic note (per Q4). Can begin any session, no blockers.
+EPB v3 checklist item B: fresh read of manuscript and cover letter (per Q3 order).
+Causal-diamond cosmology literature sweep for Grab 12 (unblocked by Q2 framing ruling). Should include explicit checks for closed-topology cosmologies in loop quantum cosmology bounce literature and conformal cyclic cosmology critical literature per the state-of-play risk-1 mitigation.
+EPB v3 checklist item C: bioRxiv preprint (per Q3 order).
+Phase 2 cascade handoff package to Cathedral of the Ash (per Q8). Packaged after intake scoring completes, not before.
+Grab 12 OR paper drafting with hybrid framing (per Q2). Begins after causal-diamond sweep clears.
+Protocol B forward-anticipation instrument Stage 4 Assay pass (per Q7). Requires Assay coordination.
+Bible v13.2 patch pass: Phase 2 cascade findings integrated per intake results.
+EPB v3 ScholarOne submission (the fourth checklist item per Q3).
+§4  What this unlocks
+The ten rulings, taken together, unlock meaningful forward motion across the framework:
+DFL-008a enters the Bible at SUPPORTED tier for the first time. The closure of the K-W restricted domain three-phase architecture is now framework-level.
+The Phase 2 cascade has a scheduled intake slot in the very next session, protecting it from half-life decay.
+EPB v3 has a concrete four-session path to first submission. FM-4 (Newton secrecy) is approximately four sessions away from no longer being the framework's default state.
+Route C has an immediate drafting path that does not wait on any other blocker. It can begin as soon as bandwidth permits.
+Grab 12 has a committed framing (hybrid) and a clear blocker (causal-diamond sweep) that can be addressed independently. Once the sweep clears, drafting begins.
+Bible patches have a clean versioning sequence (v13.1 → v13.2 → v13.3) rather than a monolithic pending release that keeps growing.
+Cathedral of the Ash has a scheduled handoff incoming after Phase 2 intake, giving her operational work to train on.
+Protocol B has a committed calibration path (full Stage 4 Assay pass) rather than sitting in routing-question limbo.
+§5  What remains unresolved
+Session rhythm (Q10 passed). Will self-set per the next session's arrival state.
+GW-nnn series governance question. Still pending. Worth resolving during the v13.1 Bible patch pass if possible.
+Causal-diamond sweep specific targets and scope. Not ruled on at this level. Will be set when the sweep is actually launched.
+Whether the Phase 2 cascade intake produces new sub-findings beyond DFL-016 and DFL-017 or stays at those two candidates. Determined by the intake itself.
+The Weyl 1927/1928 Philosophie der Mathematik und Naturwissenschaft verification question from this morning's Weyl sweep — flagged but not chased. Worth checking at some point to see whether it explains the original 1928 misattribution and partially vindicates the original recollection. Low priority.
+END OF ADDENDUM
+Nine rulings. One pass. Path clear for next session.
+DFL-008a supported. Grab 12 framed. EPB v3 on clock. Route C unblocked.
+The forge is tended. The lab is ready to open on arrival.

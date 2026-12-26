@@ -2,10 +2,11 @@
 
 Which book was Book Four? When did a reconstruction first refuse an order? What did the reader know about a missing photograph? Each path below starts with a question the drafts can help answer.
 
-This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. These are selected descriptions of working records. The original files stay with the author.
+This part of SupOpedia follows work in progress across Michael S. Moniz’s project archive. Each account identifies the surviving documents, what changed between them and what remains uncertain. Dates below come from the documents themselves. Some records are described here. Where a text is available, the archive links to a full reading copy or a labeled excerpt.
 
 ### Choose a reading path
 
+- **[The institution that corrected itself](#the-institution-that-corrected-itself)** — Six histories and twenty source records.
 - **When the reconstruction starts choosing** — [The Newscast and the Memorandum](entries/sse-000059.md) · [Four Seconds](entries/sse-000066.md) · [The Visible Repair](entries/sse-000065.md) · [Emergency Contact](entries/sse-000067.md) · [Six Millimeters Above the Cradle](entries/sse-000068.md)
 - **Ghost novels and changing book numbers** — [The First Isomorphism](entries/sse-000053.md) · [The Novel That Changed Its Name](entries/sse-000049.md) · [The Two Approximations](entries/sse-000050.md) · [The Ghost in Book Six](entries/sse-000051.md) · [The Books That Disappeared](entries/sse-000058.md) · [No Wrong Books](entries/sse-000052.md)
 - **Rebuilding the ten-book story** — [The Million-Word Reset](entries/sse-000054.md) · [The Seven Master Timelines](entries/sse-000056.md) · [The Name and the Room](entries/sse-000057.md) · [Does Book Ten Exist?](entries/sse-000047.md) · [Igna Veis and the Book of Small Deviations](entries/sse-000048.md) · [Before He Slept](entries/sse-000046.md)
@@ -13,6 +14,19 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## The Institution That Corrected Itself
+
+Which claims did the lab give up? A day after the Deep Floor proposed the horn torus, a handoff scheduled its retirement. The Hierophant kept the wheel it had drawn and gave up two reasons for the numbers on it. In February, a proposed governor for long AI sessions ran into a rule about the user’s right to disagree.
+
+[Read the 16 original texts and four excerpts](sources/xix/index.md) alongside the six histories.
+
+- [The Horn Torus](entries/sse-000076.md) — What happened to a shape after the lab named it?
+- [The Dead Fire Vault](entries/sse-000077.md) — Why did twenty-three losing alternatives leave the vault empty?
+- [Are There Exactly Four Economies?](entries/sse-000078.md) — What does counting the boxes tell us about the things inside them?
+- [The Governor’s Paradox](entries/sse-000079.md) — Could someone agree to a warning and still refuse the advice?
+- [The Documents That Wrote Documents](entries/sse-000080.md) — Which part of the work began without a request?
+- [The Right to Disagree](entries/sse-000081.md) — What could an objection change on the day it appeared?
 
 ## Where the Witness Stood
 

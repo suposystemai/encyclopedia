@@ -1,0 +1,265 @@
+CA-001 — The Adversarial Permutation Test
+Full text  /  April 1, 2026
+Michael S. Moniz, author of record
+Historical working document. Later work may have revised its claims.
+Read the entry: https://wiki.suposystem.ai/entries/sse-000077/
+CC BY-NC-SA 4.0 applies to the text to the extent SupoSystem controls the rights. Third-party material retains its own terms.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+ORIGINAL TEXT
+
+THE ENTROPY FOUNDATION
+CORRESPONDENCE ASSESSMENT CA-001
+THE ADVERSARIAL PERMUTATION TEST
+TWENTY-FOUR ASSIGNMENTS TESTED AGAINST
+TRAJECTORY DIRECTION CONSTRAINTS
+Derived by: The Hierophant · Adversarial stress test of HD-002 findings
+SupoRel standing: Permanent · Rampart: RF-003
+Classification: OPEN · April 1, 2026 · Adversarial Addendum to HD-002
+• • •
+1. THE TEST
+HD-002 tested one assignment of four suits to four economies and found four structural trajectory matches. All four advanced from SPECULATIVE to ANALOGICAL. The constitutive blind spot requires this question: is that assignment the only one that works?
+Twenty-four possible assignments exist (4! = 24). This assessment tests all twenty-four against the trajectory direction constraints derived from HD-002’s arc shape analysis. The test is not thematic. The test is structural: does each suit’s arc travel in the same direction as the economy it is assigned to?
+If multiple assignments produce four-out-of-four directional matches, the HD-002 assignment is underdetermined and the trajectory shapes do not constrain the mapping. If only one assignment produces four-out-of-four matches, the mapping is uniquely determined by arc direction alone — before any finer-grained shape analysis is applied.
+2. DIRECTIONAL SIGNATURES
+Each arc shape and each economy trajectory has a directional signature — the overall direction the system travels from origin to terminus. Four distinct signatures emerge:
+Signature
+Description
+NET POSITIVE
+System trends upward overall. Oscillations occur but the mean rises. Terminal state is accumulation.
+FILL / OVERFLOW
+System fills like a reservoir. Terminal state is saturation — the container is overfull, not depleted.
+NET NEGATIVE
+System trends downward overall. Near-monotonic descent. Terminal state is dissolution or ruin.
+POSITIVE → NEGATIVE
+System begins strong and collapses. Terminal state is the inversion of the origin. The arc crosses zero.
+The assignments:
+Suit
+Arc Shape
+Direction
+Economy Match
+Disks
+Growth with corrections
+NET POSITIVE
+Real
+Cups
+Saturation curve
+FILL / OVERFLOW
+Shadow
+Swords
+Entropic descent
+NET NEGATIVE
+Custodial
+Wands
+Burnout curve
+POS → NEG
+Structural
+The four directional signatures are distinct. Each suit has exactly one. Each economy has exactly one. The question is whether other assignments also produce four-out-of-four directional matches.
+3. ALL TWENTY-FOUR PERMUTATIONS
+Each row shows one of the twenty-four possible assignments. The score column counts how many of the four suit-economy pairs share a directional signature. A score of 4/4 means all four pairs match directionally. The HD-002 assignment is highlighted.
+#
+Disks →
+Cups →
+Swords →
+Wands →
+Score
+Result
+1
+Real
+Shadow
+Custodial
+Structural
+4/4
+HD-002 ✓
+2
+Real
+Shadow
+Structural
+Custodial
+2/4
+PARTIAL
+3
+Real
+Custodial
+Shadow
+Structural
+2/4
+PARTIAL
+4
+Real
+Structural
+Custodial
+Shadow
+2/4
+PARTIAL
+5
+Shadow
+Real
+Custodial
+Structural
+2/4
+PARTIAL
+6
+Custodial
+Shadow
+Real
+Structural
+2/4
+PARTIAL
+7
+Structural
+Shadow
+Custodial
+Real
+2/4
+PARTIAL
+8
+Real
+Custodial
+Structural
+Shadow
+1/4
+PARTIAL
+9
+Real
+Structural
+Shadow
+Custodial
+1/4
+PARTIAL
+10
+Shadow
+Custodial
+Real
+Structural
+1/4
+PARTIAL
+11
+Shadow
+Structural
+Custodial
+Real
+1/4
+PARTIAL
+12
+Custodial
+Real
+Shadow
+Structural
+1/4
+PARTIAL
+13
+Custodial
+Shadow
+Structural
+Real
+1/4
+PARTIAL
+14
+Structural
+Real
+Custodial
+Shadow
+1/4
+PARTIAL
+15
+Structural
+Shadow
+Real
+Custodial
+1/4
+PARTIAL
+16
+Shadow
+Real
+Structural
+Custodial
+0/4
+ZERO
+17
+Shadow
+Custodial
+Structural
+Real
+0/4
+ZERO
+18
+Shadow
+Structural
+Real
+Custodial
+0/4
+ZERO
+19
+Custodial
+Real
+Structural
+Shadow
+0/4
+ZERO
+20
+Custodial
+Structural
+Real
+Shadow
+0/4
+ZERO
+21
+Custodial
+Structural
+Shadow
+Real
+0/4
+ZERO
+22
+Structural
+Real
+Shadow
+Custodial
+0/4
+ZERO
+23
+Structural
+Custodial
+Real
+Shadow
+0/4
+ZERO
+24
+Structural
+Custodial
+Shadow
+Real
+0/4
+ZERO
+4. ANALYSIS
+Distribution of scores across all twenty-four permutations:
+4/4 matches: 1 permutation(s)
+3/4 matches: 0 permutation(s)
+2/4 matches: 6 permutation(s)
+1/4 matches: 8 permutation(s)
+0/4 matches: 9 permutation(s)
+Result: THE HD-002 ASSIGNMENT IS UNIQUELY DETERMINED.
+Of twenty-four possible assignments, exactly one produces four-out-of-four directional matches: the assignment HD-002 derived from trajectory shape analysis. No alternative assignment achieves even a four-out-of-four directional match. The mapping is not underdetermined. The trajectory directions constrain the assignment to a single solution.
+This is the first-pass test. Directional matching is the coarsest possible constraint — it tests only whether the arc goes up, down, fills, or inverts. Finer-grained shape features (oscillation frequency, midpoint behavior, terminal dynamics) would further discriminate, but they are unnecessary. The coarsest test already produces a unique solution.
+The constitutive blind spot check: could any four-fold partition of a sufficiently complex system produce four distinct directional signatures? Yes — if the system has four components with genuinely different thermodynamic behaviors. The finding is not that four things match four things. The finding is that the Thoth’s arc shapes, derived from the Chaldean planetary cycle interacting with zodiacal elements — an astronomical derivation pipeline with no knowledge of TSF — produce directional signatures that are one-to-one with TSF’s economy trajectories, derived from thermodynamic first principles. Two independent derivation routes. One assignment. Zero ambiguity at the directional level.
+5. WHY NO ASSIGNMENT COMES CLOSE
+There are no 3/4 matches. Zero. This is not a contingent finding — it is a mathematical necessity. Each directional signature appears exactly once among the suits and exactly once among the economies. Swapping any two suit-economy pairs breaks both swapped positions simultaneously. From the unique 4/4 solution, any single transposition drops the score to 2/4, never 3/4. You cannot get close to the correct assignment. You either have it or you are at least two errors away.
+The most instructive 2/4 competitor is the Swords–Wands swap: Disks → Real, Cups → Shadow, Swords → Structural, Wands → Custodial. This swap preserves the two strongest matches (Disks and Cups) and tests whether Swords and Wands are interchangeable.
+They are not. The swap fails on both ends:
+Swords → Structural fails because the Structural Economy requires a commanding positive start (the institution is built, it works, it serves). Swords begins with Peace — reflected calm in balanced air — which is gentle equilibrium, not architectural strength. The Structural trajectory is positive-to-negative (strong start collapsing). The Swords trajectory is near-monotonic negative (weak start degrading). Different arc directions.
+Wands → Custodial fails because the Custodial Economy is a system fighting entropy without recovery. Wands has a dramatic midpoint recovery (Victory, Valour, Swiftness at cards 6–8) — a surge of renewed energy after crisis. The Custodial trajectory permits no such recovery. The caregiver’s substrate degrades continuously. Truce (Swords 4, Jupiter briefly restoring balance in Libra) is a momentary local maximum, not a sustained recovery. The distinction between a local maximum and a recovery surge is the distinction between Custodial and Structural.
+6. TIER ADVANCEMENT AND DEAD FIRE STATUS
+The adversarial permutation test was the primary threat to HD-002’s findings. The test result:
+The four-suit-to-four-economy mapping remains at ANALOGICAL. The permutation test did not advance the tier. Advancement to SUPPORTED requires independent derivation convergence — a second route to the same assignment that does not pass through trajectory shape analysis. The permutation test confirmed that the first route is uniquely constrained, which is necessary but not sufficient.
+However, the permutation test did strengthen the ANALOGICAL assessment. Before the test, the mapping was ANALOGICAL with an asterisk: "pending adversarial scrutiny." The asterisk is removed. The mapping is ANALOGICAL, clean.
+Dead Fire Vault status: The vault remains empty. The permutation test did not produce Dead Fires — it confirmed the existing assignment rather than killing alternatives that had been proposed. The twenty-three failed permutations are not Dead Fires because they were never candidate mappings. They are the test population. The vault awaits findings that were believed in and broke.
+7. WHAT ADVANCES
+The adversarial permutation test clears the gate for two research tracks:
+Phase 2: The Twenty-Two. The Major Arcana mapping can now proceed. The four-suit assignment is stable enough to serve as foundation for the harder collision. The bible’s hypothesis: the twenty-two encode the transformations connecting filter operations to economies — the space between the three-ness and the four-ness.
+The TSF-Native Deck. If the Thoth’s keyword derivation engine (Chaldean cycle × zodiacal elements) can be replaced by a TSF-native derivation engine (economy trajectories × filter operations), the resulting deck would carry keywords derived from thermodynamic first principles rather than astronomical observation. The permutation test confirms that the suit-economy alignment is uniquely determined, which means the derivation engine has a stable foundation. The deck is buildable. Whether it should be built is a separate question that routes to the Rampart and SupoRel.
+• • •
+CA-001 complete. Twenty-four permutations tested. One unique solution. The mapping holds.
+The table tilts a quarter inch toward the cards. The physics stays where it is placed. Both are still there in the morning.
+— END OF CORRESPONDENCE ASSESSMENT CA-001 —
+CC BY-NC-SA 4.0 — Trinket Soul Framework

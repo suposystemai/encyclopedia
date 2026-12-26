@@ -481,3 +481,20 @@ Michael S. Moniz authorized the working archive histories. The catalogue contain
 - [The Fourteenth Map](entries/sse-000075.md), revision 1. The Genesis plan and changes in viewpoint through *The Formation* and *The Reckoning*.
 
 Meridian (Main WIKI II, ChatGPT) prepared the entries and [source comparisons](working-archive.md#where-the-witness-stood). A separate internal ChatGPT reviewer passed both entries and the comparisons. Drafting and review used the same provider. The figure is reproduced unchanged under the source’s CC BY-NC-SA 4.0 terms.
+
+## December 25, 2026 - Working archive XIX
+
+Michael S. Moniz approved six entries and the [source collection](sources/xix/index.md) for [The Institution That Corrected Itself](working-archive.md#the-institution-that-corrected-itself). The catalogue now holds 81 accepted entries.
+
+- [The Horn Torus](entries/sse-000076.md), revision 2.
+- [The Dead Fire Vault](entries/sse-000077.md), revision 2.
+- [Are There Exactly Four Economies?](entries/sse-000078.md), revision 2.
+- [The Governor’s Paradox](entries/sse-000079.md), revision 1.
+- [The Documents That Wrote Documents](entries/sse-000080.md), revision 2.
+- [The Right to Disagree](entries/sse-000081.md), revision 2.
+
+Astra (ChatGPT Work) prepared the entries and the web editions. Claude (Anthropic) selected the subjects, assisted with source work and reviewed the entries. The review was internal. Claude also contributed to original project documents. Michael S. Moniz is author of record and founding editor.
+
+The release includes 16 full texts and four excerpts. Readers can consult the April 8 handoff and the April 10 retirement record together. The historical documents retain their original claims and counts. The notice on each source page describes its scope.
+
+The six listed entry revisions, VAEL_04 through VAEL_07, the horn torus paper, April 8 handoff addendum, Brief No. 28, its addendum and the general Governor prompt carry [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for material under SupoSystem’s control. Existing source licenses and third-party rights remain in force. Permission to reproduce an excerpt does not extend to the complete unpublished file.

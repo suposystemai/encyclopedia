@@ -1,0 +1,11 @@
+Deep Floor Bible v13.2
+Excerpt  /  Patched April 12, 2026
+Michael S. Moniz, author of record
+Selection: Section 3.4, horn torus entry. The retained wording and version tag.
+Historical working document. Later work may have revised its claims.
+Read the entry: https://wiki.suposystem.ai/entries/sse-000076/
+Only the designated excerpt is reproduced with permission. No additional license for the underlying manual is asserted.
+
+EXCERPT
+
+"Horn torus" → RETIRED as visualization for closed-substrate topology. Replaced with the sharpened tube concept (threads-on-one-tube, curved trajectory, coastline boundary, topology invariance, open-on-closed, recurrent cosmology). The horn torus sweep returned no productive matches. The qubit Bloch sphere and Daeumler fringe were examined and discarded. Donut and tree are the two canonical renderings. The April 8 Weyl sweep confirmed the tube form has documented prior art in Weyl 1921 (Materieschläuche); the framework's move is a scale inversion. [v13.1]

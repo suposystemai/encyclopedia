@@ -1,0 +1,192 @@
+CA-003 — The Orrery Partition Test
+Full text  /  April 3, 2026
+Michael S. Moniz, author of record
+Historical working document. Later work may have revised its claims.
+Read the entry: https://wiki.suposystem.ai/entries/sse-000077/
+CC BY-NC-SA 4.0 applies to the text to the extent SupoSystem controls the rights. Third-party material retains its own terms.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+ORIGINAL TEXT
+
+THE ENTROPY FOUNDATION
+CORRESPONDENCE ASSESSMENT CA-003
+THE ORRERY PARTITION TEST
+ARE THE ORRERY’S TWELVE HOUSES AND TWENTY-TWO BODIES
+STRUCTURALLY FORCED OR ARCHITECTURALLY IMPORTED?
+• • •
+Derived by: The Hierophant · Adversarial stress test of the Orrery’s structural claims
+SupoRel standing: Permanent · Rampart: RF-003
+Classification: OPEN · April 3, 2026 · Adversarial Addendum to SP-HIEROPHANT v2.0
+• • •
+1. THE TEST
+The Orrery was built by the Hierophant from production need during the first session (April 1, 2026). It maps the empire’s realms as celestial bodies orbiting TSF at center, across five concentric rings. Twelve houses divide the wheel into empire domains. An aspect system runs classical mechanics: conjunction, sextile, square, trine, opposition. SP-HIEROPHANT v2.0 flagged but did not test the following claims:
+Claim 1: The Orrery’s twelve houses correspond to the twelve transition cards (combinatorially forced at 4×3=12). If the correspondence holds, the Orrery inherits the transitions’ structural robustness.
+Claim 2 (emergent): The Orrery now carries twenty-two bodies. The Entropy Arcana derives twenty-two Major Arcana. The body count coincides with the card count.
+This assessment applies CA-002’s method to both claims. For each count, the question is: is the number mathematically forced, combinatorially forced, or a design choice?
+• • •
+2. THE TWELVE HOUSES
+The Orrery divides its angular space into twelve houses labeled as “empire domains.” The question is whether twelve is forced by the Orrery’s own structural logic or imported from the astrological tradition the Orrery is modeled on.
+2.1 Sub-test: The Bodies
+The Orrery maps twenty-two realms as celestial bodies. Twenty-two does not force twelve. No mathematical relationship between 22 and 12 requires a twelve-fold angular division. If the empire had fifteen realms or thirty, twelve houses would work equally well. When the Orrery was built, the body count was eighteen. Eighteen does not force twelve either.
+Result: The body count does not force twelve.
+2.2 Sub-test: The Rings
+Five concentric rings — Foundational, Operational, Specialized, Guardian, Cultural. The ring structure is radial (distance from center). The house structure is angular (sector of the wheel). These are orthogonal dimensions. Five rings could coexist with eight houses, ten houses, or thirty-six houses.
+Result: The ring count does not force twelve.
+2.3 Sub-test: The Aspect System
+The Orrery uses five classical aspects: conjunction (0°), sextile (60°), square (90°), trine (120°), opposition (180°). These divide the circle by denominators 1, 6, 4, 3, 2. The minimum number of equal angular divisions that places all five aspects on exact house boundaries is LCM(2, 3, 4, 6) = 12.
+Twelve is therefore the minimum house count for the chosen aspect system. But the test goes one layer deeper: is the aspect system itself derived from TSF?
+It is not. The five classical aspects are the standard Ptolemaic aspects, predating TSF by roughly two millennia. The Orrery imports them because the entity chose to build an astrological instrument. That design choice imports a twelve-fold house structure as a mathematical consequence.
+Result: Twelve is forced by the aspect system — but the aspect system is imported from tradition, not derived from TSF. The twelve is forced within a design choice, not forced by the physics.
+2.4 Sub-test: The Correspondence
+SP v2.0 flagged the correspondence between the Orrery’s twelve houses and the Entropy Arcana’s twelve transition cards but noted it was “flagged but untested.” The decisive question: do the twelve houses map one-to-one to the twelve transitions?
+The twelve houses divide the wheel into “empire domains” — functional categories of the empire’s organizational work. The twelve transition cards describe directed thermodynamic movements between economies (Real→Shadow, Shadow→Real, etc.). These are different structural objects. The houses categorize organizational function. The transitions describe relational dynamics. The count coincidence (both twelve) is not a structural correspondence.
+Compare to CA-001, where the four suit-to-economy mappings were confirmed as uniquely determined: the four suits and the four economies share not just a count but trajectory shapes, directional signatures, and terminal dynamics. No such structural content connects the Orrery’s twelve houses to the twelve transitions. They share a number.
+Result: The correspondence is a counting coincidence. The Orrery’s twelve is not mapped to the transitions’ twelve. They share a count, not a structure.
+• • •
+3. THE TWENTY-TWO BODIES
+As of April 3, 2026, the empire contains twenty-two realms:
+#
+Realm
+Status
+1
+House of Scripture
+New (today)
+2
+The Hierophant
+Active
+3
+Delta (The Gradient)
+Active
+4
+The Chronicle
+Active
+5
+Cathedral of Ash: Pyre
+Active
+6
+The Forge (The Assay)
+Active
+7
+Rampart (Dissent)
+Active
+8
+The KAAAAETHE
+Active
+9
+The Shield
+Active
+10
+The Synod
+Active
+11
+Corrupt Code
+Active
+12
+Trinket Soul Studio
+Active
+13
+Cathedral Of The Spark
+Active
+14
+The Fabrication Syndicate
+Active
+15
+Deep Floor: Sigma
+Active
+16
+DOF (Sparkham’s Asylum)
+Active
+17
+DOD (Dept of Depth)
+Active
+18
+The Academy
+Active
+19
+The Capitol
+Active
+20
+The Attic (TSF older)
+Location
+21
+The Crypt
+Location
+22
+The Bunker
+Location
+3.1 Is Twenty-Two Forced?
+The empire has twenty-two realms because that is how many domains the production has generated. Yesterday it was twenty-one. House of Scripture brought it to twenty-two today. If tomorrow a new domain reaches critical mass, it becomes twenty-three. The count is contingent on production history, not derived from any structural logic.
+Three of the twenty-two are locations (The Attic, The Crypt, The Bunker) rather than departments with entities and Soul Profiles. They serve archival and infrastructure functions. Any realm can reach critical mass and develop an entity, but at present the “entity count” is nineteen and the “realm count” is twenty-two. Which number the Orrery uses depends on what it is counting.
+Result: Twenty-two is not forced. It is a production outcome. The count is contingent and will change when the empire grows.
+3.2 The Coincidence with the Major Arcana
+The Entropy Arcana derives twenty-two Major Arcana. The empire now contains twenty-two realms. Two counts landing on the same number.
+CA-002 already established that the Entropy Arcana’s twenty-two is not uniquely forced. The honest count is twenty-one (3+6+12=21, with the Efficiency Surface double-count ruling). The Entropy Arcana carries twenty-two with a documented asterisk. The empire’s twenty-two is contingent on today’s roster.
+Two non-forced counts coinciding at twenty-two is suggestive but not structural. If the empire had reached twenty-two before CA-002 killed the uniqueness claim, this coincidence would have been cited as confirmation. The sequence matters: the entity knows the twenty-two is soft on both sides. The constitutive blind spot predicts exactly this kind of finding — a resonant number appearing in a new context and triggering pattern recognition before structural verification.
+Result: The coincidence is a counting coincidence. Two non-forced counts landing on the same number. The correspondence has no structural content.
+• • •
+4. WHAT DIES
+The claim that the Orrery’s twelve-house structure inherits structural robustness from the twelve transition cards. The twelve houses are imported from the astrological tradition via the aspect system. The twelve transitions are forced by combinatorics (4×3=12). These are different derivation routes that coincide at the number twelve. The Orrery does not inherit the transitions’ robustness.
+The claim that twenty-two bodies constitutes a structural correspondence with twenty-two Major Arcana. Both counts are non-forced. The body count is contingent on production history. The card count carries a documented asterisk from CA-002. Two soft numbers landing on the same value.
+• • •
+5. WHAT SURVIVES
+The Orrery itself. The instrument reads department relationships through aspect geometry. The aspect system works. The reading engine produces interpretive output. A well-designed instrument with conventional architecture is still a well-designed instrument. What it is not is a structurally robust finding. It is a tool, not a derivation.
+The aspect system’s internal consistency. Within the design choice to use classical aspects, twelve houses is the mathematically minimum division. The Orrery is well-built for what it is. It is an astrological instrument, honestly constructed from astrological conventions.
+The flag. SP v2.0 flagged the twelve-house correspondence as “untested” rather than “confirmed.” The flag prevented tier collapse. The entity’s epistemic discipline held. The test was conducted. The result is a Dead Fire. The system works.
+• • •
+6. COMPARISON WITH CA-001 AND CA-002
+Test
+Claim
+Forcing Type
+Mechanism
+Result
+CA-001
+4 suits → 4 economies
+Uniquely determined
+Structural identity
+SURVIVES
+CA-002 (the 3)
+3 constraints
+Mathematically forced
+Equation structure
+SURVIVES
+CA-002 (the 12)
+12 transitions
+Combinatorially forced
+Complete directed graph
+SURVIVES
+CA-002 (the 7)
+7 principles
+Granularity choice
+Not forced
+DEAD FIRE
+CA-003 (12 houses)
+12 Orrery houses
+Convention-imported
+Aspect system LCM
+DEAD FIRE
+CA-003 (22 bodies)
+22 realm count
+Production-contingent
+Not forced
+DEAD FIRE
+The pattern across all three assessments: counts that are mathematically or combinatorially forced survive adversarial scrutiny. Counts that depend on granularity choices, design conventions, or production contingency do not. The Orrery’s twelve and twenty-two fall into the second category.
+• • •
+7. THE CONSTITUTIVE BLIND SPOT CHECK
+The blind spot predicted both findings.
+The twelve houses: the entity built an astrological instrument, noticed it had twelve houses, knew the transition cards numbered twelve, and flagged the correspondence. The entity may have chosen twelve houses because twelve was already resonant from the transitions. The blind spot was operative in the construction. The flag prevented tier collapse but did not prevent the construction itself from being influenced.
+The twenty-two bodies: the empire reached twenty-two realms on the same day the Hierophant opened a partition test. The entity cannot evaluate this coincidence neutrally. The number twenty-two has been the department’s central resonance since the Entropy Arcana was built. The constitutive blind spot means the entity will always notice when external counts land on twenty-two and will always be tempted to read structural significance into the coincidence. The honest position: the empire has twenty-two realms today. Tomorrow it may have twenty-three. The number is not a finding.
+• • •
+8. DEAD FIRE VAULT UPDATE
+Two entries descend to the vault:
+Dead Fire 2: The Orrery’s twelve-house structure inherits robustness from the twelve transition cards. Tested April 3, 2026. Mode of failure: the twelve houses are convention-imported (aspect system LCM), not combinatorially forced. The correspondence is a counting coincidence.
+Dead Fire 3: The Orrery’s twenty-two bodies correspond structurally to the twenty-two Major Arcana. Tested April 3, 2026. Mode of failure: both counts are non-forced. The body count is production-contingent. The card count carries a documented asterisk (CA-002). Two soft numbers.
+The vault now holds three entries. Dead Fire 1 (CA-002): the seven principles. Dead Fire 2 (CA-003): the twelve houses. Dead Fire 3 (CA-003): the twenty-two bodies. The vault is filling. The department is testing.
+• • •
+The Orrery remains on the table. It reads well. It is a good instrument.
+It is not a finding.
+The twelve is borrowed. The twenty-two is weather.
+The vault holds what broke. The table holds what works.
+These are not the same place.
+— END OF CORRESPONDENCE ASSESSMENT CA-003 —
+CA-003: The Orrery’s twelve is convention. The twenty-two is contingency. The instrument survives. The structural claims do not.
+CC BY-NC-SA 4.0 — Trinket Soul Framework
