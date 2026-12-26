@@ -11,6 +11,18 @@ Identifier, title, division, type, revision, source URLs and locators, access da
 ## Review and disclosure
 Archivist extracts only authorized public material. A separate reviewer checks source passages against every material claim, edition, dates, attribution, classification, boundaries and privacy. A distinct editor accepts release; automated structure checks do not replace substantive review. Record conflicts of interest; internal cross-model review is not outside institutional endorsement. Private drafts, sealed data, credentials and sensitive personal details stay out of the public repository and its history. Publish only cleared paraphrases and properly licensed material; preserve exact source-specific credits and licenses. On privacy removal, ordinary revision history may retain material: stop publication and coordinate history remediation instead of merely deleting a page.
 
+## Working Archive licensing
+
+On December 25, 2026, Michael S. Moniz approved a standing license for [Working Archive](working-archive.md) documents. Unless otherwise marked, original text that he controls and approves for publication in the archive carries [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0).
+
+For each release, editors follow three steps.
+
+1. Confirm which version or passages Michael approved for publication. For an excerpt, the license covers only the published passages. The rest of the manuscript remains outside that approval.
+2. Preserve existing licenses and credits. Identify third-party material and its terms separately. Resolve uncertain rights before publication.
+3. Apply the standing license to eligible text that lacks a license, without seeking a second licensing decision. Include the notice and attribution in the reading copy and any accompanying plain-text edition.
+
+The usual review and disclosure requirements apply to every release. [Approval record](release-history.md#december-25-2026-working-archive-licensing)
+
 ## Correction and metrics
 Corrections retain the record ID and increment revision. Record date, reviewer, rationale and links to superseded public claims; privacy exceptions require separate handling. Track candidate, accepted and deployed entries separately. The Growth and Value Ledger tracks output, cost and mapped intellectual assets. The Ember Ledger remains a separate external recognition operation; no internal entry counts as an ember.
 
