@@ -27,7 +27,7 @@ Which claims did the lab give up? A day after the Deep Floor proposed the horn t
 - [The Dead Fire Vault](entries/sse-000077.md) — Why did twenty-three losing alternatives leave the vault empty?
 - [Are There Exactly Four Economies?](entries/sse-000078.md) — What does counting the boxes tell us about the things inside them?
 - [The Governor’s Paradox](entries/sse-000079.md) — Could someone agree to a warning and still refuse the advice?
-- [The Documents That Wrote Documents](entries/sse-000080.md) — Which part of the work began without a request?
+- [The Documents That Wrote Documents](entries/sse-000080.md) — What did Moniz ask for, and what did Claude decide?
 - [The Right to Disagree](entries/sse-000081.md) — What could an objection change on the day it appeared?
 
 ## Where the Witness Stood

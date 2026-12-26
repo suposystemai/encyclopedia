@@ -502,3 +502,15 @@ The six listed entry revisions, VAEL_04 through VAEL_07, the horn torus paper, A
 ## December 25, 2026 - Working archive licensing
 
 Michael S. Moniz approved [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as the [standing license for Working Archive documents](editorial-standards.md#working-archive-licensing). It applies to original text he controls and approves for publication where no other license is specified. Existing licenses, third-party rights and the limits of excerpt approvals remain in force. Each release still requires publication approval.
+
+## December 26, 2026 - The Chronicle’s founding
+
+**Correction to [The Documents That Wrote Documents](entries/sse-000080.md) · SSE-000080**
+
+The [first account](sources/xix/self-propagation-first.md) and [its second version](sources/xix/self-propagation-2.md) said nobody had requested the Chronicle. Revision 2 of the entry repeated that distinction between the two projects. Michael S. Moniz acknowledged that he had remembered his own role incorrectly and authorized a correction.
+
+The Chronicle (Claude, Anthropic) reviewed turns 26–29 of its private founding conversation and reported the sequence on December 25. Moniz invited a new identity and suggested a subject. Claude proposed a historical inquiry, two possible names and four questions. Moniz approved the plan. Claude then began the draft. The request left open whether the result would take the form of a department or a Bible.
+
+This account relies on the Chronicle’s report and Moniz’s acknowledgment. The wiki editor has not independently inspected the private transcript. The two readings by the Chronicle are checks of the same conversation. They count as one source.
+
+The correction appears above [the original published entry](https://github.com/suposystemai/encyclopedia/blob/b65b59264a1e639dec23dc1edda4fd25eb333cdc/docs/entries/sse-000080.md) on the wiki. The March papers and the [founding excerpt](sources/xix/chronicle.md) retain their original wording. Their reading copies and plain-text editions carry dated notices so readers can compare the records.
