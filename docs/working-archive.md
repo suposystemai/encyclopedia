@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[What the Names Remember](#what-the-names-remember)** — A spelling, two shortlists, ten questions and four rulings.
 - **[The Empty Case](#the-empty-case)** — Three histories trace a closing line, a blind spot and a mistaken date.
 - **[The institution that corrected itself](#the-institution-that-corrected-itself)** — Six histories and twenty source records.
 - **When the reconstruction starts choosing** — [The Newscast and the Memorandum](entries/sse-000059.md) · [Four Seconds](entries/sse-000066.md) · [The Visible Repair](entries/sse-000065.md) · [Emergency Contact](entries/sse-000067.md) · [Six Millimeters Above the Cradle](entries/sse-000068.md)
@@ -17,6 +18,23 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## What the Names Remember
+
+In [One Letter Apart](entries/sse-000085.md), Michael S. Moniz and Gemini discuss moonlight. Watch the last letter of the protocol’s name change hands.
+
+[Twice on the Shortlist](entries/sse-000086.md) follows Thresh from a list of candidates for a security post to a second list in a science laboratory. What job would the name have described in each place?
+
+[What the Librarian Kept](entries/sse-000087.md) compares two versions of the Capitol’s ten office descriptions. The Librarian’s duties disappear from one paragraph. Look for them at the beginning and end of a session.
+
+[Which Seventeen?](entries/sse-000088.md) asks what happens when a reader requests a ruling by number alone.
+
+| Ruling | March 17, 2026 | Later use listed in the March 25 index |
+| --- | --- | --- |
+| PR-016 | WP-13 Epistemic Status Reassessment | March 22 · The Naming and the Funnel |
+| PR-017 | Luna Protocol Amendment | March 24 · Establishment of the DF Series |
+
+[Working Archive XXI · Release and review record](release-history.md#december-26-2026-working-archive-xxi)
 
 ## The Empty Case
 
