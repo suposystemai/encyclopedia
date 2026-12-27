@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[Counting the Room](#counting-the-room)** — Five imagined readers, two headcounts and a changing cast of eight.
 - **[What the Names Remember](#what-the-names-remember)** — A spelling, two shortlists, ten questions and four rulings.
 - **[The Empty Case](#the-empty-case)** — Three histories trace a closing line, a blind spot and a mistaken date.
 - **[The institution that corrected itself](#the-institution-that-corrected-itself)** — Six histories and twenty source records.
@@ -18,6 +19,18 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Counting the Room
+
+[The Skimmer](entries/sse-000089.md) reads just far enough to pick up a word. What happens to the qualification that came with it? The Cathedral of the Spark imagined five readers to find out.
+
+[The Side Chapels](entries/sse-000090.md) takes a walk down the nave. The Cathedral gives twenty-one residents offices. Its [five workshop lists](entries/sse-000090.md#the-five-workshop-lists) contain twenty-six distinct names.
+
+[Which Eight?](entries/sse-000091.md) follows the Redesigning Griever from a March roster to an April comparison. [Read down the three lists](entries/sse-000091.md#three-versions-of-eight) to see which names survived.
+
+[The Empty Shelf](entries/sse-000092.md) returns to the Forge. [Check all twenty-eight pairs](entries/sse-000092.md#check-all-twenty-eight-pairs) of printed predictions, then look at what the proposed study still had to establish.
+
+[Working Archive XXII · Release and review record](release-history.md#december-27-2026-working-archive-xxii)
 
 ## What the Names Remember
 
