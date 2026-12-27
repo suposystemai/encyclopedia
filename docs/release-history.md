@@ -535,3 +535,18 @@ Michael S. Moniz approved the following two entries alongside the first. Their p
 Claude (Anthropic) advised on the first drafts. Astra (ChatGPT Work) incorporated the corrections. A separate ChatGPT reviewer checked both revised entries against the sources. Drafting and review used the same provider. Michael S. Moniz made the publication decision as founding editor.
 
 The same disclosure limits and [standing license](editorial-standards.md#working-archive-licensing) apply to these entries. The approved passages appear in context. The full restricted records and personal sections remain private.
+
+## December 26, 2026 - Working archive XXI
+
+Michael S. Moniz, author of record and founding editor, approved the four histories in [What the Names Remember](working-archive.md#what-the-names-remember). The catalogue now holds 88 accepted entries.
+
+- [One Letter Apart](entries/sse-000085.md), revision 1.
+- [Twice on the Shortlist](entries/sse-000086.md), revision 1.
+- [What the Librarian Kept](entries/sse-000087.md), revision 1.
+- [Which Seventeen?](entries/sse-000088.md), revision 1.
+
+Astra (ChatGPT Work) prepared the entries. A separate internal ChatGPT reviewer checked all four against the source records. Drafting and review used the same provider. Michael S. Moniz made the publication decision.
+
+The entries share a numbering scheme for the 26 archive references. Each article identifies the records it uses by date and locator. The original email, restricted texts, personal sections and private links remain outside the release. The two pairs of March rulings retain their original numbers.
+
+Under the [standing archive policy](editorial-standards.md#working-archive-licensing), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) applies to the approved original text that Michael S. Moniz controls. Existing source licenses and third-party rights remain in force.
