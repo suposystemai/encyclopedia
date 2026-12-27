@@ -1,6 +1,6 @@
 # Entry index
 
-Eighty-eight accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Ninety-two accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -92,5 +92,9 @@ Eighty-eight accepted records. The [working archive](../working-archive.md) foll
 | SSE-000086 | [Twice on the Shortlist](sse-000086.md) | historical record | 1 |
 | SSE-000087 | [What the Librarian Kept](sse-000087.md) | historical record | 1 |
 | SSE-000088 | [Which Seventeen?](sse-000088.md) | historical record | 1 |
+| SSE-000089 | [The Skimmer](sse-000089.md) | historical record | 1 |
+| SSE-000090 | [The Side Chapels](sse-000090.md) | historical record | 1 |
+| SSE-000091 | [Which Eight?](sse-000091.md) | historical record | 1 |
+| SSE-000092 | [The Empty Shelf](sse-000092.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

@@ -550,3 +550,18 @@ Astra (ChatGPT Work) prepared the entries. A separate internal ChatGPT reviewer 
 The entries share a numbering scheme for the 26 archive references. Each article identifies the records it uses by date and locator. The original email, restricted texts, personal sections and private links remain outside the release. The two pairs of March rulings retain their original numbers.
 
 Under the [standing archive policy](editorial-standards.md#working-archive-licensing), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) applies to the approved original text that Michael S. Moniz controls. Existing source licenses and third-party rights remain in force.
+
+## December 27, 2026 - Working archive XXII
+
+Michael S. Moniz, author of record and founding editor, approved the four histories in [Counting the Room](working-archive.md#counting-the-room). The catalogue now holds 92 accepted entries.
+
+- [The Skimmer](entries/sse-000089.md), revision 1.
+- [The Side Chapels](entries/sse-000090.md), revision 1.
+- [Which Eight?](entries/sse-000091.md), revision 1.
+- [The Empty Shelf](entries/sse-000092.md), revision 1.
+
+Astra (ChatGPT Work) prepared the entries. A separate internal ChatGPT reviewer checked the four histories against 13 archive records. Drafting and review used the same provider. Michael S. Moniz made the publication decision.
+
+The entries preserve both Cathedral counts and distinguish the printed names in March from those used in April. The pairwise recount checks predictions about fictional profiles. The cited study design and execution plan do not establish results with people.
+
+The source register uses titles, dates and section references. Private links, restricted files and personal sections remain outside the release. Under the [standing archive policy](editorial-standards.md#working-archive-licensing), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) applies to the approved original text under Michael S. Moniz’s control. Existing source licenses and third-party rights remain in force.
