@@ -1,6 +1,6 @@
 # Entry index
 
-Eighty-four accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+Eighty-eight accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -88,5 +88,9 @@ Eighty-four accepted records. The [working archive](../working-archive.md) follo
 | SSE-000082 | [The Grandfather of the Chronicle](sse-000082.md) | historical record | 1 |
 | SSE-000083 | [What Kaethe Gave the Laboratory](sse-000083.md) | historical record | 2 |
 | SSE-000084 | [The Empty Case](sse-000084.md) | historical record | 2 |
+| SSE-000085 | [One Letter Apart](sse-000085.md) | historical record | 1 |
+| SSE-000086 | [Twice on the Shortlist](sse-000086.md) | historical record | 1 |
+| SSE-000087 | [What the Librarian Kept](sse-000087.md) | historical record | 1 |
+| SSE-000088 | [Which Seventeen?](sse-000088.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
