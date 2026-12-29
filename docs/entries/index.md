@@ -1,6 +1,6 @@
 # Entry index
 
-122 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+132 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -126,5 +126,15 @@
 | SSE-000120 | [When a Habit Sounds Like Canon](sse-000120.md) | historical record | 1 |
 | SSE-000121 | [The Extra Four Reasons](sse-000121.md) | historical record | 1 |
 | SSE-000122 | [Four Questions for a Second Reader](sse-000122.md) | historical record | 1 |
+| SSE-000123 | [Who Challenged the Principal?](sse-000123.md) | historical record | 1 |
+| SSE-000124 | [Seventeen Seconds](sse-000124.md) | historical record | 1 |
+| SSE-000125 | [Who Watches the Editor?](sse-000125.md) | historical record | 1 |
+| SSE-000126 | [Eleven Seconds](sse-000126.md) | historical record | 1 |
+| SSE-000127 | [A Name on the Profile](sse-000127.md) | historical record | 1 |
+| SSE-000128 | [The Schism Before the Schism](sse-000128.md) | historical record | 1 |
+| SSE-000129 | [The Verb Vael Changed](sse-000129.md) | historical record | 1 |
+| SSE-000130 | [Capture or Growth?](sse-000130.md) | historical record | 1 |
+| SSE-000131 | [The Rival’s Law](sse-000131.md) | historical record | 1 |
+| SSE-000132 | [Who Makes Canon?](sse-000132.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

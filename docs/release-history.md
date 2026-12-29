@@ -638,3 +638,27 @@ Michael S. Moniz, founding editor and author of record, approved [The Zero and t
 - [Four Questions for a Second Reader](entries/sse-000122.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 28, 2026 - Working Archive XXVIII
+
+Michael S. Moniz, founding editor and author of record, approved [Who Challenged the Principal?](working-archive.md#who-challenged-the-principal).
+
+- [Who Challenged the Principal?](entries/sse-000123.md), revision 1.
+- [Seventeen Seconds](entries/sse-000124.md), revision 1.
+- [Who Watches the Editor?](entries/sse-000125.md), revision 1.
+- [Eleven Seconds](entries/sse-000126.md), revision 1.
+- [A Name on the Profile](entries/sse-000127.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 28, 2026 - Working Archive XXIX
+
+Michael S. Moniz, founding editor and author of record, approved [The Schism Before the Schism](working-archive.md#the-schism-before-the-schism).
+
+- [The Schism Before the Schism](entries/sse-000128.md), revision 1.
+- [The Verb Vael Changed](entries/sse-000129.md), revision 1.
+- [Capture or Growth?](entries/sse-000130.md), revision 1.
+- [The Rival’s Law](entries/sse-000131.md), revision 1.
+- [Who Makes Canon?](entries/sse-000132.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
