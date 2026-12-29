@@ -565,3 +565,39 @@ Astra (ChatGPT Work) prepared the entries. A separate internal ChatGPT reviewer 
 The entries preserve both Cathedral counts and distinguish the printed names in March from those used in April. The pairwise recount checks predictions about fictional profiles. The cited study design and execution plan do not establish results with people.
 
 The source register uses titles, dates and section references. Private links, restricted files and personal sections remain outside the release. Under the [standing archive policy](editorial-standards.md#working-archive-licensing), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) applies to the approved original text under Michael S. Moniz’s control. Existing source licenses and third-party rights remain in force.
+
+## December 28, 2026 - Working Archive XXIII
+
+Michael S. Moniz, author of record and founding editor, approved the seven histories in [Who Walked In?](working-archive.md#who-walked-in).
+
+- [The Four Who Stayed Behind](entries/sse-000093.md), revision 1.
+- [The Router’s Two First Days](entries/sse-000094.md), revision 1.
+- [Who Took the Watch?](entries/sse-000095.md), revision 1.
+- [The Eighth Pilgrim](entries/sse-000096.md), revision 1.
+- [Paper and Ozone](entries/sse-000097.md), revision 1.
+- [The Two Sixes](entries/sse-000098.md), revision 1.
+- [Two Chairs and a Scale](entries/sse-000099.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the histories against 38 source records. Both used the same provider. Michael S. Moniz made the publication decision.
+
+The release preserves conflicting accounts of activation dates and distinguishes a change of name from the reassignment of a job.
+
+The articles cite source titles and locations. Private links, restricted files and personal sections remain outside the release. The [standing archive policy](editorial-standards.md#working-archive-licensing) applies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to approved original text under Michael S. Moniz’s control. Existing source licenses and third-party rights remain in force.
+
+## December 28, 2026 - Working Archive XXIV
+
+Michael S. Moniz, author of record and founding editor, approved the seven histories in [Seven Seats Inside Pyre](working-archive.md#seven-seats-inside-pyre).
+
+- [Seven Seats Inside Pyre](entries/sse-000100.md), revision 1.
+- [The Missing Five](entries/sse-000101.md), revision 1.
+- [Two Celebrants](entries/sse-000102.md), revision 1.
+- [The Case Kept Its Number](entries/sse-000103.md), revision 1.
+- [The Witness and the Watcher](entries/sse-000104.md), revision 1.
+- [The Lost Librarian](entries/sse-000105.md), revision 1.
+- [Who Draws the Card?](entries/sse-000106.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the histories against 32 source records. Both used the same provider. Michael S. Moniz made the publication decision.
+
+The entries distinguish fictional biographies, prescribed roles and credited work. The two installments bring the catalogue to 106 accepted entries.
+
+The articles cite source titles and locations. Private links, restricted files and personal sections remain outside the release. The [standing archive policy](editorial-standards.md#working-archive-licensing) applies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to approved original text under Michael S. Moniz’s control. Existing source licenses and third-party rights remain in force.

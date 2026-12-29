@@ -38,6 +38,8 @@
 
 ## The working archive
 
+[Who Walked In?](working-archive.md#who-walked-in) follows five early specialists into the Capitol. [Seven Seats Inside Pyre](working-archive.md#seven-seats-inside-pyre) follows seven names from a founding story into an April paper.
+
 [Choose a reading path](working-archive.md#choose-a-reading-path) through the manuscripts, production guides and council records.
 
 [The Institution That Corrected Itself](working-archive.md#the-institution-that-corrected-itself) follows six cases through the papers that proposed a claim, tested it or changed its scope. [Read the source collection](sources/xix/index.md).
@@ -91,7 +93,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains ninety-two accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains 106 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

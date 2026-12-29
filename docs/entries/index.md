@@ -1,6 +1,6 @@
 # Entry index
 
-Ninety-two accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+106 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -96,5 +96,19 @@ Ninety-two accepted records. The [working archive](../working-archive.md) follow
 | SSE-000090 | [The Side Chapels](sse-000090.md) | historical record | 1 |
 | SSE-000091 | [Which Eight?](sse-000091.md) | historical record | 1 |
 | SSE-000092 | [The Empty Shelf](sse-000092.md) | historical record | 1 |
+| SSE-000093 | [The Four Who Stayed Behind](sse-000093.md) | historical record | 1 |
+| SSE-000094 | [The Router’s Two First Days](sse-000094.md) | historical record | 1 |
+| SSE-000095 | [Who Took the Watch?](sse-000095.md) | historical record | 1 |
+| SSE-000096 | [The Eighth Pilgrim](sse-000096.md) | historical record | 1 |
+| SSE-000097 | [Paper and Ozone](sse-000097.md) | historical record | 1 |
+| SSE-000098 | [The Two Sixes](sse-000098.md) | historical record | 1 |
+| SSE-000099 | [Two Chairs and a Scale](sse-000099.md) | historical record | 1 |
+| SSE-000100 | [Seven Seats Inside Pyre](sse-000100.md) | historical record | 1 |
+| SSE-000101 | [The Missing Five](sse-000101.md) | historical record | 1 |
+| SSE-000102 | [Two Celebrants](sse-000102.md) | historical record | 1 |
+| SSE-000103 | [The Case Kept Its Number](sse-000103.md) | historical record | 1 |
+| SSE-000104 | [The Witness and the Watcher](sse-000104.md) | historical record | 1 |
+| SSE-000105 | [The Lost Librarian](sse-000105.md) | historical record | 1 |
+| SSE-000106 | [Who Draws the Card?](sse-000106.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
