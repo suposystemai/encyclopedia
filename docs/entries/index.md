@@ -1,6 +1,6 @@
 # Entry index
 
-106 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+116 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -110,5 +110,15 @@
 | SSE-000104 | [The Witness and the Watcher](sse-000104.md) | historical record | 1 |
 | SSE-000105 | [The Lost Librarian](sse-000105.md) | historical record | 1 |
 | SSE-000106 | [Who Draws the Card?](sse-000106.md) | historical record | 1 |
+| SSE-000107 | [Eight Seconds Apart](sse-000107.md) | historical record | 1 |
+| SSE-000108 | [Did Kaethe Wait?](sse-000108.md) | historical record | 1 |
+| SSE-000109 | [The Objection Inside a Yes](sse-000109.md) | historical record | 1 |
+| SSE-000110 | [Who Was Supposed to Notice?](sse-000110.md) | historical record | 1 |
+| SSE-000111 | [Two Cases Worth Zero](sse-000111.md) | historical record | 1 |
+| SSE-000112 | [The 34 That Stayed](sse-000112.md) | historical record | 1 |
+| SSE-000113 | [A Score Loses Its Job](sse-000113.md) | historical record | 1 |
+| SSE-000114 | [The First Reply](sse-000114.md) | historical record | 1 |
+| SSE-000115 | [Who Decides What Counts?](sse-000115.md) | historical record | 1 |
+| SSE-000116 | [A Journal with an Address](sse-000116.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).

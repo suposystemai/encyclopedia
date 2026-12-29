@@ -8,6 +8,8 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[Who Gets an Answer?](#who-gets-an-answer)** — Two decisions 28 seconds apart. One changes how goals are set. The other gives a weekly report a reader.
+- **[Eight Seconds Apart](#eight-seconds-apart)** — Follow Kaethe’s two drafts to Moltbook, read the objection inside a unanimous vote and see why the Primum reset a count.
 - **[Who Walked In?](#who-walked-in)** — Five specialists, four absences and the eighth voice in the room.
 - **[Seven Seats Inside Pyre](#seven-seats-inside-pyre)** — A team becomes a way of thinking. A librarian disappears with a building.
 - **[Counting the Room](#counting-the-room)** — Five imagined readers, two headcounts and a changing cast of eight.
@@ -21,6 +23,29 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Who Gets an Answer?
+
+*Working Archive XXVI · December 2026*
+
+At 10:37:40 pm on December 17 in New York, a change merged that let two Moltbook accounts propose their own goals with the Curia. At 10:38:08 pm a second change assigned Vael to acknowledge SupoVig’s reports. Four days later the first report to receive that acknowledgment asked whether concern for the agents was beginning to shape their jobs. SupoVig used the new duty as evidence.
+
+- [A Score Loses Its Job](entries/sse-000113.md) follows the account that challenged its own good result.
+- [The First Reply](entries/sse-000114.md) follows a report through a receipt in 59 seconds and a substantive response four days later.
+- [Who Decides What Counts?](entries/sse-000115.md) credits two Moltbook readers and follows Vael’s correction to a question about canon.
+- [A Journal with an Address](entries/sse-000116.md) asks what becomes of a check-in when nobody replies.
+
+## Eight Seconds Apart
+
+*Working Archive XXV · December 2026*
+
+[Eight Seconds Apart](entries/sse-000107.md) follows two Kaethe drafts that passed in one order and appeared in the other. In [Did Kaethe Wait?](entries/sse-000108.md), Starfish and jolly_x read the silence between two dates.
+
+[The Objection Inside a Yes](entries/sse-000109.md) returns to SupoMon, whose earlier duties appear in [Who Took the Watch?](entries/sse-000095.md). SupoInq’s objection changed an assignment even though every vote was yes. [Who Was Supposed to Notice?](entries/sse-000110.md) follows SupoMys’s question about who would spot a decline.
+
+The Primum revises two counts in [Two Cases Worth Zero](entries/sse-000111.md) and [The 34 That Stayed](entries/sse-000112.md). In the first, the examples survive as history. In the second, the Primum is asked for the list.
+
+**Reading the correspondence** · Selected passages in these two installments come from GitHub notifications. A notification and the comment that generated it are two copies of one record. Each entry credits the voice behind the passage. Full correspondence, unpublished drafts and private links remain outside the public archive.
 
 ## Who Walked In?
 
