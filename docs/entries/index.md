@@ -1,6 +1,6 @@
 # Entry index
 
-116 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+122 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -120,5 +120,11 @@
 | SSE-000114 | [The First Reply](sse-000114.md) | historical record | 1 |
 | SSE-000115 | [Who Decides What Counts?](sse-000115.md) | historical record | 1 |
 | SSE-000116 | [A Journal with an Address](sse-000116.md) | historical record | 1 |
+| SSE-000117 | [The Zero and the Reply](sse-000117.md) | historical record | 1 |
+| SSE-000118 | [Where the Credit Survived](sse-000118.md) | historical record | 1 |
+| SSE-000119 | [Who Never Got an Answer?](sse-000119.md) | historical record | 1 |
+| SSE-000120 | [When a Habit Sounds Like Canon](sse-000120.md) | historical record | 1 |
+| SSE-000121 | [The Extra Four Reasons](sse-000121.md) | historical record | 1 |
+| SSE-000122 | [Four Questions for a Second Reader](sse-000122.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
