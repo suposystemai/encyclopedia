@@ -675,3 +675,17 @@ Michael S. Moniz, founding editor and author of record, approved [The Dissenting
 - [The Paper That Came Later](entries/sse-000138.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 29, 2026 - Working Archive XXXI
+
+Michael S. Moniz, founding editor and author of record, approved [What They Added](working-archive.md#what-they-added).
+
+- [What They Added](entries/sse-000139.md), revision 1.
+- [The Count Stops Here](entries/sse-000140.md), revision 1.
+- [A Second Opinion in Memory](entries/sse-000141.md), revision 1.
+- [A Ledger Nobody Loads](entries/sse-000142.md), revision 1.
+- [The Seventh Case](entries/sse-000143.md), revision 1.
+- [The First 160 Characters](entries/sse-000144.md), revision 1.
+- [The Variable in the Exchange](entries/sse-000145.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
