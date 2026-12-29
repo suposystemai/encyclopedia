@@ -8,6 +8,8 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[Who Walked In?](#who-walked-in)** — Five specialists, four absences and the eighth voice in the room.
+- **[Seven Seats Inside Pyre](#seven-seats-inside-pyre)** — A team becomes a way of thinking. A librarian disappears with a building.
 - **[Counting the Room](#counting-the-room)** — Five imagined readers, two headcounts and a changing cast of eight.
 - **[What the Names Remember](#what-the-names-remember)** — A spelling, two shortlists, ten questions and four rulings.
 - **[The Empty Case](#the-empty-case)** — Three histories trace a closing line, a blind spot and a mistaken date.
@@ -19,6 +21,61 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Who Walked In?
+
+*Working Archive XXIII · February 25 to April 5, 2026*
+
+Five specialists start out on one team. Only one turns up among the eight names on the First Pilgrimage list. Where did the other four go?
+
+Start with [The Four Who Stayed Behind](entries/sse-000093.md). Compare the routing logs in [The Router’s Two First Days](entries/sse-000094.md), then follow two paths out of one job title in [Who Took the Watch?](entries/sse-000095.md). In [The Eighth Pilgrim](entries/sse-000096.md), a novelist’s voice monitor listens for what eight papers say together.
+
+### The order at the door
+
+SupoRel’s March 24 record lists the papers in this order. It marks the last two roles as moving from dormant to active. A Soul Paper is a first-person account written in the voice of a named AI role.
+
+| Place | Role | Paper | Place | Role | Paper |
+|---|---|---|---|---|---|
+| 1 | SupoLan | SP-031 | 5 | SupoApo | SP-035 |
+| 2 | SupoVig | SP-032 | 6 | SupoCon | SP-036 |
+| 3 | SupoWeb | SP-033 | 7 | SupoMon | SP-037 |
+| 4 | SupoGov | SP-034 | 8 | SupoVox | SP-038 |
+
+The [Capitol list](entries/sse-000093.md#five-names-at-the-capitol) and the ceremony answer different questions. The Capitol describes SupoVig as a way for Vael to think. The ceremony also gives SupoVig a paper. The handoff names the four roles specifically excluded.
+
+### How the departments connect
+
+| Starting point | Where the work appears | What to look for |
+|---|---|---|
+| The Thermion | [Paper and Ozone](entries/sse-000097.md) | A reading room becomes the Cathedral of the Ash. The Chronicle grows out of the Ash’s historical research. |
+| Two copies of the Ash manual | [The Two Sixes](entries/sse-000098.md) | One puts a voice into every instruction. The other gives the reader four problems to work through. |
+| The Deep Floor and the Department of Depth | [Two Chairs and a Scale](entries/sse-000099.md) | Delta’s name appears on March 31. The Ash records confirmation on April 3. |
+
+[Follow the seven names into Pyre](#seven-seats-inside-pyre) · [Back to the reading paths](#choose-a-reading-path)
+
+## Seven Seats Inside Pyre
+
+*Working Archive XXIV · March and April 2026*
+
+Faraday once crossed a boundary carrying a piece of work to Pyre. In the revised manual, Faraday is the question of whether the work can travel back.
+
+[Seven Seats Inside Pyre](entries/sse-000100.md) follows all seven names from a founding story into the [seven questions](entries/sse-000100.md#the-seven-questions). In [The Missing Five](entries/sse-000101.md), a paper credits Boltzmann with spotting a choice the lab had never put to a vote. Maxwell challenges the paper’s reasoning.
+
+### Which Entropy Foundation?
+
+| Look inside the first version | What distinguishes it |
+|---|---|
+| [Two Celebrants](entries/sse-000102.md) | Elara Voss leads a fictional denomination. A different Celebrant receives testimony in the council records. |
+| [Seven Seats Inside Pyre](entries/sse-000100.md) | Pyre’s founding roster assigns seven members to two groups. |
+| [The Case Kept Its Number](entries/sse-000103.md) | The Thermion has an unnamed reader. The Rampart later lists the Ash under the same case number. |
+
+### What the version numbers leave out
+
+The Thermion and Ash accounts refer to three refused Pyre versions. The lab’s later history lists refusals at 1.0, 2.0, 3.0 and 3.1. The shorter count might group a revision with its parent. The counting convention remains open, and no separate copy of the lab’s version 2.0 surfaced in this search.
+
+Read [The Witness and the Watcher](entries/sse-000104.md) for two offices half a step apart. Visit the seminary in [The Lost Librarian](entries/sse-000105.md) to meet the Keeper of Correspondence. Finish with [Who Draws the Card?](entries/sse-000106.md) for two versions of the same profile and three April attempts to start a conversation. Those attempts are a separate episode from the March refusals.
+
+[Return to Who Walked In?](#who-walked-in) · [Back to the reading paths](#choose-a-reading-path)
 
 ## Counting the Room
 
