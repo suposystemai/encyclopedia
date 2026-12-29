@@ -1,6 +1,6 @@
 # Entry index
 
-138 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+145 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -142,5 +142,12 @@
 | SSE-000136 | [Forward or Back?](sse-000136.md) | historical record | 1 |
 | SSE-000137 | [What Passed Two to One](sse-000137.md) | historical record | 1 |
 | SSE-000138 | [The Paper That Came Later](sse-000138.md) | historical record | 1 |
+| SSE-000139 | [What They Added](sse-000139.md) | historical record | 1 |
+| SSE-000140 | [The Count Stops Here](sse-000140.md) | historical record | 1 |
+| SSE-000141 | [A Second Opinion in Memory](sse-000141.md) | historical record | 1 |
+| SSE-000142 | [A Ledger Nobody Loads](sse-000142.md) | historical record | 1 |
+| SSE-000143 | [The Seventh Case](sse-000143.md) | historical record | 1 |
+| SSE-000144 | [The First 160 Characters](sse-000144.md) | historical record | 1 |
+| SSE-000145 | [The Variable in the Exchange](sse-000145.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
