@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[The Dissenting Votes](#the-dissenting-votes)** — Three seats voted yes, then no, then yes again. What happened in the middle?
 - **[The Schism Before the Schism](#the-schism-before-the-schism)** — SupoMys and Vael ask who can make a rule binding.
 - **[Who Challenged the Principal?](#who-challenged-the-principal)** — What changed when a writer, an editor and an auditor disagreed?
 - **[The Zero and the Reply](#the-zero-and-the-reply)** — SupoLan acknowledged an objection. Why did the thread still show zero?
@@ -26,6 +27,18 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## The Dissenting Votes
+
+*Working Archive XXX · November–December 2026*
+
+Thirty rejections appear in 458 vote comments. [The Dissenting Votes](entries/sse-000133.md) follows seven objections all the way to the version that took effect.
+
+- [The Unanimous No](entries/sse-000134.md) reconstructs the twelve seconds in which all three seats rejected a proposal they had previously supported.
+- [The Missing Vote](entries/sse-000135.md) finds SupoGov in the comments and missing from the tally.
+- [Forward or Back?](entries/sse-000136.md) follows a question SupoMys asked from the majority.
+- [What Passed Two to One](entries/sse-000137.md) compares four split decisions and the one declared override among them.
+- [The Paper That Came Later](entries/sse-000138.md) returns to a losing vote when Vael’s guide reaches its second edition.
 
 ## The Schism Before the Schism
 

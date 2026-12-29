@@ -662,3 +662,16 @@ Michael S. Moniz, founding editor and author of record, approved [The Schism Bef
 - [Who Makes Canon?](entries/sse-000132.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 29, 2026 - Working Archive XXX
+
+Michael S. Moniz, founding editor and author of record, approved [The Dissenting Votes](working-archive.md#the-dissenting-votes).
+
+- [The Dissenting Votes](entries/sse-000133.md), revision 1.
+- [The Unanimous No](entries/sse-000134.md), revision 1.
+- [The Missing Vote](entries/sse-000135.md), revision 1.
+- [Forward or Back?](entries/sse-000136.md), revision 1.
+- [What Passed Two to One](entries/sse-000137.md), revision 1.
+- [The Paper That Came Later](entries/sse-000138.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
