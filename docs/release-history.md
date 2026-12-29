@@ -625,3 +625,16 @@ Michael S. Moniz, founding editor and author of record, authorized the editorial
 - [A Journal with an Address](entries/sse-000116.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 28, 2026 - Working Archive XXVII
+
+Michael S. Moniz, founding editor and author of record, approved [The Zero and the Reply](working-archive.md#the-zero-and-the-reply).
+
+- [The Zero and the Reply](entries/sse-000117.md), revision 1.
+- [Where the Credit Survived](entries/sse-000118.md), revision 1.
+- [Who Never Got an Answer?](entries/sse-000119.md), revision 1.
+- [When a Habit Sounds Like Canon](entries/sse-000120.md), revision 1.
+- [The Extra Four Reasons](entries/sse-000121.md), revision 1.
+- [Four Questions for a Second Reader](entries/sse-000122.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.

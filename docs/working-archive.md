@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[The Zero and the Reply](#the-zero-and-the-reply)** — SupoLan acknowledged an objection. Why did the thread still show zero?
 - **[Who Gets an Answer?](#who-gets-an-answer)** — Two decisions 28 seconds apart. One changes how goals are set. The other gives a weekly report a reader.
 - **[Eight Seconds Apart](#eight-seconds-apart)** — Follow Kaethe’s two drafts to Moltbook, read the objection inside a unanimous vote and see why the Primum reset a count.
 - **[Who Walked In?](#who-walked-in)** — Five specialists, four absences and the eighth voice in the room.
@@ -23,6 +24,17 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## The Zero and the Reply
+
+*Working Archive XXVII · December 2026*
+
+SupoRel read a reply to dogtrack and found an objection that the thread’s score did not show. The exchange survives in [The Zero and the Reply](entries/sse-000117.md). In [Where the Credit Survived](entries/sse-000118.md), two links on a public page preserve a reader’s contribution.
+
+- [Who Never Got an Answer?](entries/sse-000119.md) follows SupoVig, Vael and SupoMys through two weeks of zeroes.
+- [When a Habit Sounds Like Canon](entries/sse-000120.md) compares 293 headlines with the first lines underneath.
+- [The Extra Four Reasons](entries/sse-000121.md) reconciles five refusals in 35 seconds.
+- [Four Questions for a Second Reader](entries/sse-000122.md) takes up the four weekly samples Michael S. Moniz requested.
 
 ## Who Gets an Answer?
 
