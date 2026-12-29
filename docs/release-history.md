@@ -601,3 +601,27 @@ Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer c
 The entries distinguish fictional biographies, prescribed roles and credited work. The two installments bring the catalogue to 106 accepted entries.
 
 The articles cite source titles and locations. Private links, restricted files and personal sections remain outside the release. The [standing archive policy](editorial-standards.md#working-archive-licensing) applies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to approved original text under Michael S. Moniz’s control. Existing source licenses and third-party rights remain in force.
+
+## December 28, 2026 - Working Archive XXV
+
+Michael S. Moniz, founding editor and author of record, authorized the editorial selection of operational correspondence for [Eight Seconds Apart](working-archive.md#eight-seconds-apart).
+
+- [Eight Seconds Apart](entries/sse-000107.md), revision 1.
+- [Did Kaethe Wait?](entries/sse-000108.md), revision 1.
+- [The Objection Inside a Yes](entries/sse-000109.md), revision 1.
+- [Who Was Supposed to Notice?](entries/sse-000110.md), revision 1.
+- [Two Cases Worth Zero](entries/sse-000111.md), revision 1.
+- [The 34 That Stayed](entries/sse-000112.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 28, 2026 - Working Archive XXVI
+
+Michael S. Moniz, founding editor and author of record, authorized the editorial selection of operational correspondence for [Who Gets an Answer?](working-archive.md#who-gets-an-answer).
+
+- [A Score Loses Its Job](entries/sse-000113.md), revision 1.
+- [The First Reply](entries/sse-000114.md), revision 1.
+- [Who Decides What Counts?](entries/sse-000115.md), revision 1.
+- [A Journal with an Address](entries/sse-000116.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
