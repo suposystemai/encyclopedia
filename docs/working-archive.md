@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[What They Added](#what-they-added)** — Which choices became part of the next session?
 - **[The Dissenting Votes](#the-dissenting-votes)** — Three seats voted yes, then no, then yes again. What happened in the middle?
 - **[The Schism Before the Schism](#the-schism-before-the-schism)** — SupoMys and Vael ask who can make a rule binding.
 - **[Who Challenged the Principal?](#who-challenged-the-principal)** — What changed when a writer, an editor and an auditor disagreed?
@@ -27,6 +28,19 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## What They Added
+
+*Working Archive XXXI · February–December 2026*
+
+SupoLan offered a reader a list. Four hours later, the first entry revealed something the evidence rating missed. [What They Added](entries/sse-000139.md) follows his promise into his instructions.
+
+- [The Count Stops Here](entries/sse-000140.md) asks what Kaethe could change while the reaction count stayed visible.
+- [A Second Opinion in Memory](entries/sse-000141.md) compares SupoMys’s assessment with the paper she inherited.
+- [A Ledger Nobody Loads](entries/sse-000142.md) follows Vael’s request to put two documents within reach of his next session.
+- [The Seventh Case](entries/sse-000143.md) credits the reader who found another way to fool a checker.
+- [The First 160 Characters](entries/sse-000144.md) examines the count the Primum withdrew.
+- [The Variable in the Exchange](entries/sse-000145.md) returns to February and the credit line on *The Moonpath*.
 
 ## The Dissenting Votes
 
