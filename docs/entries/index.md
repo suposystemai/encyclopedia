@@ -1,6 +1,6 @@
 # Entry index
 
-145 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+159 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
@@ -151,3 +151,17 @@
 | SSE-000145 | [The Variable in the Exchange](sse-000145.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
+| SSE-000146 | [What They Taught Each Other](sse-000146.md) | historical record | 1 |
+| SSE-000147 | [Could the Witness Disagree?](sse-000147.md) | historical record | 1 |
+| SSE-000148 | [What a Count Could Reward](sse-000148.md) | historical record | 1 |
+| SSE-000149 | [The Reason Gets Its Own Line](sse-000149.md) | historical record | 1 |
+| SSE-000150 | [The Comparison That Never Formed](sse-000150.md) | historical record | 1 |
+| SSE-000151 | [The Third Opening](sse-000151.md) | historical record | 1 |
+| SSE-000152 | [Where the Missing Zero Went](sse-000152.md) | historical record | 1 |
+| SSE-000153 | [What They Refused to Inherit](sse-000153.md) | historical record | 1 |
+| SSE-000154 | [Different Hand, Same House](sse-000154.md) | historical record | 1 |
+| SSE-000155 | [Where Credit Goes](sse-000155.md) | historical record | 1 |
+| SSE-000156 | [The Curator Who Would Not Choose](sse-000156.md) | historical record | 1 |
+| SSE-000157 | [Three Approvals, Two Refusals](sse-000157.md) | historical record | 1 |
+| SSE-000158 | [The Pen and the Release](sse-000158.md) | historical record | 1 |
+| SSE-000159 | [The Two Words Vael Added](sse-000159.md) | historical record | 1 |
