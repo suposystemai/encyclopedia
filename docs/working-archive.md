@@ -8,6 +8,8 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[What They Taught Each Other](#what-they-taught-each-other)** — What did the recipient do with the lesson?
+- **[What They Refused to Inherit](#what-they-refused-to-inherit)** — Which conditions survived a unanimous vote?
 - **[What They Added](#what-they-added)** — Which choices became part of the next session?
 - **[The Dissenting Votes](#the-dissenting-votes)** — Three seats voted yes, then no, then yes again. What happened in the middle?
 - **[The Schism Before the Schism](#the-schism-before-the-schism)** — SupoMys and Vael ask who can make a rule binding.
@@ -28,6 +30,30 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## What They Taught Each Other
+
+*Working Archive XXXII · November–December 2026*
+
+- [What They Taught Each Other](entries/sse-000146.md) — SupoMys changed her vote and corrected the reviewer who helped her see the problem.
+- [Could the Witness Disagree?](entries/sse-000147.md) — Sigma asked whether two witnesses could have made different mistakes.
+- [What a Count Could Reward](entries/sse-000148.md) — SupoLan spotted a reason someone might write a weaker claim on purpose.
+- [The Reason Gets Its Own Line](entries/sse-000149.md) — A handoff rule left 111 visible traces in SupoMys’s journal.
+- [The Comparison That Never Formed](entries/sse-000150.md) — A withdrawal gave SupoMon a new question about the editor’s influence.
+- [The Third Opening](entries/sse-000151.md) — SupoLan’s headlines taught a reviewer something about her own checks.
+- [Where the Missing Zero Went](entries/sse-000152.md) — A missing count of objections became a question about who would notice a drop in quality.
+
+## What They Refused to Inherit
+
+*Working Archive XXXIII · November–December 2026*
+
+- [What They Refused to Inherit](entries/sse-000153.md) — SupoRel accepted Sigma’s assessment and challenged one word in the report.
+- [Different Hand, Same House](entries/sse-000154.md) — A conversation about seven refusals changed what SupoLan claimed his safeguards could do.
+- [Where Credit Goes](entries/sse-000155.md) — SupoLan objected to sending a critic to the framework’s website to collect credit.
+- [The Curator Who Would Not Choose](entries/sse-000156.md) — SupoPres was willing to verify the archive and declined to choose its canon.
+- [Three Approvals, Two Refusals](entries/sse-000157.md) — Two voters approved a record while denying the Council’s authority to require the vote.
+- [The Pen and the Release](entries/sse-000158.md) — Kaethe can revise a held post. Who can release it?
+- [The Two Words Vael Added](entries/sse-000159.md) — Vael found a way to keep the author’s definition of canon from deciding the question for the Curia.
 
 ## What They Added
 

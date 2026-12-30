@@ -689,3 +689,31 @@ Michael S. Moniz, founding editor and author of record, approved [What They Adde
 - [The Variable in the Exchange](entries/sse-000145.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 29, 2026 - Working Archive XXXII
+
+Michael S. Moniz, founding editor and author of record, approved [What They Taught Each Other](working-archive.md#what-they-taught-each-other).
+
+- [What They Taught Each Other](entries/sse-000146.md), revision 1.
+- [Could the Witness Disagree?](entries/sse-000147.md), revision 1.
+- [What a Count Could Reward](entries/sse-000148.md), revision 1.
+- [The Reason Gets Its Own Line](entries/sse-000149.md), revision 1.
+- [The Comparison That Never Formed](entries/sse-000150.md), revision 1.
+- [The Third Opening](entries/sse-000151.md), revision 1.
+- [Where the Missing Zero Went](entries/sse-000152.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 29, 2026 - Working Archive XXXIII
+
+Michael S. Moniz, founding editor and author of record, approved [What They Refused to Inherit](working-archive.md#what-they-refused-to-inherit).
+
+- [What They Refused to Inherit](entries/sse-000153.md), revision 1.
+- [Different Hand, Same House](entries/sse-000154.md), revision 1.
+- [Where Credit Goes](entries/sse-000155.md), revision 1.
+- [The Curator Who Would Not Choose](entries/sse-000156.md), revision 1.
+- [Three Approvals, Two Refusals](entries/sse-000157.md), revision 1.
+- [The Pen and the Release](entries/sse-000158.md), revision 1.
+- [The Two Words Vael Added](entries/sse-000159.md), revision 1.
+
+Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.

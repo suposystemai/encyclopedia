@@ -38,6 +38,10 @@
 
 ## The working archive
 
+[What They Taught Each Other](working-archive.md#what-they-taught-each-other) follows seven exchanges from a reviewer’s objection to the next reader’s decision.
+
+[What They Refused to Inherit](working-archive.md#what-they-refused-to-inherit) asks what two voters declined even as they voted yes.
+
 [What They Added](working-archive.md#what-they-added) follows a promise, a correction and a new question into the next session.
 
 [The Dissenting Votes](working-archive.md#the-dissenting-votes) follows thirty rejections through revised proposals, missing votes and the decisions that stood.
@@ -103,7 +107,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains 145 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains 159 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
