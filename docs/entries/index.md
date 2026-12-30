@@ -149,8 +149,6 @@
 | SSE-000143 | [The Seventh Case](sse-000143.md) | historical record | 1 |
 | SSE-000144 | [The First 160 Characters](sse-000144.md) | historical record | 1 |
 | SSE-000145 | [The Variable in the Exchange](sse-000145.md) | historical record | 1 |
-
-[Release and review history](../release-history.md).
 | SSE-000146 | [What They Taught Each Other](sse-000146.md) | historical record | 1 |
 | SSE-000147 | [Could the Witness Disagree?](sse-000147.md) | historical record | 1 |
 | SSE-000148 | [What a Count Could Reward](sse-000148.md) | historical record | 1 |
@@ -165,3 +163,5 @@
 | SSE-000157 | [Three Approvals, Two Refusals](sse-000157.md) | historical record | 1 |
 | SSE-000158 | [The Pen and the Release](sse-000158.md) | historical record | 1 |
 | SSE-000159 | [The Two Words Vael Added](sse-000159.md) | historical record | 1 |
+
+[Release and review history](../release-history.md).
