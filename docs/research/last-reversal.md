@@ -10,11 +10,13 @@
 
 [Read the companion page](https://suposystem.ai/research/the-last-reversal-with-unary-lengths/) · [Proofs and supporting files](https://github.com/mikesupo/last-reversal-unary-lengths)
 
+**[Read the full article · SSE-000160](../entries/sse-000160.md)**
+
 ## Reading prompt
 
 Compare the fourth lengths 6, 7 and 8 in the demonstration. Track the largest possible number of switches before reading the complexity result.
 
-**Where to look** · Theorems 1–2, the four-wall demonstration and the contribution statement on p. 14.
+**Where to look** · Theorems 1–2, p. 12, the four-wall demonstration and the contribution statement on p. 14.
 
 ## Ordering and mirrors
 

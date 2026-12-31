@@ -2,13 +2,15 @@
 
 [Research Wing](index.md) / Mathematics · 09 of 19 · December 18, 2026
 
-**Can changing a single cell skip twenty-nine possible scores?**
+**How can changing one cell lower the best score by thirty with no score in between?**
 
 **Michael S. Moniz** · S.A.I.L. · Preprint v1.0
 
 [The two largest counts of 2-neighborly reorientations in Lawrence oriented matroids](https://doi.org/10.5281/zenodo.25404374)
 
 [Read the companion page](https://suposystem.ai/research/lawrence-oriented-matroids/) · [Proofs and supporting files](https://github.com/mikesupo/lawrence-oriented-matroids)
+
+**[Read the full article · SSE-000167](../entries/sse-000167.md)**
 
 ## Reading prompt
 

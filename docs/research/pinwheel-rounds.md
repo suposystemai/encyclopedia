@@ -2,13 +2,15 @@
 
 [Research Wing](index.md) / Mathematics · 05 of 19 · December 17, 2026
 
-**Can a feasible timetable always be rearranged so that everyone goes once before anyone repeats?**
+**Can a feasible timetable always be rearranged so every round visits every task once?**
 
 **Michael S. Moniz** · S.A.I.L. · Preprint v1.0
 
 [When finite pinwheel schedules cannot be split into rounds](https://doi.org/10.5281/zenodo.25315527) · [Paper PDF](https://zenodo.org/records/25315527/files/SAIL_Problem_02_Rounds_v1_0.pdf?download=1)
 
 [Read the companion page](https://suposystem.ai/research/pinwheel-rounds/) · [Proofs and supporting files](https://github.com/mikesupo/pinwheel-rounds)
+
+**[Read the full article · SSE-000163](../entries/sse-000163.md)**
 
 ## Reading prompt
 

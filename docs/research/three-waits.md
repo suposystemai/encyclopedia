@@ -10,6 +10,8 @@
 
 [Directory description](https://suposystem.ai/research/publication-directory/#three-different-waits) · [Proofs and supporting files](https://github.com/mikesupo/three-different-waits)
 
+**[Read the full article · SSE-000171](../entries/sse-000171.md)**
+
 ## Reading prompt
 
 Keep the starting list fixed as you compare the three ordering rules. When you reach the replacement rule, count distinct costs separately from the number of available lengths.
