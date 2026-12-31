@@ -1,6 +1,6 @@
 # Entry index
 
-159 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+177 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 For papers in publication order, visit the [Research Wing](../research/index.md).
 
@@ -165,5 +165,23 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000157 | [Three Approvals, Two Refusals](sse-000157.md) | historical record | 1 |
 | SSE-000158 | [The Pen and the Release](sse-000158.md) | historical record | 1 |
 | SSE-000159 | [The Two Words Vael Added](sse-000159.md) | historical record | 1 |
+| SSE-000160 | [The last reversal with unary lengths](sse-000160.md) | research finding | 1 |
+| SSE-000161 | [The Minimum Separating Length Is Eight](sse-000161.md) | research finding | 1 |
+| SSE-000162 | [When the Mirror Breaks](sse-000162.md) | research finding | 1 |
+| SSE-000163 | [Pinwheel I · Complete rounds](sse-000163.md) | research finding | 1 |
+| SSE-000164 | [One Order · How fast does universal sequencing approach four?](sse-000164.md) | research finding | 1 |
+| SSE-000165 | [Which signs can you reverse?](sse-000165.md) | research finding | 1 |
+| SSE-000166 | [How Many Copies Until a Mirror?](sse-000166.md) | research finding | 1 |
+| SSE-000167 | [How close is second place?](sse-000167.md) | research finding | 1 |
+| SSE-000168 | [Pinwheel II · One long recovery](sse-000168.md) | research finding | 1 |
+| SSE-000169 | [What the Untouched Wall Still Tells Us](sse-000169.md) | research finding | 1 |
+| SSE-000170 | [The Outboard Mind · How many checks does a saved label buy?](sse-000170.md) | research finding | 1 |
+| SSE-000171 | [Three Different Waits from One Starting List](sse-000171.md) | research finding | 1 |
+| SSE-000172 | [When six votes miss all three solutions](sse-000172.md) | research finding | 1 |
+| SSE-000173 | [One and four · Permutation X-rays](sse-000173.md) | research finding | 1 |
+| SSE-000174 | [When the Cracks Run Out](sse-000174.md) | research finding | 1 |
+| SSE-000175 | [Pinwheel III · Four Visits, Twelve Tasks](sse-000175.md) | research finding | 1 |
+| SSE-000176 | [Two-neighborly reorientations in rank seven](sse-000176.md) | research finding | 1 |
+| SSE-000177 | [Pinwheel IV · Three Visits with Seven Units of Deletion Slack](sse-000177.md) | research finding | 1 |
 
 [Release and review history](../release-history.md).
