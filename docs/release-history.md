@@ -746,3 +746,7 @@ The [opening guide](research/stronger-pull.md) expands the reading material for 
 - [Pinwheel III · Four Visits, Twelve Tasks](entries/sse-000175.md) · SSE-000175
 - [Two-neighborly reorientations in rank seven](entries/sse-000176.md) · SSE-000176
 - [Pinwheel IV · Three Visits with Seven Units of Deletion Slack](entries/sse-000177.md) · SSE-000177
+
+## December 31, 2026 · Axis genealogies
+
+[Before the Numbers Settled](entries/sse-000178.md) and [The Papers That Were Never Written](entries/sse-000179.md) bring the catalogue to 179 entries. Michael S. Moniz approved publication. A separate ChatGPT reviewer checked the public texts internally within the same provider. This was editorial review. Personal sections and restricted source documents remain private.
