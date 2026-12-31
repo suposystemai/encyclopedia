@@ -721,3 +721,28 @@ Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer c
 ## December 31, 2026 - Research Wing
 
 Michael S. Moniz approved the [Research Wing](research/index.md), beginning with the mathematics papers in publication order. Astra (ChatGPT Work) assembled the index and source links for 19 works. The reading order keeps earlier editions in place when a revision appears. The catalogue retains its existing SSE identifiers and acceptance history.
+
+## Mathematics reading articles
+
+December 31, 2026 · Michael S. Moniz approved publication after internal review. Astra (ChatGPT Work) drafted the articles. A separate internal ChatGPT reviewer checked the source passages, qualifications, attribution and disclosure. Both used the same provider. This editorial review covers the summaries. It does not constitute external peer review of a paper.
+
+The [opening guide](research/stronger-pull.md) expands the reading material for [SSE-000035](entries/sse-000035.md) while preserving its accepted revision. The next eighteen articles follow [the chronology](research/index.md). The mathematics paper on saved labels and the earlier Outboard Mind concept have separate records.
+
+- [The last reversal with unary lengths](entries/sse-000160.md) · SSE-000160
+- [The Minimum Separating Length Is Eight](entries/sse-000161.md) · SSE-000161
+- [When the Mirror Breaks](entries/sse-000162.md) · SSE-000162
+- [Pinwheel I · Complete rounds](entries/sse-000163.md) · SSE-000163
+- [One Order · How fast does universal sequencing approach four?](entries/sse-000164.md) · SSE-000164
+- [Which signs can you reverse?](entries/sse-000165.md) · SSE-000165
+- [How Many Copies Until a Mirror?](entries/sse-000166.md) · SSE-000166
+- [How close is second place?](entries/sse-000167.md) · SSE-000167
+- [Pinwheel II · One long recovery](entries/sse-000168.md) · SSE-000168
+- [What the Untouched Wall Still Tells Us](entries/sse-000169.md) · SSE-000169
+- [The Outboard Mind · How many checks does a saved label buy?](entries/sse-000170.md) · SSE-000170
+- [Three Different Waits from One Starting List](entries/sse-000171.md) · SSE-000171
+- [When six votes miss all three solutions](entries/sse-000172.md) · SSE-000172
+- [One and four · Permutation X-rays](entries/sse-000173.md) · SSE-000173
+- [When the Cracks Run Out](entries/sse-000174.md) · SSE-000174
+- [Pinwheel III · Four Visits, Twelve Tasks](entries/sse-000175.md) · SSE-000175
+- [Two-neighborly reorientations in rank seven](entries/sse-000176.md) · SSE-000176
+- [Pinwheel IV · Three Visits with Seven Units of Deletion Slack](entries/sse-000177.md) · SSE-000177
