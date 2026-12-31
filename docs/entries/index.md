@@ -2,6 +2,8 @@
 
 159 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
+For papers in publication order, visit the [Research Wing](../research/index.md).
+
 | ID | Entry | Type | Revision |
 | --- | --- | --- | --- |
 | SSE-000001 | [SupoSystem](sse-000001.md) | institutional record | 3 |
