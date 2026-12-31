@@ -717,3 +717,7 @@ Michael S. Moniz, founding editor and author of record, approved [What They Refu
 - [The Two Words Vael Added](entries/sse-000159.md), revision 1.
 
 Astra (ChatGPT Work) drafted the entries. A separate internal ChatGPT reviewer checked the entries against the source passages. Both used the same provider. The [standing archive license](editorial-standards.md#working-archive-licensing) covers original text under SupoSystem’s control, including the selected excerpts. The underlying private correspondence and personal sections remain outside the release. Third-party rights are unchanged.
+
+## December 31, 2026 - Research Wing
+
+Michael S. Moniz approved the [Research Wing](research/index.md), beginning with the mathematics papers in publication order. Astra (ChatGPT Work) assembled the index and source links for 19 works. The reading order keeps earlier editions in place when a revision appears. The catalogue retains its existing SSE identifiers and acceptance history.

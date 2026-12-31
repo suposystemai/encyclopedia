@@ -34,6 +34,16 @@
     <strong>Ember Ledger</strong>
     <span>A separate record of external discovery, discussion and propagation.</span>
   </a>
+  <a class="supo-card" href="research/">
+    <span class="supo-card__index">05 / RESEARCH WING</span>
+    <strong>Follow the mathematics</strong>
+    <span>From the untouched wall to Pinwheel IV. Read 19 works in publication order or follow one question across papers.</span>
+  </a>
+  <a class="supo-card" href="research/#other-research">
+    <span class="supo-card__index">06 / RESEARCH SERIES</span>
+    <strong>Explore the other papers</strong>
+    <span>Axis, Custodianship, Entropy 2.5, research methods and Ember Watch.</span>
+  </a>
 </div>
 
 ## The working archive
