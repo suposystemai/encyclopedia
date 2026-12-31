@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/untouched-wall/) · [Proofs and supporting files](https://github.com/mikesupo/untouched-wall)
 
+**[Read the full article · SSE-000169](../entries/sse-000169.md)**
+
 ## Reading prompt
 
 Cross out the fourth letter of A B A B A B. Count the switches again. Repeat with AA BB AA BB AA and see how much information survives.

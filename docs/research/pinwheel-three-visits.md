@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/pinwheel-three-visits/) · [Proofs and supporting files](https://github.com/mikesupo/pinwheel-three-visits)
 
+**[Read the full article · SSE-000177](../entries/sse-000177.md)**
+
 ## Reading prompt
 
 Find P and R in the first nine slots. Reveal the rearrangement and measure the gaps between visits to P. Which of the two tests applies to the original example?

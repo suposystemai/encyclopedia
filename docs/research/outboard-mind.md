@@ -10,9 +10,11 @@
 
 [Read the companion page](https://suposystem.ai/research/outboard-mind/) · [Proofs and supporting files](https://github.com/mikesupo/outboard-mind)
 
+**[Read the full article · SSE-000170](../entries/sse-000170.md)**
+
 ## Reading prompt
 
-Give A and B the same label and C a different one. Try each label as a clue. How many records might you have to open to confirm a match?
+Give A and B the same label and C a different one. Keep the same clue and try each saved label in turn. How many records might you have to open to confirm a match?
 
 **Where to look** · Main paper, Theorems 1–3, and the three-record demonstration.
 

@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/six-votes/) · [Proofs and supporting files](https://github.com/mikesupo/six-votes)
 
+**[Read the full article · SSE-000172](../entries/sse-000172.md)**
+
 ## Reading prompt
 
 Cover the majority row. Pick a sign in each column by voting, then uncover the row. Does your combined answer match any one of the original solutions?

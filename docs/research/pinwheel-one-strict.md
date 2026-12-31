@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/pinwheel-one-strict/) · [Proofs and supporting files](https://github.com/mikesupo/pinwheel-one-strict)
 
+**[Read the full article · SSE-000168](../entries/sse-000168.md)**
+
 ## Reading prompt
 
 Mark task X in slots 1, 11 and 21. Divide the timetable into blocks of seven. How does X move within each block, and which other tasks have to move?

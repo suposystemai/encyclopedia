@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/when-the-cracks-run-out/) · [Proofs and supporting files](https://github.com/mikesupo/when-the-cracks-run-out)
 
+**[Read the full article · SSE-000174](../entries/sse-000174.md)**
+
 ## Reading prompt
 
 Compare the two pools before and after locking the 86-block source. Then find the second experiment, where the failed operation can vary. Which quantity is being maximized?

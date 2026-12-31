@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/one-order/) · [Proofs and supporting files](https://github.com/mikesupo/one-order)
 
+**[Read the full article · SSE-000164](../entries/sse-000164.md)**
+
 ## Reading prompt
 
 Stop the three-job example at capacity four, then at seven. Which jobs are still waiting? Compare the same fixed order against the best order for each cutoff.

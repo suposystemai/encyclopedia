@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/the-minimum-separating-length-is-eight/) · [Proofs and supporting files](https://github.com/mikesupo/minimum-separating-length)
 
+**[Read the full article · SSE-000161](../entries/sse-000161.md)**
+
 ## Reading prompt
 
 Mark the odd positions in the sixteen-term example. Where do the four copies of 11 land? Compare that with the requirement for two separate copies.

@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/rank-seven-reorientations/) · [Proofs and supporting files](https://github.com/mikesupo/rank-seven-reorientations)
 
+**[Read the full article · SSE-000176](../entries/sse-000176.md)**
+
 ## Reading prompt
 
 Track the patterns with at most two sign changes as the eleventh label arrives. Count the remaining patterns separately before comparing the totals.

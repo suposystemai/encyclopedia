@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/one-and-four/) · [Proofs and supporting files](https://github.com/mikesupo/one-and-four)
 
+**[Read the full article · SSE-000173](../entries/sse-000173.md)**
+
 ## Reading prompt
 
 Find diagonal 5 on both boards of order 19. Average the counts. What would it take to realize all of the average counts on a single board?

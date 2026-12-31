@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/two-neighborly-reorientations/) · [Proofs and supporting files](https://github.com/mikesupo/two-neighborly-reorientations)
 
+**[Read the full article · SSE-000165](../entries/sse-000165.md)**
+
 ## Reading prompt
 
 Choose six of the seven labels. Try omitting an endpoint, then omit label 5. Count both signs after reversing labels 4 and 5 wherever present.

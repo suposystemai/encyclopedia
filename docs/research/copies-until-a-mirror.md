@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/how-many-copies-until-a-mirror/) · [Proofs and supporting files](https://github.com/mikesupo/how-many-copies-until-a-mirror)
 
+**[Read the full article · SSE-000166](../entries/sse-000166.md)**
+
 ## Reading prompt
 
 Follow the repeated pair 19, 21 from the first 2. Keep a running value by subtracting the previous value from each new length. Where does the return journey begin?

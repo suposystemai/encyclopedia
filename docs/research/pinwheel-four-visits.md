@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/pinwheel-four-visits/) · [Proofs and supporting files](https://github.com/mikesupo/pinwheel-four-visits)
 
+**[Read the full article · SSE-000175](../entries/sse-000175.md)**
+
 ## Reading prompt
 
 Reverse the displayed schedule. What happens to the complete blocks? Look for the difference between making either end complete and making both ends complete at once.

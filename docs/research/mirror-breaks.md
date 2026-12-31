@@ -10,6 +10,8 @@
 
 [Read the companion page](https://suposystem.ai/research/when-the-mirror-breaks/) · [Proofs and supporting files](https://github.com/mikesupo/when-the-mirror-breaks)
 
+**[Read the full article · SSE-000162](../entries/sse-000162.md)**
+
 ## Reading prompt
 
 Add the entries of each row from left to right. Compare the running totals, then reverse the first row and check whether it matches the second.
