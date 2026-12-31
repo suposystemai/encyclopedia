@@ -1,6 +1,6 @@
 # Entry index
 
-177 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+179 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 For papers in publication order, visit the [Research Wing](../research/index.md).
 
@@ -183,5 +183,7 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000175 | [Pinwheel III · Four Visits, Twelve Tasks](sse-000175.md) | research finding | 1 |
 | SSE-000176 | [Two-neighborly reorientations in rank seven](sse-000176.md) | research finding | 1 |
 | SSE-000177 | [Pinwheel IV · Three Visits with Seven Units of Deletion Slack](sse-000177.md) | research finding | 1 |
+| SSE-000178 | [Before the Numbers Settled](sse-000178.md) | historical record | 1 |
+| SSE-000179 | [The Papers That Were Never Written](sse-000179.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
