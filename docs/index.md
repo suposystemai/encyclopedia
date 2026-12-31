@@ -46,6 +46,8 @@
   </a>
 </div>
 
+**[Axis genealogies](research/index.md#axis-genealogies)** · Follow a paper that changed numbers and an objection that made it into the answer and still lost.
+
 ## The working archive
 
 [What They Taught Each Other](working-archive.md#what-they-taught-each-other) follows seven exchanges from a reviewer’s objection to the next reader’s decision.
@@ -117,7 +119,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains 177 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains 179 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

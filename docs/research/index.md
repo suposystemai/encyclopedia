@@ -7,7 +7,7 @@
   <div class="supo-hero__meta"><span>19 WORKS</span><span>11–30 DECEMBER</span><span>MICHAEL S. MONIZ</span></div>
 </div>
 
-[Begin with the first experiment](stronger-pull.md) · [Browse by date](#mathematics-in-publication-order) · [Other research](#other-research)
+[Begin with the first experiment](stronger-pull.md) · [Browse by date](#mathematics-in-publication-order) · [Axis genealogies](#axis-genealogies) · [Other research](#other-research)
 
 ## Follow a question
 
@@ -106,6 +106,12 @@ Why can doubling the number of choices leave the best possible count unchanged?
 
 **19** · **[Pinwheel IV · Three Visits with Seven Units of Deletion Slack](../entries/sse-000177.md)** · [Reading prompt](pinwheel-three-visits.md)  
 If one task appears twice in the first round, can a different order always fix it?
+
+## Axis genealogies
+
+**I · [Before the Numbers Settled](../entries/sse-000178.md)** follows a correction that became a paper, a number that changed hands and a replication that missed its threshold by 0.028 percentage points.
+
+**II · [The Papers That Were Never Written](../entries/sse-000179.md)** returns to AX-11 through AX-18. Which manuscripts survived, which experiments ran and what would settle the remaining questions?
 
 ## Other research
 
