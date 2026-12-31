@@ -140,6 +140,7 @@ def generate(root=ROOT):
     index = [
         f"# {name}", "", f"> {PUBLIC_BOUNDARY}", "", "## Discovery files", "",
         f"- [Entry index]({base}entries/)",
+        f"- [Research Wing]({base}research/)",
         f"- [Editorial standards]({base}editorial-standards/)",
         f"- [XML sitemap]({base}sitemap.xml)",
         f"- [Structured JSON catalogue]({base}catalogue.json)",

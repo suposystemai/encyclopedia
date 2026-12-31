@@ -5,6 +5,27 @@ repo_url: https://github.com/suposystemai/encyclopedia
 edit_uri: ''
 nav:
   - Home: index.md
+  - Research Wing:
+      - Overview: research/index.md
+      - "01 · Stronger pull": research/stronger-pull.md
+      - "02 · Unary lengths": research/last-reversal.md
+      - "03 · Eight walls": research/eight-walls.md
+      - "04 · Broken mirror": research/mirror-breaks.md
+      - "05 · Pinwheel I": research/pinwheel-rounds.md
+      - "06 · One Order": research/one-order.md
+      - "07 · Alternating signs": research/alternating-signs.md
+      - "08 · Copies until a mirror": research/copies-until-a-mirror.md
+      - "09 · Lawrence boards": research/lawrence-boards.md
+      - "10 · Pinwheel II": research/pinwheel-one-strict.md
+      - "11 · Missing readings": research/untouched-wall.md
+      - "12 · The Outboard Mind": research/outboard-mind.md
+      - "13 · Three waits": research/three-waits.md
+      - "14 · Six votes": research/six-votes.md
+      - "15 · One and four": research/one-and-four.md
+      - "16 · When the Cracks Run Out": research/cracks-run-out.md
+      - "17 · Pinwheel III": research/pinwheel-four-visits.md
+      - "18 · Rank seven": research/rank-seven.md
+      - "19 · Pinwheel IV": research/pinwheel-three-visits.md
   - Working archive: working-archive.md
   - Editorial standards: editorial-standards.md
   - Entries:
