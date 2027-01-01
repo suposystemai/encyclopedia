@@ -1,3 +1,6 @@
+---
+description: "Editorial standards for the SupoSystem Encyclopedia: how entries are scoped, classified, reviewed, licensed and corrected."
+---
 # Editorial standards
 
 ## Scope and classification
