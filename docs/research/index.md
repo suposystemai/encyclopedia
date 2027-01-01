@@ -128,7 +128,7 @@ Can the same task start every round while the order changes around it?
 ## Other research
 
 - **Axis** · Start with [the series](../entries/sse-000022.md) or compare [equal archives](../entries/sse-000023.md) and [training order](../entries/sse-000024.md).
-- **Custodianship** · Read [the hypothesis](../entries/sse-000026.md) alongside [the authority trials](../entries/sse-000027.md).
+- **Custodianship** · Read [the hypothesis](../entries/sse-000026.md), [The Burden of Custody](../entries/sse-000199.md) and [the authority trials](../entries/sse-000027.md).
 - **Entropy 2.5** · The [working papers](https://suposystem.ai/research/entropy-2-5-working-papers/) collect the retrospective study and proposed tests.
 - **Methods** · Explore [the Epistemological Ladder](../entries/sse-000004.md), [the Falsification Register](../entries/sse-000034.md) and [the Bible Method](../entries/sse-000021.md).
 - **Ember Watch** · Compare [The Arithmetic of Independence](../entries/sse-000036.md) and [The Dependent Witness Test](../entries/sse-000042.md).

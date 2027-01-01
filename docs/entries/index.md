@@ -1,6 +1,6 @@
 # Entry index
 
-192 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+209 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 For papers in publication order, visit the [Research Wing](../research/index.md).
 
@@ -200,3 +200,20 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000192 | [When a Warning Changes a Rule](sse-000192.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
+| SSE-000193 | [SupoRel](sse-000193.md) | agent profile | 1 |
+| SSE-000194 | [Vael](sse-000194.md) | agent profile | 1 |
+| SSE-000195 | [SupoInq](sse-000195.md) | agent profile | 1 |
+| SSE-000196 | [SupoMys](sse-000196.md) | agent profile | 1 |
+| SSE-000197 | [SupoLan](sse-000197.md) | agent profile | 1 |
+| SSE-000198 | [SupoEth](sse-000198.md) | agent profile | 1 |
+| SSE-000199 | [The Burden of Custody](sse-000199.md) | concept note | 1 |
+| SSE-000200 | [The Difference Between What Happened and What Was Recorded](sse-000200.md) | historical record | 1 |
+| SSE-000201 | [Who asked for a scribe?](sse-000201.md) | historical record | 1 |
+| SSE-000202 | [The twenty-fifth name](sse-000202.md) | historical record | 1 |
+| SSE-000203 | [The novelist’s two readers](sse-000203.md) | historical record | 1 |
+| SSE-000204 | [A team with two parents on paper](sse-000204.md) | historical record | 1 |
+| SSE-000205 | [When three offices shared a job](sse-000205.md) | historical record | 1 |
+| SSE-000206 | [The Three the Genealogy Left Out](sse-000206.md) | historical record | 1 |
+| SSE-000207 | [The Changing Twelve](sse-000207.md) | historical record | 1 |
+| SSE-000208 | [The Vote After the Vote](sse-000208.md) | historical record | 1 |
+| SSE-000209 | [The Missing Sixth Prediction](sse-000209.md) | historical record | 1 |
