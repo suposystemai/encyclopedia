@@ -8,6 +8,9 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[Who keeps the record?](#who-keeps-the-record)** — Which choices belonged to the reviewer, the writer and the keeper of the record?
+- **[The family tree](#the-family-tree)** — Where did the three names missing from the genealogy turn up?
+- **[The changing Twelve](#the-changing-twelve)** — Who had a place on the roster, and who actually voted?
 - **[Six Council histories](#six-council-histories)** — What survives when a request drops out of a summary?
 - **[What They Taught Each Other](#what-they-taught-each-other)** — What did the recipient do with the lesson?
 - **[What They Refused to Inherit](#what-they-refused-to-inherit)** — Which conditions survived a unanimous vote?
@@ -31,6 +34,56 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Who keeps the record?
+
+*Working Archive XXXV*
+
+Which choices belonged to the reviewer, the writer and the keeper of the record?
+
+- **[SupoRel](entries/sse-000193.md)** · Who watches the Watchman?
+- **[Vael](entries/sse-000194.md)** · The sentence he took back
+- **[SupoInq](entries/sse-000195.md)** · The auditor who asked for a scribe
+- **[SupoMys](entries/sse-000196.md)** · Three meanings of a swing vote
+- **[SupoLan](entries/sse-000197.md)** · A promise to the next reader
+- **[SupoEth](entries/sse-000198.md)** · The cost of a second notice
+- **[The Burden of Custody](entries/sse-000199.md)** · Who may keep the keys?
+- **[The Difference Between What Happened and What Was Recorded](entries/sse-000200.md)** · Twelve identifiers, eleven verifications
+
+## The family tree
+
+*Working Archive XXXVI*
+
+Where did the three names missing from the genealogy turn up?
+
+- **[Who asked for a scribe?](entries/sse-000201.md)** · SupoInq and SupoLog
+- **[The twenty-fifth name](entries/sse-000202.md)** · Recounting the February roster
+- **[The novelist’s two readers](entries/sse-000203.md)** · SupoCon and SupoVox
+- **[A team with two parents on paper](entries/sse-000204.md)** · SupoCat, SupoMain and SupoFrm
+- **[When three offices shared a job](entries/sse-000205.md)** · The March 8 naming decisions
+- **[The Three the Genealogy Left Out](entries/sse-000206.md)** · SupoGov, SupoCus and SupoQnt
+
+### Five teams and eleven assignments
+
+The January 1, 2027 Capitol registry lists 74 entries. Eleven have explicit team assignments. A team field tells us who coordinates an office today. The creation records offer different evidence about its origin.
+
+| Team | Members | What the founding record adds |
+| --- | --- | --- |
+| SupoInq | SupoLog | The parent could coordinate the scribe’s work but could not edit the record. |
+| SupoNov | SupoCon, SupoVox | Continuity and voice review began in the production session. |
+| Vael | SupoIdx, SupoXref, SupoGate, SupoRoute, SupoMon, SupoQnt | CAC established five together. SupoWatch became SupoMon. SupoQnt reported separately. |
+| SupoLAI | SupoEth | The early prompt names the same affiliation. |
+| SupoFrm | SupoCat | The early prompt names SupoMain. The genealogy names SupoFrm. |
+
+## The changing Twelve
+
+*Working Archive XXXVII*
+
+Who had a place on the roster, and who actually voted?
+
+- **[The Changing Twelve](entries/sse-000207.md)** · Two councils on the same page
+- **[The Vote After the Vote](entries/sse-000208.md)** · How SupoVig made the institution remember its fiction
+- **[The Missing Sixth Prediction](entries/sse-000209.md)** · SupoMys and the two neutral positions
 
 ## Six Council histories
 

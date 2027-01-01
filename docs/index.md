@@ -52,6 +52,8 @@
 
 ## The working archive
 
+[Who keeps the record?](working-archive.md#who-keeps-the-record) follows six offices through the decisions they made. Trace [the family tree](working-archive.md#the-family-tree) or compare [the changing Twelve](working-archive.md#the-changing-twelve).
+
 [Six Council histories](working-archive.md#six-council-histories) follow a missed request from its first telling to the day the new scribe corrected the record.
 [What They Taught Each Other](working-archive.md#what-they-taught-each-other) follows seven exchanges from a reviewer’s objection to the next reader’s decision.
 
@@ -122,7 +124,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains 192 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains 209 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 

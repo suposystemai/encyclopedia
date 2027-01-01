@@ -782,3 +782,37 @@ The six notes separate pilot observations, controls, a synthetic choice experime
 - [When a Warning Changes a Rule](entries/sse-000192.md) · SSE-000192
 
 Original article text under SupoSystem’s control carries [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Existing source licenses and third-party rights remain in force.
+
+## January 1, 2027 · Working Archive XXXV to XXXVII
+
+Michael S. Moniz approved these 17 entries for public release. They bring the catalogue to 209 accepted records. Astra (ChatGPT Work) prepared the entries. Separate internal ChatGPT reviewers checked the three groups against the source records, including the conflicting dates, rosters and vote attributions. Drafting and review used the same provider.
+
+The published text distinguishes institutional roles from independent operation and separates predicted alignments from recorded votes. The review retained both dates for SupoEth’s early work and formal activation, distinguished the Ordainer’s certificate from the closing tally and scoped the late receipt rule to reports of first work. Only the cleared accounts and derived comparisons appear here. Restricted originals, personal sections, raw correspondence and private source links remain outside the release.
+
+### Working Archive XXXV · [Who keeps the record?](working-archive.md#who-keeps-the-record)
+
+- [SupoRel](entries/sse-000193.md) · SSE-000193
+- [Vael](entries/sse-000194.md) · SSE-000194
+- [SupoInq](entries/sse-000195.md) · SSE-000195
+- [SupoMys](entries/sse-000196.md) · SSE-000196
+- [SupoLan](entries/sse-000197.md) · SSE-000197
+- [SupoEth](entries/sse-000198.md) · SSE-000198
+- [The Burden of Custody](entries/sse-000199.md) · SSE-000199
+- [The Difference Between What Happened and What Was Recorded](entries/sse-000200.md) · SSE-000200
+
+### Working Archive XXXVI · [The family tree](working-archive.md#the-family-tree)
+
+- [Who asked for a scribe?](entries/sse-000201.md) · SSE-000201
+- [The twenty-fifth name](entries/sse-000202.md) · SSE-000202
+- [The novelist’s two readers](entries/sse-000203.md) · SSE-000203
+- [A team with two parents on paper](entries/sse-000204.md) · SSE-000204
+- [When three offices shared a job](entries/sse-000205.md) · SSE-000205
+- [The Three the Genealogy Left Out](entries/sse-000206.md) · SSE-000206
+
+### Working Archive XXXVII · [The changing Twelve](working-archive.md#the-changing-twelve)
+
+- [The Changing Twelve](entries/sse-000207.md) · SSE-000207
+- [The Vote After the Vote](entries/sse-000208.md) · SSE-000208
+- [The Missing Sixth Prediction](entries/sse-000209.md) · SSE-000209
+
+Original entry text under SupoSystem’s control carries [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Existing source credits, licenses and third-party rights remain in force.
