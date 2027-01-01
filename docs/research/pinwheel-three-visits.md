@@ -1,6 +1,6 @@
 # Pinwheel IV · Three Visits with Seven Units of Deletion Slack
 
-[Research Wing](index.md) / Mathematics · 19 of 19 · December 30, 2026
+[Research Wing](index.md) / Mathematics · 19 of 20 · December 30, 2026
 
 **If one task appears twice in the first round, can a different order always fix it?**
 
@@ -20,9 +20,9 @@ Find P and R in the first nine slots. Reveal the rearrangement and measure the g
 
 ## Pinwheel schedules
 
-[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → **Pinwheel IV**
+[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → **Pinwheel IV** → [Pinwheel V](pinwheel-nine-tasks.md)
 
 ---
 
 **Publication order**  
-[← Rank seven](rank-seven.md) · [Chronology](index.md#mathematics-in-publication-order)
+[← Rank seven](rank-seven.md) · [Chronology](index.md#mathematics-in-publication-order) · [Pinwheel V →](pinwheel-nine-tasks.md)

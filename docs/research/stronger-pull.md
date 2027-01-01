@@ -1,6 +1,6 @@
 # When the Stronger Pull Switches
 
-[Research Wing](index.md) / Mathematics · 01 of 19 · December 11, 2026
+[Research Wing](index.md) / Mathematics · 01 of 20 · December 11, 2026
 
 **How can an untouched wall tell us how many of its neighbours changed?**
 

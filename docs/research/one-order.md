@@ -1,6 +1,6 @@
 # One Order · How fast does universal sequencing approach four?
 
-[Research Wing](index.md) / Mathematics · 06 of 19 · December 17, 2026
+[Research Wing](index.md) / Mathematics · 06 of 20 · December 17, 2026
 
 **What does it cost to commit to a job order before finding out how much work the machine can finish?**
 

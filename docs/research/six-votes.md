@@ -1,6 +1,6 @@
 # When six votes miss all three solutions
 
-[Research Wing](index.md) / Mathematics · 14 of 19 · December 21, 2026
+[Research Wing](index.md) / Mathematics · 14 of 20 · December 21, 2026
 
 **Can every column have a clear majority and the combined answer still be impossible?**
 

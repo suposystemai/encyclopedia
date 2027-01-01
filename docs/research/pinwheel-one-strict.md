@@ -1,6 +1,6 @@
 # Pinwheel II · One long recovery
 
-[Research Wing](index.md) / Mathematics · 10 of 19 · December 18, 2026
+[Research Wing](index.md) / Mathematics · 10 of 20 · December 18, 2026
 
 **When one task needs extra time, how many other tasks have to return early?**
 
@@ -20,7 +20,7 @@ Mark task X in slots 1, 11 and 21. Divide the timetable into blocks of seven. Ho
 
 ## Pinwheel schedules
 
-[Pinwheel I](pinwheel-rounds.md) → **Pinwheel II** → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md)
+[Pinwheel I](pinwheel-rounds.md) → **Pinwheel II** → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md) → [Pinwheel V](pinwheel-nine-tasks.md)
 
 ---
 

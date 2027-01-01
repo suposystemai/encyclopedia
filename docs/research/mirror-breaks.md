@@ -1,6 +1,6 @@
 # When the Mirror Breaks
 
-[Research Wing](index.md) / Mathematics · 04 of 19 · December 16, 2026
+[Research Wing](index.md) / Mathematics · 04 of 20 · December 16, 2026
 
 **If two orders can take turns in the lead, can one always be the reverse of the other?**
 

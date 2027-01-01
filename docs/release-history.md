@@ -750,3 +750,35 @@ The [opening guide](research/stronger-pull.md) expands the reading material for 
 ## December 31, 2026 · Axis genealogies
 
 [Before the Numbers Settled](entries/sse-000178.md) and [The Papers That Were Never Written](entries/sse-000179.md) bring the catalogue to 179 entries. Michael S. Moniz approved publication. A separate ChatGPT reviewer checked the public texts internally within the same provider. This was editorial review. Personal sections and restricted source documents remain private.
+
+## January 1, 2027
+
+Michael S. Moniz approved publication of [Working Archive XXXIV](working-archive.md#six-council-histories), the mathematics updates and the [AX-17 series](research/ax-17.md). The catalogue now contains 192 accepted entries. Astra (ChatGPT Work) prepared the articles. A separate internal ChatGPT reviewer checked the public texts against the source records, including the example schedules, numerical summaries and limits of inference. The review used the same provider. No new Lean verification or external peer review is claimed.
+
+### Working Archive XXXIV
+
+The six accounts use cleared paraphrases of institutional records. Personal sections, private working documents and raw correspondence remain outside the release.
+
+- [What They Remembered Wrong](entries/sse-000180.md) · SSE-000180
+- [What They Repaired Without Being Asked](entries/sse-000181.md) · SSE-000181
+- [Who They Protected](entries/sse-000182.md) · SSE-000182
+- [Who They Trusted](entries/sse-000183.md) · SSE-000183
+- [SupoMys and the Swing Vote](entries/sse-000184.md) · SSE-000184
+- [When Their Flaws Became Safeguards](entries/sse-000185.md) · SSE-000185
+
+### Mathematics through December 31
+
+[Rank Seven](entries/sse-000176.md#december-31-supplement) keeps position 18 and SSE-000176. Revision 2 adds the December 31 supplement alongside the original paper. [Pinwheel V](entries/sse-000186.md) is work 20, SSE-000186.
+
+### AX-17
+
+The six notes separate pilot observations, controls, a synthetic choice experiment and Council records. The numerical studies summarize internal runs. The restricted source material and ballot files remain private.
+
+- [Both Chose “Can”](entries/sse-000187.md) · SSE-000187
+- [Can a Model Look Different from Itself?](entries/sse-000188.md) · SSE-000188
+- [What Survives the Top Ten?](entries/sse-000189.md) · SSE-000189
+- [Four Copies, One Answer](entries/sse-000190.md) · SSE-000190
+- [The Vote SupoMys Changed](entries/sse-000191.md) · SSE-000191
+- [When a Warning Changes a Rule](entries/sse-000192.md) · SSE-000192
+
+Original article text under SupoSystem’s control carries [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Existing source licenses and third-party rights remain in force.

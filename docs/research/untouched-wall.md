@@ -1,6 +1,6 @@
 # What the Untouched Wall Still Tells Us
 
-[Research Wing](index.md) / Mathematics · 11 of 19 · December 19, 2026
+[Research Wing](index.md) / Mathematics · 11 of 20 · December 19, 2026
 
 **How many observations do we need if any one of them might disappear?**
 

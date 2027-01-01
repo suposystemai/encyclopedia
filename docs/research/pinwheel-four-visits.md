@@ -1,6 +1,6 @@
 # Pinwheel III · Four Visits, Twelve Tasks
 
-[Research Wing](index.md) / Mathematics · 17 of 19 · December 22, 2026
+[Research Wing](index.md) / Mathematics · 17 of 20 · December 22, 2026
 
 **Can a schedule begin perfectly and end perfectly if each is possible on its own?**
 
@@ -20,7 +20,7 @@ Reverse the displayed schedule. What happens to the complete blocks? Look for th
 
 ## Pinwheel schedules
 
-[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → **Pinwheel III** → [Pinwheel IV](pinwheel-three-visits.md)
+[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → **Pinwheel III** → [Pinwheel IV](pinwheel-three-visits.md) → [Pinwheel V](pinwheel-nine-tasks.md)
 
 ---
 

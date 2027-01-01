@@ -1,6 +1,6 @@
 # How Many Copies Until a Mirror?
 
-[Research Wing](index.md) / Mathematics · 08 of 19 · December 18, 2026
+[Research Wing](index.md) / Mathematics · 08 of 20 · December 18, 2026
 
 **If a mirror fails today, how long can a repair take?**
 

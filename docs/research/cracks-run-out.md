@@ -1,6 +1,6 @@
 # When the Cracks Run Out
 
-[Research Wing](index.md) / Mathematics · 16 of 19 · December 21, 2026
+[Research Wing](index.md) / Mathematics · 16 of 20 · December 21, 2026
 
 **What can two indistinguishable recovery tests conceal about a single failure?**
 

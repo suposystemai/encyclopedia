@@ -4,10 +4,10 @@
   <p class="supo-hero__eyebrow">S.A.I.L. / MATHEMATICS / DECEMBER 2026</p>
   <h2 class="supo-hero__title">Start at the wall.</h2>
   <p class="supo-hero__deck">Leave one wall alone. Change its neighbours. What can you learn by watching the wall you never touched?</p>
-  <div class="supo-hero__meta"><span>19 WORKS</span><span>11–30 DECEMBER</span><span>MICHAEL S. MONIZ</span></div>
+  <div class="supo-hero__meta"><span>20 WORKS</span><span>11–31 DECEMBER</span><span>MICHAEL S. MONIZ</span></div>
 </div>
 
-[Begin with the first experiment](stronger-pull.md) · [Browse by date](#mathematics-in-publication-order) · [Axis genealogies](#axis-genealogies) · [Other research](#other-research)
+[Begin with the first experiment](stronger-pull.md) · [Browse by date](#mathematics-in-publication-order) · [AX-17 field notes](ax-17.md) · [Axis genealogies](#axis-genealogies) · [Other research](#other-research)
 
 ## Follow a question
 
@@ -20,7 +20,7 @@ The wall experiment leads in two directions. Keep the measuring instrument and a
 [Unary lengths](last-reversal.md) → [Eight walls](eight-walls.md) → [Broken mirror](mirror-breaks.md) → [Copies until a mirror](copies-until-a-mirror.md) → [Three waits](three-waits.md)
 
 **Pinwheel schedules**  
-[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md)
+[Pinwheel I](pinwheel-rounds.md) → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md) → [Pinwheel V](pinwheel-nine-tasks.md)
 
 **Signs and oriented matroids**  
 [Alternating signs](alternating-signs.md) → [Lawrence boards](lawrence-boards.md) → [Rank seven](rank-seven.md)
@@ -106,6 +106,18 @@ Why can doubling the number of choices leave the best possible count unchanged?
 
 **19** · **[Pinwheel IV · Three Visits with Seven Units of Deletion Slack](../entries/sse-000177.md)** · [Reading prompt](pinwheel-three-visits.md)  
 If one task appears twice in the first round, can a different order always fix it?
+
+### December 31
+
+**18 · Supplement** · **[Who else can reach 112?](../entries/sse-000176.md#december-31-supplement)** · [Rank Seven, v1.1](https://doi.org/10.5281/zenodo.25849209)<br>
+The December 22 work gains a classification of the winners and an exact gap to second place.
+
+**20** · **[Pinwheel V · Three Visits, Nine Tasks](../entries/sse-000186.md)** · [Reading prompt](pinwheel-nine-tasks.md)<br>
+Can the same task start every round while the order changes around it?
+
+## AX-17 field notes
+
+[Same answer, different reasons](ax-17.md) follows the alternatives left unused by two small language models, four deliberately trained preferences, and the explanations Council members gave for identical votes. [Try the four-copy test](../entries/sse-000190.md).
 
 ## Axis genealogies
 

@@ -1,6 +1,6 @@
 # The Minimum Separating Length Is Eight
 
-[Research Wing](index.md) / Mathematics · 03 of 19 · December 16, 2026
+[Research Wing](index.md) / Mathematics · 03 of 20 · December 16, 2026
 
 **How many lengths do you need before mixing two copies can beat keeping them separate?**
 

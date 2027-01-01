@@ -1,6 +1,6 @@
 # How close is second place?
 
-[Research Wing](index.md) / Mathematics · 09 of 19 · December 18, 2026
+[Research Wing](index.md) / Mathematics · 09 of 20 · December 18, 2026
 
 **How can changing one cell lower the best score by thirty with no score in between?**
 

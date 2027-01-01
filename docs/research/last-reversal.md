@@ -1,6 +1,6 @@
 # The last reversal with unary lengths
 
-[Research Wing](index.md) / Mathematics · 02 of 19 · December 15, 2026
+[Research Wing](index.md) / Mathematics · 02 of 20 · December 15, 2026
 
 **If four changes can give five switches, why would making a wall longer take one away?**
 
