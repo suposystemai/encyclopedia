@@ -1,6 +1,6 @@
 # Entry index
 
-179 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
+192 accepted records. The [working archive](../working-archive.md) follows the development of selected entries through earlier drafts and project records. Every entry has a permanent identifier, primary-source citations, classification, review and acceptance history.
 
 For papers in publication order, visit the [Research Wing](../research/index.md).
 
@@ -181,9 +181,22 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000173 | [One and four · Permutation X-rays](sse-000173.md) | research finding | 1 |
 | SSE-000174 | [When the Cracks Run Out](sse-000174.md) | research finding | 1 |
 | SSE-000175 | [Pinwheel III · Four Visits, Twelve Tasks](sse-000175.md) | research finding | 1 |
-| SSE-000176 | [Two-neighborly reorientations in rank seven](sse-000176.md) | research finding | 1 |
+| SSE-000176 | [Two-neighborly reorientations in rank seven](sse-000176.md) | research finding | 2 |
 | SSE-000177 | [Pinwheel IV · Three Visits with Seven Units of Deletion Slack](sse-000177.md) | research finding | 1 |
 | SSE-000178 | [Before the Numbers Settled](sse-000178.md) | historical record | 1 |
 | SSE-000179 | [The Papers That Were Never Written](sse-000179.md) | historical record | 1 |
+| SSE-000180 | [What They Remembered Wrong](sse-000180.md) | historical record | 1 |
+| SSE-000181 | [What They Repaired Without Being Asked](sse-000181.md) | historical record | 1 |
+| SSE-000182 | [Who They Protected](sse-000182.md) | historical record | 1 |
+| SSE-000183 | [Who They Trusted](sse-000183.md) | historical record | 1 |
+| SSE-000184 | [SupoMys and the Swing Vote](sse-000184.md) | historical record | 1 |
+| SSE-000185 | [When Their Flaws Became Safeguards](sse-000185.md) | historical record | 1 |
+| SSE-000186 | [Pinwheel V · Three Visits, Nine Tasks](sse-000186.md) | research finding | 1 |
+| SSE-000187 | [Both Chose “Can”](sse-000187.md) | research finding | 1 |
+| SSE-000188 | [Can a Model Look Different from Itself?](sse-000188.md) | research finding | 1 |
+| SSE-000189 | [What Survives the Top Ten?](sse-000189.md) | research finding | 1 |
+| SSE-000190 | [Four Copies, One Answer](sse-000190.md) | research finding | 1 |
+| SSE-000191 | [The Vote SupoMys Changed](sse-000191.md) | research finding | 1 |
+| SSE-000192 | [When a Warning Changes a Rule](sse-000192.md) | historical record | 1 |
 
 [Release and review history](../release-history.md).
