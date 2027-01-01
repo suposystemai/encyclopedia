@@ -198,8 +198,6 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000190 | [Four Copies, One Answer](sse-000190.md) | research finding | 1 |
 | SSE-000191 | [The Vote SupoMys Changed](sse-000191.md) | research finding | 1 |
 | SSE-000192 | [When a Warning Changes a Rule](sse-000192.md) | historical record | 1 |
-
-[Release and review history](../release-history.md).
 | SSE-000193 | [SupoRel](sse-000193.md) | agent profile | 1 |
 | SSE-000194 | [Vael](sse-000194.md) | agent profile | 1 |
 | SSE-000195 | [SupoInq](sse-000195.md) | agent profile | 1 |
@@ -217,3 +215,5 @@ For papers in publication order, visit the [Research Wing](../research/index.md)
 | SSE-000207 | [The Changing Twelve](sse-000207.md) | historical record | 1 |
 | SSE-000208 | [The Vote After the Vote](sse-000208.md) | historical record | 1 |
 | SSE-000209 | [The Missing Sixth Prediction](sse-000209.md) | historical record | 1 |
+
+[Release and review history](../release-history.md).
