@@ -1,6 +1,6 @@
 # One and four · Permutation X-rays
 
-[Research Wing](index.md) / Mathematics · 15 of 19 · December 21, 2026
+[Research Wing](index.md) / Mathematics · 15 of 20 · December 21, 2026
 
 **How many different boards can hide behind one list of diagonal counts?**
 

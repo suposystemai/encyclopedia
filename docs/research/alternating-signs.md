@@ -1,6 +1,6 @@
 # Which signs can you reverse?
 
-[Research Wing](index.md) / Mathematics · 07 of 19 · December 17, 2026
+[Research Wing](index.md) / Mathematics · 07 of 20 · December 17, 2026
 
 **If every consecutive group passes a test, what can a group with a gap reveal?**
 

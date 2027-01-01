@@ -1,6 +1,6 @@
 # Two-neighborly reorientations in rank seven
 
-[Research Wing](index.md) / Mathematics · 18 of 19 · December 22, 2026
+[Research Wing](index.md) / Mathematics · 18 of 20 · December 22, 2026
 
 **Why can doubling the number of choices leave the best possible count unchanged?**
 
@@ -11,6 +11,8 @@
 [Read the companion page](https://suposystem.ai/research/rank-seven-reorientations/) · [Proofs and supporting files](https://github.com/mikesupo/rank-seven-reorientations)
 
 **[Read the full article · SSE-000176](../entries/sse-000176.md)**
+
+[December 31 supplement · Who else can reach 112?](../entries/sse-000176.md#december-31-supplement) · [Preprint v1.1](https://doi.org/10.5281/zenodo.25849209)
 
 ## Reading prompt
 

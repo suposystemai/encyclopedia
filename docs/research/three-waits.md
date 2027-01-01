@@ -1,6 +1,6 @@
 # Three Different Waits from One Starting List
 
-[Research Wing](index.md) / Mathematics · 13 of 19 · December 21, 2026
+[Research Wing](index.md) / Mathematics · 13 of 20 · December 21, 2026
 
 **How many distinct costs does it take to give three ordering rules three different waits?**
 

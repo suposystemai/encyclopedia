@@ -1,6 +1,6 @@
 # Pinwheel I · Complete rounds
 
-[Research Wing](index.md) / Mathematics · 05 of 19 · December 17, 2026
+[Research Wing](index.md) / Mathematics · 05 of 20 · December 17, 2026
 
 **Can a feasible timetable always be rearranged so every round visits every task once?**
 
@@ -20,7 +20,7 @@ Find the repeated task in the first fourteen slots. Compare the two examples and
 
 ## Pinwheel schedules
 
-**Pinwheel I** → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md)
+**Pinwheel I** → [Pinwheel II](pinwheel-one-strict.md) → [Pinwheel III](pinwheel-four-visits.md) → [Pinwheel IV](pinwheel-three-visits.md) → [Pinwheel V](pinwheel-nine-tasks.md)
 
 ---
 
