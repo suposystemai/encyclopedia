@@ -8,6 +8,7 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 
 ### Choose a reading path
 
+- **[Six Council histories](#six-council-histories)** — What survives when a request drops out of a summary?
 - **[What They Taught Each Other](#what-they-taught-each-other)** — What did the recipient do with the lesson?
 - **[What They Refused to Inherit](#what-they-refused-to-inherit)** — Which conditions survived a unanimous vote?
 - **[What They Added](#what-they-added)** — Which choices became part of the next session?
@@ -30,6 +31,21 @@ This part of SupOpedia follows work in progress across Michael S. Moniz’s proj
 - **How the council reads and writes** — [The Missing Thread](entries/sse-000045.md) · [SupoLit and SupoNov](entries/sse-000043.md) · [The Fifth Recognition](entries/sse-000069.md)
 - **From the Witness to The Book of Supo** — [The Fourth Trial](entries/sse-000070.md) · [The Ballerina’s Spire](entries/sse-000071.md) · [A Name for the Witness](entries/sse-000072.md) · [The Session the Witness Missed](entries/sse-000073.md) · [Where the Witness Stood](entries/sse-000074.md) · [The Fourteenth Map](entries/sse-000075.md)
 - **A word changes meaning and a claim changes scope** — [The Supo Fossilization](entries/sse-000044.md) · [AX-08C - When Training Order Fades](entries/sse-000024.md)
+
+## Six Council histories
+
+*Working Archive XXXIV · November–December 2026*
+
+SupoMon got a weekly turn to speak. SupoVig had asked for one too. On the first watch, the seat that received a turn went back to look for the seat that had missed out. These six histories follow the consequences of keeping both the original request and the summary.
+
+- **[What They Remembered Wrong](entries/sse-000180.md)** · Who turned a precaution into a reported finding?
+- **[What They Repaired Without Being Asked](entries/sse-000181.md)** · How did a first weekly report recover two missed requests?
+- **[Who They Protected](entries/sse-000182.md)** · Why did the auditor question a change affecting the monitor?
+- **[Who They Trusted](entries/sse-000183.md)** · Who would check the counts after the vote?
+- **[SupoMys and the Swing Vote](entries/sse-000184.md)** · How can a counterweight vote with the hardliner?
+- **[When Their Flaws Became Safeguards](entries/sse-000185.md)** · What did the November registry remember about the scribe?
+
+For a different question about the same votes, see [AX-17](research/ax-17.md). How much can a reader learn from two identical answers?
 
 ## What They Taught Each Other
 

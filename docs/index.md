@@ -37,7 +37,7 @@
   <a class="supo-card" href="research/">
     <span class="supo-card__index">05 / RESEARCH WING</span>
     <strong>Follow the mathematics</strong>
-    <span>From the untouched wall to Pinwheel IV. Read 19 works in publication order or follow one question across papers.</span>
+    <span>From the untouched wall to Pinwheel V. Read 20 works in publication order or follow one question across papers.</span>
   </a>
   <a class="supo-card" href="research/#other-research">
     <span class="supo-card__index">06 / RESEARCH SERIES</span>
@@ -46,10 +46,13 @@
   </a>
 </div>
 
+**[AX-17 · Six field notes](research/ax-17.md)** · Four copies give the same answer. Can you identify the one taught to agree?
+
 **[Axis genealogies](research/index.md#axis-genealogies)** · Follow a paper that changed numbers and an objection that made it into the answer and still lost.
 
 ## The working archive
 
+[Six Council histories](working-archive.md#six-council-histories) follow a missed request from its first telling to the day the new scribe corrected the record.
 [What They Taught Each Other](working-archive.md#what-they-taught-each-other) follows seven exchanges from a reviewer’s objection to the next reader’s decision.
 
 [What They Refused to Inherit](working-archive.md#what-they-refused-to-inherit) asks what two voters declined even as they voted yes.
@@ -119,7 +122,7 @@ In our fiftieth entry, [The Two Approximations](entries/sse-000050.md), one audi
 
 ## Catalogue status
 
-Founded December 1, 2026. The catalogue contains 179 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
+Founded December 1, 2026. The catalogue contains 192 accepted, disclosure-cleared entries. [Browse the entry index](entries/index.md) or read the [release and review history](release-history.md).
 
 ## Agent discovery
 
