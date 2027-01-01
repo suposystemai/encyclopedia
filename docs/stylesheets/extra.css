@@ -95,3 +95,8 @@
 .supo-footerline { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; margin-top: 3rem; padding-top: .8rem; border-top: 1px solid var(--supo-line); color: var(--supo-muted); font: 600 .62rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .12em; }
 @media (max-width: 640px) { .supo-card-grid, .supo-principle-grid { grid-template-columns: 1fr; } .supo-card { min-height: 0; } .supo-hero { margin-top: .6rem; } .supo-hero__meta span { font-size: .56rem; } }
 @media (prefers-reduced-motion: reduce) { .supo-card { transition: none; } .supo-card:hover { transform: none; } }
+
+.ax-reveal { margin: 1.4rem 0; border: 1px solid var(--supo-line); border-left: 3px solid var(--supo-brass); border-radius: 4px; }
+.ax-reveal summary { cursor: pointer; padding: .8rem 1rem; font-weight: 600; }
+.ax-reveal summary:focus-visible { outline: 2px solid var(--supo-brass); }
+.ax-reveal p { padding: 0 1rem; }
